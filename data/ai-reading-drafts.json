@@ -295,5 +295,71 @@
     "status": "ai-draft",
     "draftedBy": "Claude (weekly reading round, abstract only)",
     "draftedAt": "2026-11-22"
+  },
+  {
+    "canonicalId": "doi:10.1038/s41586-026-11333-6",
+    "recordId": "pubmed-43052444",
+    "title": "Ferroptosis in cancer cells triggers PGE(2) production for tumour immune escape.",
+    "takeaway": "Explains why inducing ferroptosis in cancer cells can backfire immunologically: ferroptotic cancer cells switch on a program that produces prostaglandin E2, which blunts the stimulation of anticancer CD8+ T cell responses by type 1 conventional dendritic cells and so lets tumours escape. The route runs from lipid-peroxidation-mediated membrane permeabilization to Ca2+ influx to p38 MAPK signalling to PGE2, and because that axis is uncoupled from the cell death itself, blocking PGE2 production or signalling restored the cDC1-driven CD8+ T cell response and gave effective tumour elimination without sacrificing ferroptotic killing.",
+    "caveat": "The abstract names mouse cancer models only when citing the earlier work it builds on and does not state which system its own experiments used, and it puts the therapeutic application as something that \"could be exploited\".",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-11-29"
+  },
+  {
+    "canonicalId": "doi:10.70401/fos.2026.0048",
+    "recordId": "pubmed-43061256",
+    "title": "Beyond ferroptosis induction: Defining ferroptosis vulnerability in glioblastoma.",
+    "takeaway": "A framework paper rather than new findings: it argues that ferroptosis in glioblastoma is not a universally inducible death pathway but a context-dependent vulnerability arising from tumour-specific lipid metabolic reprogramming, and organises sensitivity around three interdependent axes — availability of oxidizable lipids, redox buffering, and iron handling. It sets out how alterations common in glioblastoma (CDKN2A loss, EGFR amplification or mutation, PTEN loss) reshape those axes to suppress or promote ferroptotic death, further modulated by cellular state and the tumour microenvironment.",
+    "caveat": "The abstract describes itself as outlining a unifying framework, so it synthesises rather than reporting experiments of its own, and the requirements it names for effective targeting — biomarker-driven stratification, rational combinations, brain-penetrant agents — are stated as what will be needed, not as work already done.",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-11-29"
+  },
+  {
+    "canonicalId": "doi:10.1016/j.chembiol.2026.07.001",
+    "recordId": "pubmed-42532041",
+    "title": "Resolving the subcellular redox landscape of Coenzyme Q.",
+    "takeaway": "Builds a dual-isotope oxidation-correction LC-MS/MS platform that measures Coenzyme Q redox state accurately despite the rapid ex vivo oxidation that normally defeats such measurements, and couples it to rapid subcellular fractionation. With it the authors separate cytosolic from mitochondrial CoQ pools and find the CoQ10H2/CoQ10 ratio substantially higher in the cytosol than in mitochondria, observe compartment-specific remodelling of CoQ redox status during ferroptosis, and show the method also works on mouse and human plasma.",
+    "caveat": "This is primarily a measurement platform; on the ferroptosis side the abstract reports compartment-specific remodelling and calls it \"consistent with\" distinct roles for CoQ in plasma membrane and mitochondrial biology rather than testing those roles.",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-11-29"
+  },
+  {
+    "canonicalId": "doi:10.64898/2026.07.10.737883",
+    "recordId": "pubmed-42523398",
+    "title": "Concurrent Stereotactic Body Radiation Therapy and KRAS Inhibition Synergistically Improve Pre-clinical Pancreatic Cancer Treatment.",
+    "takeaway": "Tests stereotactic body radiation therapy combined with KRAS inhibition (MRTX1133 and daraxonrasib) in preclinical pancreatic ductal adenocarcinoma: the combination synergistically suppressed cell growth in vitro and improved tumour control while limiting local recurrence in orthotopically implanted KPC mouse tumours. Adding the ferroptosis inhibitor liproxstatin-1 significantly abrogated that in vivo synergy, which the authors read as treatment-induced ferroptosis at least partly driving the benefit.",
+    "caveat": "A preprint, so not yet peer reviewed; the ferroptosis attribution rests on one inhibitor (liproxstatin-1) removing the synergy and the authors word it as \"suggesting\" a partial contribution, and the multicentre Phase 2 trial the work points to is described as planned.",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-11-29"
+  },
+  {
+    "canonicalId": "doi:10.1016/j.it.2026.10.007",
+    "recordId": "pubmed-42995117",
+    "title": "The immune code of metal-dependent cell death.",
+    "takeaway": "A short opinion piece proposing how to think about why metal-dependent cell death sometimes provokes immune recognition, sometimes suppresses it, and sometimes evades it. The authors suggest these divergent outcomes reflect two interacting sources of information — the signals dying cells generate, and changes in metal availability and localization that shape how those signals are perceived — and that it is their integration, rather than the death pathway itself, that may determine immunogenicity.",
+    "caveat": "The abstract is written entirely as a proposal (\"We propose\", \"may determine\") and presents no supporting experiments, so what it offers is a framework to be tested.",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-11-29"
+  },
+  {
+    "canonicalId": "doi:10.1038/s41375-026-03122-x",
+    "recordId": "pubmed-42693162",
+    "title": "Csnk1a1 E98 mutations rewire signaling and metabolism in del(5q) myelodysplastic neoplasms.",
+    "takeaway": "Shows that the CSNK1A1 E98 hotspot mutation seen almost exclusively in del(5q) myelodysplastic neoplasms is a change-of-function rather than a loss-of-function change. Unlike Csnk1a1 haploinsufficiency, Csnk1a1 E98V preserved long-term haematopoietic reconstitution and did not enhance clonal expansion; instead it suppressed kinase signalling networks, repressed ribosomal gene expression, translation and cell cycle programs, and reprogrammed metabolism toward less mitochondrial respiration and more glycolysis, producing a stress-tolerant but inflexible state with impaired megakaryopoiesis and greater vulnerability to iron overload and to RSL-3-induced ferroptosis.",
+    "caveat": "Ferroptosis enters as one of the vulnerabilities this state exposes, shown as increased sensitivity to RSL-3 and iron overload in haematopoietic stem and progenitor cells and in vivo transplantation assays; the patient data are associations with clinical features, and the abstract says these vulnerabilities \"may be therapeutically exploited\".",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-11-29"
   }
 ]
