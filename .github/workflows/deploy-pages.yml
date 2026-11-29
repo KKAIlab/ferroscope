@@ -58,9 +58,24 @@ jobs:
           done
           test -f _site/lib/records.mjs && test -f _site/lib/graph.mjs && test -f _site/lib/source-registry.mjs
       - uses: actions/configure-pages@v5
+      # The artifact name carries the attempt number because a re-run reuses the same
+      # workflow run, and the upload has no overwrite option (upload-pages-artifact
+      # exposes only name, path, retention-days and include-hidden-files). Under the
+      # default name, attempt 2 uploads a SECOND artifact called "github-pages"
+      # alongside attempt 1's, and deploy-pages then fails with "Multiple artifacts
+      # named github-pages were unexpectedly found for this workflow run" — so the
+      # re-run that was meant to recover from a failed deploy cannot ever succeed.
+      # That happened on run 466: attempt 1 lost the deployment to a GitHub 502, and
+      # the re-run failed on the collision instead of retrying the deploy.
+      # Per attempt, the name is unique, so a re-run is a real retry.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          # Must match the upload above: deploy-pages defaults to "github-pages" and
+          # selects the artifact by name — it has no input for selecting one by id.
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
