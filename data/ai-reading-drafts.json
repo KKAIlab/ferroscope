@@ -33,17 +33,6 @@
     "draftedAt": "2026-09-28"
   },
   {
-    "canonicalId": "doi:10.1021/acs.jmedchem.6c01496",
-    "recordId": "pubmed-42430517",
-    "title": "Suppression of Lipid Peroxidation by Necrostatins and Their Potential for Dual Targeting of Ferroptosis and Necroptosis.",
-    "takeaway": "Explains how the RIPK1 inhibitor necrostatin-1 also blocks ferroptosis: its thiohydantoin reacts with hydroperoxides to give a sulfenic acid that traps peroxyl radicals and inhibits lipid peroxidation. Analogs tested in the cell-free FENIX assay gained anti-peroxidation activity with more steric bulk or nucleophilicity near the thiocarbonyl, with the methyl group relocated, or with a fully conjugated linker; the fully conjugated dsNec-1, isolated as a stable species, is suggested to mediate the anti-ferroptotic effect, but desaturated derivatives were inactive against necroptosis, so the authors conclude the scaffold is unsuitable for dual-pathway inhibitors.",
-    "caveat": "The structure-activity work rests on the cell-free FENIX lipid peroxidation assay, and the abstract reports no cellular ferroptosis protection for the new analogs, so dsNec-1 mediating Nec-1 activity in cells is suggested rather than shown.",
-    "basis": "abstract",
-    "status": "ai-draft",
-    "draftedBy": "Claude (weekly reading round, abstract only)",
-    "draftedAt": "2026-09-28"
-  },
-  {
     "canonicalId": "doi:10.1016/j.cell.2026.09.053",
     "recordId": "pubmed-42906540",
     "title": "A bioavailable GPX4 inhibitor for ferroptosis induction in vivo and tumor suppression.",
@@ -324,17 +313,6 @@
     "title": "Resolving the subcellular redox landscape of Coenzyme Q.",
     "takeaway": "Builds a dual-isotope oxidation-correction LC-MS/MS platform that measures Coenzyme Q redox state accurately despite the rapid ex vivo oxidation that normally defeats such measurements, and couples it to rapid subcellular fractionation. With it the authors separate cytosolic from mitochondrial CoQ pools and find the CoQ10H2/CoQ10 ratio substantially higher in the cytosol than in mitochondria, observe compartment-specific remodelling of CoQ redox status during ferroptosis, and show the method also works on mouse and human plasma.",
     "caveat": "This is primarily a measurement platform; on the ferroptosis side the abstract reports compartment-specific remodelling and calls it \"consistent with\" distinct roles for CoQ in plasma membrane and mitochondrial biology rather than testing those roles.",
-    "basis": "abstract",
-    "status": "ai-draft",
-    "draftedBy": "Claude (weekly reading round, abstract only)",
-    "draftedAt": "2026-11-29"
-  },
-  {
-    "canonicalId": "doi:10.64898/2026.07.10.737883",
-    "recordId": "pubmed-42523398",
-    "title": "Concurrent Stereotactic Body Radiation Therapy and KRAS Inhibition Synergistically Improve Pre-clinical Pancreatic Cancer Treatment.",
-    "takeaway": "Tests stereotactic body radiation therapy combined with KRAS inhibition (MRTX1133 and daraxonrasib) in preclinical pancreatic ductal adenocarcinoma: the combination synergistically suppressed cell growth in vitro and improved tumour control while limiting local recurrence in orthotopically implanted KPC mouse tumours. Adding the ferroptosis inhibitor liproxstatin-1 significantly abrogated that in vivo synergy, which the authors read as treatment-induced ferroptosis at least partly driving the benefit.",
-    "caveat": "A preprint, so not yet peer reviewed; the ferroptosis attribution rests on one inhibitor (liproxstatin-1) removing the synergy and the authors word it as \"suggesting\" a partial contribution, and the multicentre Phase 2 trial the work points to is described as planned.",
     "basis": "abstract",
     "status": "ai-draft",
     "draftedBy": "Claude (weekly reading round, abstract only)",
