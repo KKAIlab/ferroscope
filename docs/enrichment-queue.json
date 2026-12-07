@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T17:09:37.059Z",
+  "generatedAt": "2026-12-07T17:16:52.067Z",
   "generator": "scripts/build-enrichment-queue.mjs",
   "status": "pre-read work list — no entry here carries any review state",
   "minRelevance": 65,
-  "candidateCount": 30,
+  "candidateCount": 32,
   "candidates": [
     {
       "canonicalId": "doi:10.1021/acschembio.6c00581",
@@ -126,6 +126,40 @@
       "pmid": "42814555",
       "takeaway": "Proceedings of the National Academy of Sciences of the United States of America · Laboratory watch match: James Olzmann.",
       "abstract": "Tumor reliance on antioxidant defenses creates a vulnerability to ferroptosis, yet strategies to therapeutically disable these systems remain limited. Here, we identify targeted degradation of the selenium uptake receptor lipoprotein receptor-related protein 8 (LRP8) as an effective approach to decrease the abundance of the ferroptosis-protective enzyme glutathione peroxidase 4 (GPX4). Using bispecific cytokine receptor-targeting chimeras (KineTACs) that couple LRP8 to cytokine receptor internalization pathways, we selectively direct LRP8 to the lysosome for degradation. LRP8 degradation reduces the abundance of several selenoproteins, including GPX4, lowering the cellular threshold for lipid peroxidation and sensitizing cancer cells to ferroptosis. These findings establish receptor-mediated selenium uptake as a critical, targetable node in ferroptosis resistance and demonstrate that extracellular protein degradation can be leveraged to reprogram intracellular translational dependencies in cancer cells. More broadly, this work provides a framework for exploiting nutrient acquisition pathways to overcome therapy resistance."
+    },
+    {
+      "canonicalId": "doi:10.1016/j.molcel.2026.11.014",
+      "recordId": "pubmed-43132017",
+      "title": "Elemental protection against ferroptosis.",
+      "date": "2026-12-03",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 88,
+      "trackedLabs": [
+        "Derek Pratt"
+      ],
+      "url": "https://doi.org/10.1016/j.molcel.2026.11.014",
+      "doi": "10.1016/j.molcel.2026.11.014",
+      "pmid": "43132017",
+      "takeaway": "Molecular cell · Laboratory watch match: Derek Pratt.",
+      "abstract": "Long associated with microbial bioenergetics, elemental sulfur has now emerged as an unexpected component of mammalian antioxidant defense. In a recent publication in Science, Barayeu et al.1 reveal that nitric oxide synthases generate cyclo-octasulfur (S8), which serves as a reservoir for the formation of radical-trapping hydropolysulfides that suppress lipid peroxidation and ferroptosis."
+    },
+    {
+      "canonicalId": "doi:10.1016/j.chembiol.2026.11.002",
+      "recordId": "pubmed-43118921",
+      "title": "Gold-masked thiomalate induces ferroptosis through GPX4 inhibition.",
+      "date": "2026-12-01",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 88,
+      "trackedLabs": [
+        "Raphaël Rodriguez"
+      ],
+      "url": "https://doi.org/10.1016/j.chembiol.2026.11.002",
+      "doi": "10.1016/j.chembiol.2026.11.002",
+      "pmid": "43118921",
+      "takeaway": "Cell chemical biology · Laboratory watch match: Raphaël Rodriguez.",
+      "abstract": "Ferroptosis, an iron-dependent form of oxidative cell death, is predominantly regulated by glutathione peroxidase 4 (GPX4). Utilizing an interdisciplinary approach, we show that sodium aurothiomalate (ATM), a clinically approved gold-containing drug for rheumatoid arthritis, acts as a multi-target ferroptosis inducer affecting GPX4, GPX1, and PRDX6 protein levels. Despite its low-micromolar potency, when combined with ferric ammonium citrate, a synergistic effect results in a significant reduction of tumor growth in neuroblastoma and acute myeloid leukemia (AML) preclinical models. We discover that ATM's mechanism, contrary to the current models, is not driven by gold but by thiomalate-mediated covalent modifications. These modifications target the GPX4 active-site selenocysteine and other critical cysteines, resulting in the direct loss of enzymatic activity, protein destabilization, and compromised phospholipid binding. We propose a mechanistic model in which the gold component of ATM acts as a transient thiol-masking agent, thereby providing a conceptual basis for the rational development of drug-like thiol-based inhibitors."
     },
     {
       "canonicalId": "doi:10.1021/acschembio.6c00583",
@@ -436,6 +470,25 @@
       "abstract": null
     },
     {
+      "canonicalId": "doi:10.1016/j.cell.2026.11.013",
+      "recordId": "pubmed-43139035",
+      "title": "PSTK governs redox-sensitive forms of cell death.",
+      "date": "2026-12-04",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 78,
+      "trackedLabs": [
+        "Marcus Conrad",
+        "Eikan Mishima",
+        "Yoshiro Saito"
+      ],
+      "url": "https://doi.org/10.1016/j.cell.2026.11.013",
+      "doi": "10.1016/j.cell.2026.11.013",
+      "pmid": "43139035",
+      "takeaway": "Cell · Laboratory watch match: Marcus Conrad, Eikan Mishima, Yoshiro Saito.",
+      "abstract": "Selenium sustains redox homeostasis through selenoprotein synthesis, including glutathione (GSH) peroxidase 4 (GPX4), a guardian against ferroptosis. Although GPX4 inactivation triggers ferroptosis in vitro, tumors often evade it in vivo, suggesting that upstream selenocysteine (Sec) metabolism more broadly governs redox-dependent cell fate. Here, we identify the Sec-biosynthesis enzyme phosphoseryl-tRNA[Ser]Sec kinase (PSTK) as a gatekeeper of two oxidative cell-death pathways. While PSTK deletion induces ferroptosis via GPX4 loss, GSH limitation in PSTK-deficient cells uncovers an alternative oxidative death driven by thioredoxin reductase 1 (TXNRD1) inactivation and characterized by widespread protein S-cysteinylation and terminal features shared with disulfidptosis. Disrupting Sec incorporation recapitulates these redox vulnerabilities in vivo, rendering the kidney particularly susceptible to selenoproteome collapse. Combined PSTK depletion and GSH limitation induce potent tumor regression, a synergy phenocopied by a rationally designed PSTK-targeting compound. Thus, targeting Sec-biosynthesis coordinately impairs redox-regulating selenoenzymes, exposing a vulnerability that ferroptosis-targeted single strategies have failed to exploit."
+    },
+    {
       "canonicalId": "doi:10.1038/s41586-026-10981-y",
       "recordId": "pubmed-42686909",
       "title": "Intracellular complement factor H protects neurons during CNS inflammation.",
@@ -459,9 +512,8 @@
       "date": "2026-07-30",
       "sourceType": "paper",
       "documentType": "unknown",
-      "relevance": 78,
+      "relevance": 77,
       "trackedLabs": [
-        "Marcus Conrad",
         "Maria Fedorova",
         "Derek Pratt",
         "Yun Pyo Kang"
@@ -469,25 +521,8 @@
       "url": "https://doi.org/10.1016/j.chembiol.2026.07.001",
       "doi": "10.1016/j.chembiol.2026.07.001",
       "pmid": "42532041",
-      "takeaway": "Cell chemical biology · Laboratory watch match: Marcus Conrad, Maria Fedorova, Derek Pratt, Yun Pyo Kang.",
+      "takeaway": "Cell chemical biology · Laboratory watch match: Maria Fedorova, Derek Pratt, Yun Pyo Kang.",
       "abstract": "Coenzyme Q (CoQ) is an essential electron carrier and lipophilic antioxidant whose biological functions depend on its redox state. However, accurate measurement of reduced and oxidized CoQ is hindered by rapid ex vivo oxidation during sample preparation and analysis. Here, we develop a dual-isotope-based oxidation-correction LC-MS/MS platform that enables accurate quantification of CoQ redox status across diverse biological matrices. Coupled with rapid subcellular fractionation, this approach resolves cytosolic and mitochondrial CoQ pools and reveals that the CoQ10H2/CoQ10 ratio is substantially higher in the cytosol than in mitochondria. During ferroptosis, compartment-specific remodeling of CoQ redox status is observed, consistent with distinct roles for CoQ in plasma membrane and mitochondrial biology. The platform also enables robust analysis of plasma CoQ redox status in mouse and human samples. These advances provide a broadly applicable approach for studying redox biology, ferroptosis, mitochondrial metabolism, and biomarker discovery."
-    },
-    {
-      "canonicalId": "doi:10.64898/2026.07.10.737883",
-      "recordId": "pubmed-42523398",
-      "title": "Concurrent Stereotactic Body Radiation Therapy and KRAS Inhibition Synergistically Improve Pre-clinical Pancreatic Cancer Treatment.",
-      "date": "2026-07-13",
-      "sourceType": "preprint",
-      "documentType": "preprint",
-      "relevance": 74,
-      "trackedLabs": [
-        "Boyi Gan"
-      ],
-      "url": "https://doi.org/10.64898/2026.07.10.737883",
-      "doi": "10.64898/2026.07.10.737883",
-      "pmid": "42523398",
-      "takeaway": "bioRxiv : the preprint server for biology · Laboratory watch match: Boyi Gan.",
-      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most challenging cancers to treat due to the dismal survival rate, poor post-treatment outcome and profound resistance to a wide range of therapies. With mutant KRAS being a key driver, small molecule inhibitors targeting KRAS or pan-RAS (KRASi) have demonstrated exciting preclinical and early clinical anti-tumor efficacy, and the pan-RAS(ON) inhibitor daraxonrasib (RMC-6236) recently achieved Phase 3 clinically meaningful improvements in patient survival compared to chemotherapy. But resistance to RAS/KRAS inhibitor inevitably develops, which limits and compromises the treatment outcome. In this study, we investigated the combination of stereotactic body radiation therapy (SBRT) and KRAS inhibition (MRTX1133 and daraxonrasib) in the treatment of preclinical PDAC models. We found that this combination strategy synergistically suppresses PDAC cell growth in vitro and enhances tumor control while minimizing local recurrence in orthotopically implanted KPC (LSL-KrasG12D/+;Trp53R172H/+;Pdx1-Cre) murine PDAC tumors in vivo. As radiation therapy (RT) induces ferroptosis in multiple cancer types and mutant KRAS promotes various anti-ferroptotic mechanisms, we tested the role of ferroptosis in promoting tumor-control efficacy. Intriguingly, the addition of a ferroptosis inhibitor, liproxstatin-1, to the combination therapy significantly abrogated the in vivo synergism between SBRT and KRAS inhibition, suggesting that treatment-induced ferroptosis at least partially drives the synergistic efficacy of this combination strategy. Our study indicates that this SBRT-KRASi combination has the potential to overcome treatment resistance and improve outcomes in PDAC patients. These data directly support the design of a planned multicenter Phase 2 clinical trial with this combination strategy in locally advanced PDAC."
     },
     {
       "canonicalId": "doi:10.1016/j.it.2026.10.007",
@@ -579,7 +614,7 @@
       "title": "Suppression of Lipid Peroxidation by Necrostatins and Their Potential for Dual Targeting of Ferroptosis and Necroptosis.",
       "basis": "abstract",
       "draftedAt": "2026-09-28",
-      "stillInLiveWindow": true
+      "stillInLiveWindow": false
     }
   ],
   "labReviewsDue": [
