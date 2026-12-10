@@ -112,7 +112,7 @@
       "nextReviewDue": "2027-01-23",
       "note": "Kagan VE plus Pittsburgh.",
       "lastRunAt": "2026-12-10",
-      "matchesPastYear": 3
+      "matchesPastYear": 4
     },
     {
       "labId": "fedorova-dresden",
@@ -196,7 +196,7 @@
       "nextReviewDue": "2027-01-23",
       "note": "Stockwell BR plus Columbia. Corrected 2026-09-28 from Stockwell BS, which is not how PubMed indexes Brent R. Stockwell and matched nothing for a year.",
       "lastRunAt": "2026-12-10",
-      "matchesPastYear": 7
+      "matchesPastYear": 8
     },
     {
       "labId": "dixon-stanford",
@@ -344,7 +344,7 @@
       "note": "Watch added in the round-2 pass. The affiliation clause spans Columbia and Pittsburgh because this laboratory has relocated.",
       "activatedAt": "2026-09-28",
       "lastRunAt": "2026-12-10",
-      "matchesPastYear": 3
+      "matchesPastYear": 4
     },
     {
       "labId": "wang-zhejiang",
@@ -494,7 +494,7 @@
       "note": "Watch added in the round-3 expansion using PubMed full-name indexing. Two-PI watch; the bare initials collide, so both are constrained to the UT Southwestern affiliation. A full-name query still cannot prove identity; ORCID remains the exactness bar.",
       "activatedAt": "2026-09-28",
       "lastRunAt": "2026-12-10",
-      "matchesPastYear": 9
+      "matchesPastYear": 8
     },
     {
       "labId": "zhang-ufscripps",

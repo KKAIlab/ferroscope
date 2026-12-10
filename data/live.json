@@ -37,18 +37,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42874009",
         "url": "https://doi.org/10.1021/acschembio.6c00581",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -88,18 +88,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-43023136",
         "url": "https://doi.org/10.1039/d6cb00321d",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -140,18 +140,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42906540",
         "url": "https://doi.org/10.1016/j.cell.2026.09.053",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -193,18 +193,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42880285",
         "url": "https://doi.org/10.1016/j.cell.2026.09.040",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -245,18 +245,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-43052444",
         "url": "https://doi.org/10.1038/s41586-026-11333-6",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -298,18 +298,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42784683",
         "url": "https://doi.org/10.1126/science.aec5473",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -349,20 +349,89 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42616878",
         "url": "https://doi.org/10.1126/sciadv.aeg3424",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
+  },
+  {
+    "id": "pubmed-43165685",
+    "url": "https://doi.org/10.1126/science.aei8587",
+    "doi": "10.1126/science.aei8587",
+    "pmid": "43165685",
+    "title": "Androgen deprivation induces prostate epithelial ferroptosis.",
+    "date": "2026-12-10",
+    "onlineDate": "2026-12-10",
+    "issueDate": "2026-12-10",
+    "datePrecision": "day",
+    "sourceType": "paper",
+    "relevance": 89,
+    "topics": [
+      "ferroptosis"
+    ],
+    "trackedLabIds": [
+      "kagan-pitt",
+      "stockwell-columbia",
+      "bayir-columbia"
+    ],
+    "takeaway": "Science (New York, N.Y.) · Laboratory watch match: Valerian Kagan, Brent Stockwell, Hülya Bayır.",
+    "canonicalId": "doi:10.1126/science.aei8587",
+    "canonicalIdKind": "doi",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentSignals": [
+      "pubtype:journal article"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "Tracked labs / PubMed",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "Tracked labs / PubMed",
+      "PubMed"
+    ],
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
+    "sources": [
+      {
+        "route": "Tracked labs / PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43165685",
+        "url": "https://doi.org/10.1126/science.aei8587",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
+      },
+      {
+        "route": "PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43165685",
+        "url": "https://doi.org/10.1126/science.aei8587",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
+      }
+    ],
+    "mergedFrom": [
+      "pubmed-43165685",
+      "pubmed-43165685"
+    ],
+    "alsoDiscoveredAutomatically": false
   },
   {
     "id": "pubmed-42814555",
@@ -400,18 +469,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42814555",
         "url": "https://doi.org/10.1073/pnas.2616933123",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -452,18 +521,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42539267",
         "url": "https://doi.org/10.64898/2026.07.17.739092",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -501,38 +570,22 @@
     "freshnessState": "current",
     "staleSourceNames": [],
     "freshSourceNames": [
-      "Tracked labs / PubMed",
-      "PubMed"
+      "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-43132017",
         "url": "https://doi.org/10.1016/j.molcel.2026.11.014",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
-      },
-      {
-        "route": "PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-43132017",
-        "url": "https://doi.org/10.1016/j.molcel.2026.11.014",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
-        "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
-    ],
-    "mergedFrom": [
-      "pubmed-43132017",
-      "pubmed-43132017"
-    ],
-    "alsoDiscoveredAutomatically": false
+    ]
   },
   {
     "id": "pubmed-43118921",
@@ -570,18 +623,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-43118921",
         "url": "https://doi.org/10.1016/j.chembiol.2026.11.002",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -621,18 +674,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42805600",
         "url": "https://doi.org/10.1021/acschembio.6c00583",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -672,18 +725,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42600612",
         "url": "https://doi.org/10.1016/j.cell.2026.07.040",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -724,18 +777,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42922663",
         "url": "https://doi.org/10.64898/2026.09.01.748671",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -776,18 +829,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42486993",
         "url": "https://doi.org/10.1038/s41594-026-01830-7",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -827,18 +880,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42914976",
         "url": "https://doi.org/10.1016/j.cell.2026.09.045",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -878,18 +931,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-43061256",
         "url": "https://doi.org/10.70401/fos.2026.0048",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -929,18 +982,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42509416",
         "url": "https://doi.org/10.1038/s41388-026-03921-7",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -980,18 +1033,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42669120",
         "url": "https://doi.org/10.1080/15548627.2026.2726089",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1031,18 +1084,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42551439",
         "url": "https://doi.org/10.1016/j.molcel.2026.07.018",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1083,18 +1136,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42914978",
         "url": "https://doi.org/10.1016/j.cell.2026.09.062",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1135,18 +1188,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42907496",
         "url": "https://doi.org/10.1038/s41556-026-02107-3",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1186,18 +1239,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42959090",
         "url": "https://doi.org/10.3389/fimmu.2026.1891865",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1237,18 +1290,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42817713",
         "url": "https://doi.org/10.1158/2159-8290.CD-26-0232",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1288,18 +1341,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42749797",
         "url": "https://doi.org/10.1038/s41586-026-11020-6",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1340,18 +1393,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42874130",
         "url": "https://doi.org/10.1016/j.redox.2026.104438",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1391,18 +1444,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42623935",
         "url": "https://doi.org/10.1016/j.redox.2026.104352",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1442,18 +1495,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42290280",
         "url": "https://doi.org/10.1158/0008-5472.CAN-25-4954",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1493,18 +1546,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42972090",
         "url": "https://doi.org/10.1038/s44318-026-00939-1",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1545,18 +1598,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42527514",
         "url": "https://doi.org/10.1038/s43018-026-01224-0",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1599,28 +1652,28 @@
       "Tracked labs / PubMed",
       "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-43139035",
         "url": "https://doi.org/10.1016/j.cell.2026.11.013",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       },
       {
         "route": "PubMed",
         "kind": "automated",
         "recordId": "pubmed-43139035",
         "url": "https://doi.org/10.1016/j.cell.2026.11.013",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ],
     "mergedFrom": [
@@ -1665,18 +1718,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42686909",
         "url": "https://doi.org/10.1038/s41586-026-10981-y",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1718,18 +1771,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42532041",
         "url": "https://doi.org/10.1016/j.chembiol.2026.07.001",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1765,69 +1818,66 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07433283",
         "url": "https://clinicaltrials.gov/study/NCT07433283",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
   {
-    "id": "pubmed-42995117",
-    "url": "https://doi.org/10.1016/j.it.2026.10.007",
-    "doi": "10.1016/j.it.2026.10.007",
-    "pmid": "42995117",
-    "title": "The immune code of metal-dependent cell death.",
-    "date": "2026-11-06",
-    "onlineDate": "2026-11-06",
-    "issueDate": "2026-11-06",
+    "id": "pubmed-43165695",
+    "url": "https://doi.org/10.1126/science.aen3292",
+    "doi": "10.1126/science.aen3292",
+    "pmid": "43165695",
+    "title": "Prostate cancer death by ferroptosis.",
+    "date": "2026-12-10",
+    "onlineDate": "2026-12-10",
+    "issueDate": "2026-12-10",
     "datePrecision": "day",
     "sourceType": "paper",
-    "relevance": 73,
+    "relevance": 74,
     "topics": [
-      "ferroptosis"
+      "cancer translation"
     ],
-    "trackedLabIds": [
-      "tang-kang-utsw"
-    ],
-    "takeaway": "Trends in immunology · Laboratory watch match: Daolin Tang · Rui Kang.",
-    "canonicalId": "doi:10.1016/j.it.2026.10.007",
+    "takeaway": "Science (New York, N.Y.) · Manukian S, Dixon SJ",
+    "canonicalId": "doi:10.1126/science.aen3292",
     "canonicalIdKind": "doi",
-    "documentType": "unknown",
-    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentType": "commentary",
+    "documentTypeBasis": "pubmed-publication-type",
     "documentSignals": [
-      "pubtype:journal article"
+      "pubtype:journal article+comment"
     ],
     "evidenceGrade": null,
     "evidenceGradeBasis": "unassessed",
     "reviewStatus": "automated",
-    "sourceName": "Tracked labs / PubMed",
+    "sourceName": "PubMed",
     "stale": false,
     "freshnessState": "current",
     "staleSourceNames": [],
     "freshSourceNames": [
-      "Tracked labs / PubMed"
+      "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
-        "route": "Tracked labs / PubMed",
+        "route": "PubMed",
         "kind": "automated",
-        "recordId": "pubmed-42995117",
-        "url": "https://doi.org/10.1016/j.it.2026.10.007",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "recordId": "pubmed-43165695",
+        "url": "https://doi.org/10.1126/science.aen3292",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1867,18 +1917,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42693162",
         "url": "https://doi.org/10.1038/s41375-026-03122-x",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1914,18 +1964,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06491394",
         "url": "https://clinicaltrials.gov/study/NCT06491394",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -1960,18 +2010,18 @@
     "freshSourceNames": [
       "Preprints / Crossref"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Preprints / Crossref",
         "kind": "automated",
         "recordId": "preprint-10.64898/2026.11.17.766756",
         "url": "https://doi.org/10.64898/2026.11.17.766756",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2008,18 +2058,18 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
         "recordId": "pubmed-43150991",
         "url": "https://doi.org/10.1016/j.jmccpl.2026.100944",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2054,18 +2104,18 @@
     "freshSourceNames": [
       "Preprints / Crossref"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Preprints / Crossref",
         "kind": "automated",
         "recordId": "preprint-10.64898/2026.09.10.750804",
         "url": "https://doi.org/10.64898/2026.09.10.750804",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2102,18 +2152,18 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
         "recordId": "pubmed-43151376",
         "url": "https://doi.org/10.3389/fcell.2026.1925727",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2149,18 +2199,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT05269901",
         "url": "https://clinicaltrials.gov/study/NCT05269901",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2195,18 +2245,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07722637",
         "url": "https://clinicaltrials.gov/study/NCT07722637",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2242,18 +2292,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07678073",
         "url": "https://clinicaltrials.gov/study/NCT07678073",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2288,18 +2338,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07260942",
         "url": "https://clinicaltrials.gov/study/NCT07260942",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2334,18 +2384,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06928649",
         "url": "https://clinicaltrials.gov/study/NCT06928649",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2380,18 +2430,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT05924074",
         "url": "https://clinicaltrials.gov/study/NCT05924074",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2429,18 +2479,18 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
         "recordId": "pubmed-43154862",
         "url": "https://doi.org/10.1016/j.scib.2026.11.035",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2477,18 +2527,18 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
         "recordId": "pubmed-43149398",
         "url": "https://doi.org/10.1016/j.tips.2026.11.013",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2524,18 +2574,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07969117",
         "url": "https://clinicaltrials.gov/study/NCT07969117",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2570,18 +2620,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07771894",
         "url": "https://clinicaltrials.gov/study/NCT07771894",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2616,18 +2666,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07738562",
         "url": "https://clinicaltrials.gov/study/NCT07738562",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2662,18 +2712,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07623044",
         "url": "https://clinicaltrials.gov/study/NCT07623044",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2708,18 +2758,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06218524",
         "url": "https://clinicaltrials.gov/study/NCT06218524",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2754,18 +2804,18 @@
     "freshSourceNames": [
       "Preprints / Crossref"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "Preprints / Crossref",
         "kind": "automated",
         "recordId": "preprint-10.64898/2026.11.16.767030",
         "url": "https://doi.org/10.64898/2026.11.16.767030",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2802,18 +2852,18 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
         "recordId": "pubmed-43159496",
         "url": "https://doi.org/10.1126/sciadv.aei8773",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2851,66 +2901,18 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
         "recordId": "pubmed-43159252",
         "url": "https://doi.org/10.1016/j.celrep.2026.118411",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
-      }
-    ]
-  },
-  {
-    "id": "pubmed-43132847",
-    "url": "https://doi.org/10.1038/s41418-026-01936-x",
-    "doi": "10.1038/s41418-026-01936-x",
-    "pmid": "43132847",
-    "title": "Antagonistic SUMOylation and ubiquitination of ACSL4 control ferroptosis in colorectal cancer.",
-    "date": "2026-12-03",
-    "onlineDate": "2026-12-03",
-    "issueDate": "2026-12-03",
-    "datePrecision": "day",
-    "sourceType": "paper",
-    "relevance": 52,
-    "topics": [
-      "cancer translation"
-    ],
-    "takeaway": "Cell death and differentiation · Zhang J, Feng S, Shi G, Zhang H, Zhan W, Fu W, Li H, Wu A, Wang G, Hu J, Luo X",
-    "canonicalId": "doi:10.1038/s41418-026-01936-x",
-    "canonicalIdKind": "doi",
-    "documentType": "unknown",
-    "documentTypeBasis": "pubmed-publication-type-unspecific",
-    "documentSignals": [
-      "pubtype:journal article"
-    ],
-    "evidenceGrade": null,
-    "evidenceGradeBasis": "unassessed",
-    "reviewStatus": "automated",
-    "sourceName": "PubMed",
-    "stale": false,
-    "freshnessState": "current",
-    "staleSourceNames": [],
-    "freshSourceNames": [
-      "PubMed"
-    ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
-    "sources": [
-      {
-        "route": "PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-43132847",
-        "url": "https://doi.org/10.1038/s41418-026-01936-x",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
-        "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2947,18 +2949,18 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
         "recordId": "pubmed-43141036",
         "url": "https://doi.org/10.1016/j.isci.2026.118356",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -2995,18 +2997,18 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
         "recordId": "pubmed-43155268",
         "url": "https://doi.org/10.1007/s00018-026-06441-5",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -3044,18 +3046,18 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
         "recordId": "pubmed-43156574",
         "url": "https://doi.org/10.3389/fvets.2026.2014968",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -3090,18 +3092,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07412574",
         "url": "https://clinicaltrials.gov/study/NCT07412574",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -3137,115 +3139,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06048367",
         "url": "https://clinicaltrials.gov/study/NCT06048367",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
-      }
-    ]
-  },
-  {
-    "id": "pubmed-43137472",
-    "url": "https://doi.org/10.1096/fj.202603984R",
-    "doi": "10.1096/fj.202603984R",
-    "pmid": "43137472",
-    "title": "Tumor-Targeted DKK1 Inhibition Sensitizes Pancreatic Cancer to Ferroptosis via the JAK2/STAT3/NCOA4 Axis.",
-    "date": "2026-12-10",
-    "onlineDate": null,
-    "issueDate": "2026-12-15",
-    "datePrecision": "day",
-    "sourceType": "paper",
-    "relevance": 50,
-    "topics": [
-      "iron homeostasis",
-      "cancer translation"
-    ],
-    "takeaway": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology · Yin Z, Wang D, Chen S, Dai P, Quan Z, Ji X, Zhang Z, Yu L, Xu K, Chen L, Guo R, Liu J",
-    "canonicalId": "doi:10.1096/fj.202603984r",
-    "canonicalIdKind": "doi",
-    "documentType": "unknown",
-    "documentTypeBasis": "pubmed-publication-type-unspecific",
-    "documentSignals": [
-      "pubtype:journal article"
-    ],
-    "evidenceGrade": null,
-    "evidenceGradeBasis": "unassessed",
-    "reviewStatus": "automated",
-    "sourceName": "PubMed",
-    "stale": false,
-    "freshnessState": "current",
-    "staleSourceNames": [],
-    "freshSourceNames": [
-      "PubMed"
-    ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
-    "sources": [
-      {
-        "route": "PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-43137472",
-        "url": "https://doi.org/10.1096/fj.202603984R",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
-        "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
-      }
-    ]
-  },
-  {
-    "id": "pubmed-43135966",
-    "url": "https://doi.org/10.1177/03913988261506550",
-    "doi": "10.1177/03913988261506550",
-    "pmid": "43135966",
-    "title": "Association between transferrin saturation and arteriovenous fistula stenosis in hemodialysis patients.",
-    "date": "2026-12-04",
-    "onlineDate": "2026-12-04",
-    "issueDate": "2026-12-04",
-    "datePrecision": "day",
-    "sourceType": "paper",
-    "relevance": 50,
-    "topics": [
-      "iron homeostasis"
-    ],
-    "takeaway": "The International journal of artificial organs · Yang LY, Lee KN, Chen CA",
-    "canonicalId": "doi:10.1177/03913988261506550",
-    "canonicalIdKind": "doi",
-    "documentType": "unknown",
-    "documentTypeBasis": "pubmed-publication-type-unspecific",
-    "documentSignals": [
-      "pubtype:journal article"
-    ],
-    "evidenceGrade": null,
-    "evidenceGradeBasis": "unassessed",
-    "reviewStatus": "automated",
-    "sourceName": "PubMed",
-    "stale": false,
-    "freshnessState": "current",
-    "staleSourceNames": [],
-    "freshSourceNames": [
-      "PubMed"
-    ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
-    "sources": [
-      {
-        "route": "PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-43135966",
-        "url": "https://doi.org/10.1177/03913988261506550",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
-        "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -3281,18 +3186,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07733063",
         "url": "https://clinicaltrials.gov/study/NCT07733063",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -3328,18 +3233,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06554392",
         "url": "https://clinicaltrials.gov/study/NCT06554392",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -3374,18 +3279,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07686887",
         "url": "https://clinicaltrials.gov/study/NCT07686887",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -3420,18 +3325,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06896383",
         "url": "https://clinicaltrials.gov/study/NCT06896383",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   },
@@ -3467,18 +3372,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-    "lastAttemptAt": "2026-12-10T02:59:37.446Z",
+    "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+    "lastAttemptAt": "2026-12-10T22:41:02.553Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT04378075",
         "url": "https://clinicaltrials.gov/study/NCT04378075",
-        "retrievedAt": "2026-12-10T02:59:37.446Z",
+        "retrievedAt": "2026-12-10T22:41:02.553Z",
         "stale": false,
-        "lastSuccessAt": "2026-12-10T02:59:37.446Z",
-        "lastAttemptAt": "2026-12-10T02:59:37.446Z"
+        "lastSuccessAt": "2026-12-10T22:41:02.553Z",
+        "lastAttemptAt": "2026-12-10T22:41:02.553Z"
       }
     ]
   }
