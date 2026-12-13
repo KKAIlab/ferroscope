@@ -55,17 +55,6 @@
     "draftedAt": "2026-11-02"
   },
   {
-    "canonicalId": "doi:10.1021/acschembio.6c00581",
-    "recordId": "pubmed-42874009",
-    "title": "Pooled Screening of Cancer Cell Lines Identifies Vulnerability to Polyunsaturated Fatty-Acid-Induced Ferroptosis.",
-    "takeaway": "A barcoded, pooled screen across 554 cancer cell lines from 19 lineages finds a subset sensitive to polyunsaturated fatty acids at physiological concentrations, with PUFA treatment alone sufficient to induce ferroptosis in lines that are also vulnerable to GPX4 inhibition. PUFA sensitivity is positively associated with FABP1 expression, conjugated linolenic acids also induce ferroptosis, and a genome-wide CRISPR screen in ES2 cells defines a pro-ferroptosis route converting PUFAs to membrane phospholipids and an anti-ferroptosis route diverting them to lipid droplets.",
-    "caveat": "The dataset is cultured cell lines; the FABP1 link is reported as a positive association across lines rather than a tested mechanism, and the abstract suggests the dietary-metabolite therapeutic avenue rather than showing it in animals.",
-    "basis": "abstract",
-    "status": "ai-draft",
-    "draftedBy": "Claude (weekly reading round, abstract only)",
-    "draftedAt": "2026-11-02"
-  },
-  {
     "canonicalId": "doi:10.1126/science.aec5473",
     "recordId": "pubmed-42784683",
     "title": "Mammals produce cyclo-octasulfur to suppress lipid peroxidation and ferroptosis.",
@@ -104,17 +93,6 @@
     "title": "PLA2G2F suppresses ferroptosis through phospholipid remodeling.",
     "takeaway": "Identifies the secretory phospholipase PLA2G2F as a ferroptosis suppressor in bladder cancer that acts intracellularly from the endoplasmic reticulum. The abstract reports that PPARG upregulates PLA2G2F and that PPARG-mediated ferroptosis resistance largely depends on it, that lipidomic profiling indicates PLA2G2F preferentially acts on ether-linked PUFA phospholipids to shrink the peroxidation-prone pool, and that inhibiting PPARG signaling or PLA2G2F sensitizes bladder cancer cells to ferroptosis.",
     "caveat": "Shown in bladder cancer; the preferential action on ether-linked PUFA phospholipids is what the abstract says the lipidomic profiling \"suggests,\" and the sensitization is reported in bladder cancer cells.",
-    "basis": "abstract",
-    "status": "ai-draft",
-    "draftedBy": "Claude (weekly reading round, abstract only)",
-    "draftedAt": "2026-11-02"
-  },
-  {
-    "canonicalId": "doi:10.1016/j.cell.2026.09.045",
-    "recordId": "pubmed-42914976",
-    "title": "Cell-state-specific metabolic networks govern ferroptosis versus apoptosis in small cell lung cancer.",
-    "takeaway": "In small cell lung cancer, integrated transcriptomic and metabolomic analysis finds a universal dependency on exogenous cysteine/cystine across neuroendocrine and non-neuroendocrine states. On cysteine depletion, ASCL1-low cells undergo ferroptosis while ASCL1-high cells undergo apoptosis and resist ferroptosis, a resistance the abstract attributes to ASCL1 directly activating GCH1 and raising BH4/BH2 antioxidants; combining cysteine depletion with inhibition of BH4/BH2 synthesis reduced tumor growth in patient-derived xenografts.",
-    "caveat": "Demonstrated in small cell lung cancer models, including defined cell states and patient-derived xenografts; the cell-death switch and the ASCL1-GCH1-BH4 mechanism are shown for SCLC and not claimed beyond it.",
     "basis": "abstract",
     "status": "ai-draft",
     "draftedBy": "Claude (weekly reading round, abstract only)",
@@ -275,17 +253,6 @@
     "draftedAt": "2026-11-22"
   },
   {
-    "canonicalId": "doi:10.1038/s41586-026-10981-y",
-    "recordId": "pubmed-42686909",
-    "title": "Intracellular complement factor H protects neurons during CNS inflammation.",
-    "takeaway": "Identifies a non-canonical, intracellular job for complement factor H inside neurons. Single-nucleus RNA sequencing of retinal ganglion cells from multiple sclerosis donors and controls found CFH expression strongly correlated with resilience to degeneration, and CFH was induced in retinal and other CNS neurons under inflammatory and oxidative stress, where it limited reactive oxygen species and lipid peroxidation from the endoplasmic reticulum. Protection required its C-terminal SCR20 domain and held without CFH secretion and without complement component C3.",
-    "caveat": "The human evidence is a correlation between CFH expression and resilience in donor retinal ganglion cells, with mechanism worked out in mouse and human neurons; ferroptosis enters as the abstract describing the endoplasmic reticulum as a major site of lipid peroxidation during neuronal ferroptosis, and the implication for MS therapy is stated as an implication.",
-    "basis": "abstract",
-    "status": "ai-draft",
-    "draftedBy": "Claude (weekly reading round, abstract only)",
-    "draftedAt": "2026-11-22"
-  },
-  {
     "canonicalId": "doi:10.1038/s41586-026-11333-6",
     "recordId": "pubmed-43052444",
     "title": "Ferroptosis in cancer cells triggers PGE(2) production for tumour immune escape.",
@@ -319,17 +286,6 @@
     "draftedAt": "2026-11-29"
   },
   {
-    "canonicalId": "doi:10.1016/j.it.2026.10.007",
-    "recordId": "pubmed-42995117",
-    "title": "The immune code of metal-dependent cell death.",
-    "takeaway": "A short opinion piece proposing how to think about why metal-dependent cell death sometimes provokes immune recognition, sometimes suppresses it, and sometimes evades it. The authors suggest these divergent outcomes reflect two interacting sources of information — the signals dying cells generate, and changes in metal availability and localization that shape how those signals are perceived — and that it is their integration, rather than the death pathway itself, that may determine immunogenicity.",
-    "caveat": "The abstract is written entirely as a proposal (\"We propose\", \"may determine\") and presents no supporting experiments, so what it offers is a framework to be tested.",
-    "basis": "abstract",
-    "status": "ai-draft",
-    "draftedBy": "Claude (weekly reading round, abstract only)",
-    "draftedAt": "2026-11-29"
-  },
-  {
     "canonicalId": "doi:10.1038/s41375-026-03122-x",
     "recordId": "pubmed-42693162",
     "title": "Csnk1a1 E98 mutations rewire signaling and metabolism in del(5q) myelodysplastic neoplasms.",
@@ -339,5 +295,38 @@
     "status": "ai-draft",
     "draftedBy": "Claude (weekly reading round, abstract only)",
     "draftedAt": "2026-11-29"
+  },
+  {
+    "canonicalId": "doi:10.1016/j.molcel.2026.11.014",
+    "recordId": "pubmed-43132017",
+    "title": "Elemental protection against ferroptosis.",
+    "takeaway": "A short commentary on someone else's paper, not new findings: it highlights Barayeu et al.'s report in Science that nitric oxide synthases generate cyclo-octasulfur (S8), which serves as a reservoir for radical-trapping hydropolysulfides that suppress lipid peroxidation and ferroptosis, and frames elemental sulfur — long associated with microbial bioenergetics — as an unexpected part of mammalian antioxidant defence.",
+    "caveat": "The abstract presents this as commentary on a recent Science publication it cites rather than reporting experiments, and the work it discusses is the S8 paper already drafted separately here as doi:10.1126/science.aec5473, so the two records cover the same finding.",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-12-13"
+  },
+  {
+    "canonicalId": "doi:10.1016/j.chembiol.2026.11.002",
+    "recordId": "pubmed-43118921",
+    "title": "Gold-masked thiomalate induces ferroptosis through GPX4 inhibition.",
+    "takeaway": "Shows that sodium aurothiomalate, a gold-containing drug approved for rheumatoid arthritis, acts as a multi-target ferroptosis inducer that lowers GPX4, GPX1 and PRDX6 protein levels, and that combining it with ferric ammonium citrate synergistically reduced tumour growth in neuroblastoma and acute myeloid leukaemia preclinical models. Against the prevailing view, the authors trace the mechanism not to the gold but to thiomalate-mediated covalent modification of the GPX4 active-site selenocysteine and other critical cysteines, which destroys enzymatic activity, destabilises the protein and compromises phospholipid binding.",
+    "caveat": "The efficacy is in neuroblastoma and AML preclinical models and the potency is described as low-micromolar; the role of gold as a transient thiol-masking agent is put forward as a mechanistic model the authors \"propose\" as a basis for designing thiol-based inhibitors.",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-12-13"
+  },
+  {
+    "canonicalId": "doi:10.1016/j.cell.2026.11.013",
+    "recordId": "pubmed-43139035",
+    "title": "PSTK governs redox-sensitive forms of cell death.",
+    "takeaway": "Identifies the selenocysteine-biosynthesis enzyme PSTK as a gatekeeper of two different oxidative cell-death pathways: deleting it induces ferroptosis through loss of GPX4, while limiting glutathione in PSTK-deficient cells instead uncovers a death driven by TXNRD1 inactivation, marked by widespread protein S-cysteinylation and terminal features shared with disulfidptosis. Disrupting selenocysteine incorporation reproduced these vulnerabilities in vivo, combined PSTK depletion and GSH limitation produced potent tumour regression, and a rationally designed PSTK-targeting compound phenocopied that synergy.",
+    "caveat": "The abstract reports that disrupting selenocysteine incorporation in vivo made the kidney particularly susceptible to selenoproteome collapse, so the same mechanism that drives the tumour regression also carries an organ vulnerability on the authors' own account.",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-12-13"
   }
 ]
