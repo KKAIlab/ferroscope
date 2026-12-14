@@ -1,26 +1,38 @@
 {
-  "generatedAt": "2026-12-07T17:16:52.067Z",
+  "generatedAt": "2026-12-14T22:58:32.821Z",
   "generator": "scripts/build-enrichment-queue.mjs",
   "status": "pre-read work list — no entry here carries any review state",
   "minRelevance": 65,
-  "candidateCount": 32,
+  "candidateCount": 31,
   "candidates": [
     {
-      "canonicalId": "doi:10.1021/acschembio.6c00581",
-      "recordId": "pubmed-42874009",
-      "title": "Pooled Screening of Cancer Cell Lines Identifies Vulnerability to Polyunsaturated Fatty-Acid-Induced Ferroptosis.",
-      "date": "2026-11-20",
+      "canonicalId": "doi:10.1038/s41589-026-02393-w",
+      "recordId": "pubmed-43167370",
+      "title": "Frontiers in ferroptosis research.",
+      "date": "2026-12-10",
       "sourceType": "paper",
       "documentType": "unknown",
       "relevance": 92,
       "trackedLabs": [
-        "Yilong Zou"
+        "Yilong Zou",
+        "Ken-ichi Yamada",
+        "Marcus Conrad",
+        "James Olzmann",
+        "Maria Fedorova",
+        "Derek Pratt",
+        "Raphaël Rodriguez",
+        "Eikan Mishima",
+        "Brent Stockwell",
+        "Scott Dixon",
+        "Ana García-Sáez",
+        "Jessalyn Ubellacker",
+        "Boyi Gan"
       ],
-      "url": "https://doi.org/10.1021/acschembio.6c00581",
-      "doi": "10.1021/acschembio.6c00581",
-      "pmid": "42874009",
-      "takeaway": "ACS chemical biology · Laboratory watch match: Yilong Zou.",
-      "abstract": "Polyunsaturated fatty acids (PUFAs) are essential nutrients supporting numerous cellular processes in normal and neoplastic cells, yet PUFA-containing phospholipids predispose cells to ferroptosis. How cancer cells from various lineages or genetic backgrounds proliferate in the presence of PUFA remains poorly understood. Here, by systematically profiling various fatty acids using a barcoded and pooled cancer cell line library, we show that a subset of cell lines is sensitive to PUFA treatment at concentrations comparable to physiological levels. We demonstrate that PUFA treatment alone is sufficient to induce ferroptosis in these cell lines that are also vulnerable to GPX4 inhibition. By correlating patterns of PUFA sensitivity with cancer cell line features including basal mRNA transcript levels, we show that PUFA sensitivity is positively associated with fatty acid binding protein 1 (FABP1) expression. Additionally, by profiling a diverse collection of fatty acids and analogs, we find that ferroptosis in cancer cells can be effectively induced by conjugated linolenic acids, in addition to PUFAs containing 1,4-pentadiene groups. Genome-wide CRISPR modifier screens in the PUFA-sensitive ES2 cells reveal a pro-ferroptosis pathway defined by enzymes that convert PUFAs to membrane-associated phospholipids, and an anti-ferroptosis pathway that segregates PUFAs by delivering them to lipid droplets. Together, we present the first comprehensive data set of PUFA-induced ferroptosis sensitivity in a collection of 554 cell lines from 19 primary lineages and suggest a potential therapeutic avenue to induce tumor cell ferroptosis using dietary metabolites."
+      "url": "https://doi.org/10.1038/s41589-026-02393-w",
+      "doi": "10.1038/s41589-026-02393-w",
+      "pmid": "43167370",
+      "takeaway": "Nature chemical biology · Laboratory watch match: Yilong Zou, Ken-ichi Yamada, Marcus Conrad, James Olzmann, Maria Fedorova, Derek Pratt, Raphaël Rodriguez, Eikan Mishima, Brent Stockwell, Scott Dixon, Ana García-Sáez, Jessalyn Ubellacker, Boyi Gan.",
+      "abstract": null
     },
     {
       "canonicalId": "doi:10.1039/d6cb00321d",
@@ -109,6 +121,25 @@
       "pmid": "42784683",
       "takeaway": "Science (New York, N.Y.) · Laboratory watch match: Marcus Conrad, James Olzmann, Eikan Mishima.",
       "abstract": "Elemental sulfur is an evolutionarily ancient metabolite, yet its generation, storage, and function in animals have remained unclear. We show that mammals harbor elemental sulfur in the form of its most stable allotrope, cyclo-octasulfur (S8). We found that S8 accumulates to millimolar concentrations in mitochondrial membranes and in lipid droplets in both mouse and human cells. We further identified lipid droplet-associated nitric oxide synthase as a source of S8 biosynthesis and found that S8 accumulation in lipid droplets limits lipid peroxidation and suppresses ferroptosis. Accordingly, intra-articular injection of solubilized S8 reduces lipid peroxidation in a mouse model of osteoarthritis. Together, these findings reveal an endogenous pool of S8 in mammals that may protect cells from oxidative membrane damage by modulating cellular sensitivity to ferroptosis."
+    },
+    {
+      "canonicalId": "doi:10.1126/science.aei8587",
+      "recordId": "pubmed-43165685",
+      "title": "Androgen deprivation induces prostate epithelial ferroptosis.",
+      "date": "2026-12-10",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 89,
+      "trackedLabs": [
+        "Valerian Kagan",
+        "Brent Stockwell",
+        "Hülya Bayır"
+      ],
+      "url": "https://doi.org/10.1126/science.aei8587",
+      "doi": "10.1126/science.aei8587",
+      "pmid": "43165685",
+      "takeaway": "Science (New York, N.Y.) · Laboratory watch match: Valerian Kagan, Brent Stockwell, Hülya Bayır.",
+      "abstract": "The mechanisms by which sex hormones maintain tissue integrity-and by which their disruption promotes cancer-are of central biological interest. In men, androgens are crucial for prostate development, homeostasis, and cancer. In this study, we show that androgen deprivation induces luminal epithelial cell death in normal prostate and prostate tumors through ferroptosis. Using genetically engineered mice and human organotypic cultures, we demonstrate that androgen receptor (AR) signaling maintains prostate homeostasis through an intrinsic luminal epithelial pathway downstream of the transcription factor NK3 homeobox 1 (NKX3.1) and an extrinsic stromal signal mediated by the secreted factor pleiotrophin. These AR-dependent pathways coordinately regulate monounsaturated fatty acid phospholipid biosynthesis and glutathione peroxidase 4 (GPX4) expression to suppress ferroptosis. Our findings reveal epithelial and stromal sex hormone-regulated programs governing tissue homeostasis and suggest pharmacological and/or dietary modulation of ferroptosis as a therapeutic strategy for prostate cancer."
     },
     {
       "canonicalId": "doi:10.1073/pnas.2616933123",
@@ -212,23 +243,6 @@
       "pmid": "42486993",
       "takeaway": "Nature structural & molecular biology · Laboratory watch match: Brent Stockwell, Xuejun Jiang.",
       "abstract": "Ferroptosis is an iron-dependent form of regulated cell death driven by phospholipid peroxidation, and it has emerged as a potential therapeutic vulnerability of cancer. Here we identify the secretory phospholipase PLA2G2F (phospholipase A2 group IIF) as a ferroptosis suppressor in bladder cancer and elucidate its regulation and mechanism of action. PLA2G2F functions through an intracellular mechanism by localizing to the endoplasmic reticulum to inhibit ferroptosis. Our genetic and pharmacological analyses reveal that peroxisome proliferator-activated receptor &#x3b3; (PPARG), a nuclear hormone receptor and transcription factor previously implicated in ferroptosis regulation, upregulates PLA2G2F and that PPARG-mediated ferroptosis resistance is largely dependent on PLA2G2F in bladder cancer. Further, lipidomic profiling suggests that PLA2G2F preferentially acts on ether-linked phospholipids containing polyunsaturated fatty acids, thereby reducing the pool of peroxidation-prone polyunsaturated fatty acid-containing phospholipids. Together, our findings establish PLA2G2F as an endoplasmic reticulum-resident ferroptosis suppressor regulated by PPARG and show that inhibiting PPARG signaling or PLA2G2F activity can sensitize bladder cancer cells to ferroptosis induction."
-    },
-    {
-      "canonicalId": "doi:10.1016/j.cell.2026.09.045",
-      "recordId": "pubmed-42914976",
-      "title": "Cell-state-specific metabolic networks govern ferroptosis versus apoptosis in small cell lung cancer.",
-      "date": "2026-10-23",
-      "sourceType": "paper",
-      "documentType": "unknown",
-      "relevance": 86,
-      "trackedLabs": [
-        "Scott Dixon"
-      ],
-      "url": "https://doi.org/10.1016/j.cell.2026.09.045",
-      "doi": "10.1016/j.cell.2026.09.045",
-      "pmid": "42914976",
-      "takeaway": "Cell · Laboratory watch match: Scott Dixon.",
-      "abstract": "Cellular heterogeneity and plasticity are hallmarks of cancer that contribute to tumor growth and therapy resistance. Here, we investigated metabolic heterogeneity in small cell lung cancer (SCLC), an aggressive cancer type with considerable plasticity between neuroendocrine (NE) and non-NE cellular states. Through integrated transcriptomic and metabolomic analyses, we identified a universal dependency on exogenous cysteine/cystine (Cys) across all NE/non-NE SCLC cell states. Notably, NE and non-NE cells with low ASCL1 transcription factor levels underwent ferroptosis upon Cys depletion, whereas ASCL1high cells underwent apoptosis while remaining resistant to ferroptosis. This ferroptosis resistance was driven by the direct transcriptional activation of GCH1 by ASCL1, resulting in increased levels of the antioxidants BH4/BH2. Accordingly, combined Cys depletion and inhibition of BH4/BH2 synthesis reduced tumor growth in patient-derived xenografts. These findings demonstrate that metabolic state influences cell-death susceptibility in SCLC and provide a rationale for therapeutic strategies that exploit these metabolic differences."
     },
     {
       "canonicalId": "doi:10.70401/fos.2026.0048",
@@ -489,23 +503,6 @@
       "abstract": "Selenium sustains redox homeostasis through selenoprotein synthesis, including glutathione (GSH) peroxidase 4 (GPX4), a guardian against ferroptosis. Although GPX4 inactivation triggers ferroptosis in vitro, tumors often evade it in vivo, suggesting that upstream selenocysteine (Sec) metabolism more broadly governs redox-dependent cell fate. Here, we identify the Sec-biosynthesis enzyme phosphoseryl-tRNA[Ser]Sec kinase (PSTK) as a gatekeeper of two oxidative cell-death pathways. While PSTK deletion induces ferroptosis via GPX4 loss, GSH limitation in PSTK-deficient cells uncovers an alternative oxidative death driven by thioredoxin reductase 1 (TXNRD1) inactivation and characterized by widespread protein S-cysteinylation and terminal features shared with disulfidptosis. Disrupting Sec incorporation recapitulates these redox vulnerabilities in vivo, rendering the kidney particularly susceptible to selenoproteome collapse. Combined PSTK depletion and GSH limitation induce potent tumor regression, a synergy phenocopied by a rationally designed PSTK-targeting compound. Thus, targeting Sec-biosynthesis coordinately impairs redox-regulating selenoenzymes, exposing a vulnerability that ferroptosis-targeted single strategies have failed to exploit."
     },
     {
-      "canonicalId": "doi:10.1038/s41586-026-10981-y",
-      "recordId": "pubmed-42686909",
-      "title": "Intracellular complement factor H protects neurons during CNS inflammation.",
-      "date": "2026-09-02",
-      "sourceType": "paper",
-      "documentType": "unknown",
-      "relevance": 78,
-      "trackedLabs": [
-        "Marcus Conrad"
-      ],
-      "url": "https://doi.org/10.1038/s41586-026-10981-y",
-      "doi": "10.1038/s41586-026-10981-y",
-      "pmid": "42686909",
-      "takeaway": "Nature · Laboratory watch match: Marcus Conrad.",
-      "abstract": "Neurodegeneration is a major driver of disability in multiple sclerosis (MS), the most common chronic inflammatory disease of the central nervous system (CNS)1. Retinal ganglion cells (RGCs), a heterogeneous neuronal population in the eye, undergo degeneration in MS and provide a model to study neuronal subtype-specific resilience to inflammatory injury2. However, the neuron-intrinsic mechanisms underlying differential vulnerability remain unclear. Here we identify a neuroprotective role for intracellular complement factor H (CFH) in neurons. Using single-nucleus RNA-sequencing analysis of RGCs from donors with MS and control individuals, we found that CFH expression was strongly correlated with intrinsic resilience to RGC degeneration. Mechanistically, CFH was induced in retinal and other CNS neurons in response to inflammatory and oxidative stress, where it limited reactive oxygen species accumulation and lipid peroxidation. CFH localized to the endoplasmic reticulum, a major site of lipid peroxidation during neuronal ferroptosis. Its protective activity was dependent on its C-terminal SCR20 domain, was independent of CFH secretion and was preserved in the absence of complement component C3. These findings reveal a non-canonical intracellular function of CFH in neurons. Together, our results identify CFH as a key mediator of neuronal resilience across the CNS in mice and humans and provide mechanistic insight into inflammatory neurodegeneration with implications for MS therapy and neuroprotection more broadly."
-    },
-    {
       "canonicalId": "doi:10.1016/j.chembiol.2026.07.001",
       "recordId": "pubmed-42532041",
       "title": "Resolving the subcellular redox landscape of Coenzyme Q.",
@@ -525,21 +522,21 @@
       "abstract": "Coenzyme Q (CoQ) is an essential electron carrier and lipophilic antioxidant whose biological functions depend on its redox state. However, accurate measurement of reduced and oxidized CoQ is hindered by rapid ex vivo oxidation during sample preparation and analysis. Here, we develop a dual-isotope-based oxidation-correction LC-MS/MS platform that enables accurate quantification of CoQ redox status across diverse biological matrices. Coupled with rapid subcellular fractionation, this approach resolves cytosolic and mitochondrial CoQ pools and reveals that the CoQ10H2/CoQ10 ratio is substantially higher in the cytosol than in mitochondria. During ferroptosis, compartment-specific remodeling of CoQ redox status is observed, consistent with distinct roles for CoQ in plasma membrane and mitochondrial biology. The platform also enables robust analysis of plasma CoQ redox status in mouse and human samples. These advances provide a broadly applicable approach for studying redox biology, ferroptosis, mitochondrial metabolism, and biomarker discovery."
     },
     {
-      "canonicalId": "doi:10.1016/j.it.2026.10.007",
-      "recordId": "pubmed-42995117",
-      "title": "The immune code of metal-dependent cell death.",
-      "date": "2026-11-06",
-      "sourceType": "paper",
-      "documentType": "unknown",
-      "relevance": 73,
+      "canonicalId": "doi:10.64898/2026.07.10.737883",
+      "recordId": "pubmed-42523398",
+      "title": "Concurrent Stereotactic Body Radiation Therapy and KRAS Inhibition Synergistically Improve Pre-clinical Pancreatic Cancer Treatment.",
+      "date": "2026-07-13",
+      "sourceType": "preprint",
+      "documentType": "preprint",
+      "relevance": 74,
       "trackedLabs": [
-        "Daolin Tang · Rui Kang"
+        "Boyi Gan"
       ],
-      "url": "https://doi.org/10.1016/j.it.2026.10.007",
-      "doi": "10.1016/j.it.2026.10.007",
-      "pmid": "42995117",
-      "takeaway": "Trends in immunology · Laboratory watch match: Daolin Tang · Rui Kang.",
-      "abstract": "Metal-dependent cell death can provoke, suppress, or evade immune recognition. We propose that these divergent outcomes reflect two interacting sources of information: signals generated by dying cells and changes in metal availability and localization that shape their perception. Their integration, rather than the death pathway alone, may determine immunogenicity."
+      "url": "https://doi.org/10.64898/2026.07.10.737883",
+      "doi": "10.64898/2026.07.10.737883",
+      "pmid": "42523398",
+      "takeaway": "bioRxiv : the preprint server for biology · Laboratory watch match: Boyi Gan.",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most challenging cancers to treat due to the dismal survival rate, poor post-treatment outcome and profound resistance to a wide range of therapies. With mutant KRAS being a key driver, small molecule inhibitors targeting KRAS or pan-RAS (KRASi) have demonstrated exciting preclinical and early clinical anti-tumor efficacy, and the pan-RAS(ON) inhibitor daraxonrasib (RMC-6236) recently achieved Phase 3 clinically meaningful improvements in patient survival compared to chemotherapy. But resistance to RAS/KRAS inhibitor inevitably develops, which limits and compromises the treatment outcome. In this study, we investigated the combination of stereotactic body radiation therapy (SBRT) and KRAS inhibition (MRTX1133 and daraxonrasib) in the treatment of preclinical PDAC models. We found that this combination strategy synergistically suppresses PDAC cell growth in vitro and enhances tumor control while minimizing local recurrence in orthotopically implanted KPC (LSL-KrasG12D/+;Trp53R172H/+;Pdx1-Cre) murine PDAC tumors in vivo. As radiation therapy (RT) induces ferroptosis in multiple cancer types and mutant KRAS promotes various anti-ferroptotic mechanisms, we tested the role of ferroptosis in promoting tumor-control efficacy. Intriguingly, the addition of a ferroptosis inhibitor, liproxstatin-1, to the combination therapy significantly abrogated the in vivo synergism between SBRT and KRAS inhibition, suggesting that treatment-induced ferroptosis at least partially drives the synergistic efficacy of this combination strategy. Our study indicates that this SBRT-KRASi combination has the potential to overcome treatment resistance and improve outcomes in PDAC patients. These data directly support the design of a planned multicenter Phase 2 clinical trial with this combination strategy in locally advanced PDAC."
     },
     {
       "canonicalId": "doi:10.1038/s41375-026-03122-x",
