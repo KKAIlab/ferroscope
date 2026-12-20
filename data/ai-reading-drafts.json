@@ -77,17 +77,6 @@
     "draftedAt": "2026-11-02"
   },
   {
-    "canonicalId": "doi:10.1021/acschembio.6c00583",
-    "recordId": "pubmed-42805600",
-    "title": "On the Inhibition of Lipid Peroxidation and Ferroptosis by Fatty Acids.",
-    "takeaway": "Tests whether replacing oxidizable PUFAs with non-oxidizable fatty acids is a general way to suppress ferroptosis by preparing cyclopropanated PUFAs (CP-PUFAs), predicted to be far less reactive to peroxyl radicals while keeping cis geometry. CP-PUFAs suppressed erastin2- and RSL3-induced ferroptosis in HT-1080 and HEK-293 cells much as deuterated PUFAs and MUFAs did while palmitate did not, with CP2-LA comparable to D-PUFAs but CP4-AA only modest, and lipidomics showed accompanying lipid remodeling.",
-    "caveat": "Tested in two cultured cell lines against two chemical inducers; the authors state the strategy is general only provided the non-oxidizable fatty acid can be used by biosynthetic machinery and is not lipotoxic at the concentrations needed for protection.",
-    "basis": "abstract",
-    "status": "ai-draft",
-    "draftedBy": "Claude (weekly reading round, abstract only)",
-    "draftedAt": "2026-11-02"
-  },
-  {
     "canonicalId": "doi:10.1038/s41594-026-01830-7",
     "recordId": "pubmed-42486993",
     "title": "PLA2G2F suppresses ferroptosis through phospholipid remodeling.",
@@ -328,5 +317,16 @@
     "status": "ai-draft",
     "draftedBy": "Claude (weekly reading round, abstract only)",
     "draftedAt": "2026-12-13"
+  },
+  {
+    "canonicalId": "doi:10.1126/science.aei8587",
+    "recordId": "pubmed-43165685",
+    "title": "Androgen deprivation induces prostate epithelial ferroptosis.",
+    "takeaway": "Shows that androgen deprivation kills luminal epithelial cells in normal prostate and in prostate tumours by ferroptosis, and traces how androgen receptor signalling normally prevents it: through an intrinsic luminal pathway downstream of NKX3.1 and an extrinsic stromal signal carried by secreted pleiotrophin. Working in genetically engineered mice and human organotypic cultures, the authors find these two AR-dependent routes together regulate monounsaturated fatty acid phospholipid biosynthesis and GPX4 expression to suppress ferroptosis.",
+    "caveat": "Shown in genetically engineered mice and human organotypic cultures; the abstract puts pharmacological or dietary modulation of ferroptosis for prostate cancer as something the findings \"suggest\" rather than something tested.",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-12-20"
   }
 ]
