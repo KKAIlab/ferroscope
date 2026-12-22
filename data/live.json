@@ -1,30 +1,41 @@
 [
   {
-    "id": "pubmed-42874009",
-    "url": "https://doi.org/10.1021/acschembio.6c00581",
-    "doi": "10.1021/acschembio.6c00581",
-    "pmid": "42874009",
-    "title": "Pooled Screening of Cancer Cell Lines Identifies Vulnerability to Polyunsaturated Fatty-Acid-Induced Ferroptosis.",
-    "date": "2026-11-20",
-    "onlineDate": null,
-    "issueDate": "2026-11-20",
+    "id": "pubmed-43167370",
+    "url": "https://doi.org/10.1038/s41589-026-02393-w",
+    "doi": "10.1038/s41589-026-02393-w",
+    "pmid": "43167370",
+    "title": "Frontiers in ferroptosis research.",
+    "date": "2026-12-10",
+    "onlineDate": "2026-12-10",
+    "issueDate": "2026-12-10",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 92,
     "topics": [
-      "lipid peroxidation",
-      "cancer translation",
-      "methods"
+      "ferroptosis"
     ],
     "trackedLabIds": [
-      "zou-westlake"
+      "zou-westlake",
+      "yamada-kyushu",
+      "conrad-helmholtz",
+      "olzmann-berkeley",
+      "fedorova-dresden",
+      "pratt-ottawa",
+      "rodriguez-curie",
+      "mishima-tohoku",
+      "stockwell-columbia",
+      "dixon-stanford",
+      "garcia-saez-mpi",
+      "ubellacker-harvard",
+      "gan-mdanderson"
     ],
-    "takeaway": "ACS chemical biology · Laboratory watch match: Yilong Zou.",
-    "canonicalId": "doi:10.1021/acschembio.6c00581",
+    "takeaway": "Nature chemical biology · Laboratory watch match: Yilong Zou, Ken-ichi Yamada, Marcus Conrad, James Olzmann, Maria Fedorova, Derek Pratt, Raphaël Rodriguez, Eikan Mishima, Brent Stockwell, Scott Dixon, Ana García-Sáez, Jessalyn Ubellacker, Boyi Gan.",
+    "canonicalId": "doi:10.1038/s41589-026-02393-w",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
     "documentSignals": [
+      "no-abstract",
       "pubtype:journal article"
     ],
     "evidenceGrade": null,
@@ -37,18 +48,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
-        "recordId": "pubmed-42874009",
-        "url": "https://doi.org/10.1021/acschembio.6c00581",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43167370",
+        "url": "https://doi.org/10.1038/s41589-026-02393-w",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -88,18 +99,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-43023136",
         "url": "https://doi.org/10.1039/d6cb00321d",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -140,18 +151,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42906540",
         "url": "https://doi.org/10.1016/j.cell.2026.09.053",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -193,20 +204,89 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42880285",
         "url": "https://doi.org/10.1016/j.cell.2026.09.040",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
+  },
+  {
+    "id": "pubmed-43211189",
+    "url": "https://doi.org/10.1021/jacs.6c14133",
+    "doi": "10.1021/jacs.6c14133",
+    "pmid": "43211189",
+    "title": "Basic Amines Confer Exceptional Potency to Ferroptosis Inhibitors.",
+    "date": "2026-12-18",
+    "onlineDate": "2026-12-18",
+    "issueDate": "2026-12-18",
+    "datePrecision": "day",
+    "sourceType": "paper",
+    "relevance": 90,
+    "topics": [
+      "ferroptosis"
+    ],
+    "trackedLabIds": [
+      "conrad-helmholtz",
+      "pratt-ottawa",
+      "dixon-stanford"
+    ],
+    "takeaway": "Journal of the American Chemical Society · Laboratory watch match: Marcus Conrad, Derek Pratt, Scott Dixon.",
+    "canonicalId": "doi:10.1021/jacs.6c14133",
+    "canonicalIdKind": "doi",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentSignals": [
+      "pubtype:journal article"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "Tracked labs / PubMed",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "Tracked labs / PubMed",
+      "PubMed"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "Tracked labs / PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43211189",
+        "url": "https://doi.org/10.1021/jacs.6c14133",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      },
+      {
+        "route": "PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43211189",
+        "url": "https://doi.org/10.1021/jacs.6c14133",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ],
+    "mergedFrom": [
+      "pubmed-43211189",
+      "pubmed-43211189"
+    ],
+    "alsoDiscoveredAutomatically": false
   },
   {
     "id": "pubmed-43052444",
@@ -243,89 +323,20 @@
     "freshnessState": "current",
     "staleSourceNames": [],
     "freshSourceNames": [
-      "Tracked labs / PubMed",
-      "PubMed"
-    ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
-    "sources": [
-      {
-        "route": "Tracked labs / PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-43052444",
-        "url": "https://doi.org/10.1038/s41586-026-11333-6",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
-        "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
-      },
-      {
-        "route": "PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-43052444",
-        "url": "https://doi.org/10.1038/s41586-026-11333-6",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
-        "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
-      }
-    ],
-    "mergedFrom": [
-      "pubmed-43052444",
-      "pubmed-43052444"
-    ],
-    "alsoDiscoveredAutomatically": false
-  },
-  {
-    "id": "pubmed-42784683",
-    "url": "https://doi.org/10.1126/science.aec5473",
-    "doi": "10.1126/science.aec5473",
-    "pmid": "42784683",
-    "title": "Mammals produce cyclo-octasulfur to suppress lipid peroxidation and ferroptosis.",
-    "date": "2026-09-24",
-    "onlineDate": "2026-09-24",
-    "issueDate": "2026-09-24",
-    "datePrecision": "day",
-    "sourceType": "paper",
-    "relevance": 90,
-    "topics": [
-      "lipid peroxidation"
-    ],
-    "trackedLabIds": [
-      "conrad-helmholtz",
-      "olzmann-berkeley",
-      "mishima-tohoku"
-    ],
-    "takeaway": "Science (New York, N.Y.) · Laboratory watch match: Marcus Conrad, James Olzmann, Eikan Mishima.",
-    "canonicalId": "doi:10.1126/science.aec5473",
-    "canonicalIdKind": "doi",
-    "documentType": "unknown",
-    "documentTypeBasis": "pubmed-publication-type-unspecific",
-    "documentSignals": [
-      "pubtype:journal article"
-    ],
-    "evidenceGrade": null,
-    "evidenceGradeBasis": "unassessed",
-    "reviewStatus": "automated",
-    "sourceName": "Tracked labs / PubMed",
-    "stale": false,
-    "freshnessState": "current",
-    "staleSourceNames": [],
-    "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
-        "recordId": "pubmed-42784683",
-        "url": "https://doi.org/10.1126/science.aec5473",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43052444",
+        "url": "https://doi.org/10.1038/s41586-026-11333-6",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -365,41 +376,43 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42616878",
         "url": "https://doi.org/10.1126/sciadv.aeg3424",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-42439891",
-    "url": "https://doi.org/10.1083/jcb.202606160",
-    "doi": "10.1083/jcb.202606160",
-    "pmid": "42439891",
-    "title": "More gas, fewer brakes: Mitochondria withhold CoQ at the cost of ferroptosis defense.",
-    "date": "2026-07-13",
-    "onlineDate": "2026-07-13",
-    "issueDate": "2026-08-03",
+    "id": "pubmed-43165685",
+    "url": "https://doi.org/10.1126/science.aei8587",
+    "doi": "10.1126/science.aei8587",
+    "pmid": "43165685",
+    "title": "Androgen deprivation induces prostate epithelial ferroptosis.",
+    "date": "2026-12-10",
+    "onlineDate": "2026-12-10",
+    "issueDate": "2026-12-10",
     "datePrecision": "day",
     "sourceType": "paper",
-    "relevance": 90,
+    "relevance": 89,
     "topics": [
-      "mitochondria"
+      "ferroptosis"
     ],
     "trackedLabIds": [
-      "angeli-wurzburg"
+      "kagan-pitt",
+      "stockwell-columbia",
+      "bayir-columbia"
     ],
-    "takeaway": "The Journal of cell biology · Laboratory watch match: José Pedro Friedmann Angeli.",
-    "canonicalId": "doi:10.1083/jcb.202606160",
+    "takeaway": "Science (New York, N.Y.) · Laboratory watch match: Valerian Kagan, Brent Stockwell, Hülya Bayır.",
+    "canonicalId": "doi:10.1126/science.aei8587",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -416,18 +429,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
-        "recordId": "pubmed-42439891",
-        "url": "https://doi.org/10.1083/jcb.202606160",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43165685",
+        "url": "https://doi.org/10.1126/science.aei8587",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -467,18 +480,70 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42814555",
         "url": "https://doi.org/10.1073/pnas.2616933123",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-42784683",
+    "url": "https://doi.org/10.1126/science.aec5473",
+    "doi": "10.1126/science.aec5473",
+    "pmid": "42784683",
+    "title": "Mammals produce cyclo-octasulfur to suppress lipid peroxidation and ferroptosis.",
+    "date": "2026-09-24",
+    "onlineDate": "2026-09-24",
+    "issueDate": "2026-09-24",
+    "datePrecision": "day",
+    "sourceType": "paper",
+    "relevance": 89,
+    "topics": [
+      "lipid peroxidation"
+    ],
+    "trackedLabIds": [
+      "olzmann-berkeley",
+      "mishima-tohoku"
+    ],
+    "takeaway": "Science (New York, N.Y.) · Laboratory watch match: James Olzmann, Eikan Mishima.",
+    "canonicalId": "doi:10.1126/science.aec5473",
+    "canonicalIdKind": "doi",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentSignals": [
+      "pubtype:journal article"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "Tracked labs / PubMed",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "Tracked labs / PubMed"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "Tracked labs / PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-42784683",
+        "url": "https://doi.org/10.1126/science.aec5473",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -519,41 +584,108 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42539267",
         "url": "https://doi.org/10.64898/2026.07.17.739092",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-42805600",
-    "url": "https://doi.org/10.1021/acschembio.6c00583",
-    "doi": "10.1021/acschembio.6c00583",
-    "pmid": "42805600",
-    "title": "On the Inhibition of Lipid Peroxidation and Ferroptosis by Fatty Acids.",
-    "date": "2026-10-16",
-    "onlineDate": null,
-    "issueDate": "2026-10-16",
+    "id": "pubmed-43193178",
+    "url": "https://doi.org/10.1002/chem.71991",
+    "doi": "10.1002/chem.71991",
+    "pmid": "43193178",
+    "title": "Structure-Reactivity-Potency Studies Reveal Key Determinant of the Remarkable Anti-Ferroptotic Activity of Metal Thiosemicarbazones.",
+    "date": "2026-12-15",
+    "onlineDate": "2026-12-15",
+    "issueDate": "2026-12-15",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 88,
     "topics": [
-      "lipid peroxidation"
+      "ferroptosis"
     ],
     "trackedLabIds": [
       "pratt-ottawa"
     ],
-    "takeaway": "ACS chemical biology · Laboratory watch match: Derek Pratt.",
-    "canonicalId": "doi:10.1021/acschembio.6c00583",
+    "takeaway": "Chemistry (Weinheim an der Bergstrasse, Germany) · Laboratory watch match: Derek Pratt.",
+    "canonicalId": "doi:10.1002/chem.71991",
+    "canonicalIdKind": "doi",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentSignals": [
+      "pubtype:journal article"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "Tracked labs / PubMed",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "Tracked labs / PubMed",
+      "PubMed"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "Tracked labs / PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43193178",
+        "url": "https://doi.org/10.1002/chem.71991",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      },
+      {
+        "route": "PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43193178",
+        "url": "https://doi.org/10.1002/chem.71991",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ],
+    "mergedFrom": [
+      "pubmed-43193178",
+      "pubmed-43193178"
+    ],
+    "alsoDiscoveredAutomatically": false
+  },
+  {
+    "id": "pubmed-43132017",
+    "url": "https://doi.org/10.1016/j.molcel.2026.11.014",
+    "doi": "10.1016/j.molcel.2026.11.014",
+    "pmid": "43132017",
+    "title": "Elemental protection against ferroptosis.",
+    "date": "2026-12-03",
+    "onlineDate": null,
+    "issueDate": "2026-12-03",
+    "datePrecision": "day",
+    "sourceType": "paper",
+    "relevance": 88,
+    "topics": [
+      "ferroptosis"
+    ],
+    "trackedLabIds": [
+      "pratt-ottawa"
+    ],
+    "takeaway": "Molecular cell · Laboratory watch match: Derek Pratt.",
+    "canonicalId": "doi:10.1016/j.molcel.2026.11.014",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -570,18 +702,69 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
-        "recordId": "pubmed-42805600",
-        "url": "https://doi.org/10.1021/acschembio.6c00583",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43132017",
+        "url": "https://doi.org/10.1016/j.molcel.2026.11.014",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-43118921",
+    "url": "https://doi.org/10.1016/j.chembiol.2026.11.002",
+    "doi": "10.1016/j.chembiol.2026.11.002",
+    "pmid": "43118921",
+    "title": "Gold-masked thiomalate induces ferroptosis through GPX4 inhibition.",
+    "date": "2026-12-01",
+    "onlineDate": "2026-12-01",
+    "issueDate": "2026-12-01",
+    "datePrecision": "day",
+    "sourceType": "paper",
+    "relevance": 88,
+    "topics": [
+      "GPX4"
+    ],
+    "trackedLabIds": [
+      "rodriguez-curie"
+    ],
+    "takeaway": "Cell chemical biology · Laboratory watch match: Raphaël Rodriguez.",
+    "canonicalId": "doi:10.1016/j.chembiol.2026.11.002",
+    "canonicalIdKind": "doi",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentSignals": [
+      "pubtype:journal article"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "Tracked labs / PubMed",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "Tracked labs / PubMed"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "Tracked labs / PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43118921",
+        "url": "https://doi.org/10.1016/j.chembiol.2026.11.002",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -621,69 +804,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42600612",
         "url": "https://doi.org/10.1016/j.cell.2026.07.040",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
-      }
-    ]
-  },
-  {
-    "id": "pubmed-42430517",
-    "url": "https://doi.org/10.1021/acs.jmedchem.6c01496",
-    "doi": "10.1021/acs.jmedchem.6c01496",
-    "pmid": "42430517",
-    "title": "Suppression of Lipid Peroxidation by Necrostatins and Their Potential for Dual Targeting of Ferroptosis and Necroptosis.",
-    "date": "2026-07-10",
-    "onlineDate": "2026-07-10",
-    "issueDate": "2026-07-23",
-    "datePrecision": "day",
-    "sourceType": "paper",
-    "relevance": 88,
-    "topics": [
-      "lipid peroxidation"
-    ],
-    "trackedLabIds": [
-      "pratt-ottawa"
-    ],
-    "takeaway": "Journal of medicinal chemistry · Laboratory watch match: Derek Pratt.",
-    "canonicalId": "doi:10.1021/acs.jmedchem.6c01496",
-    "canonicalIdKind": "doi",
-    "documentType": "unknown",
-    "documentTypeBasis": "pubmed-publication-type-unspecific",
-    "documentSignals": [
-      "pubtype:journal article"
-    ],
-    "evidenceGrade": null,
-    "evidenceGradeBasis": "unassessed",
-    "reviewStatus": "automated",
-    "sourceName": "Tracked labs / PubMed",
-    "stale": false,
-    "freshnessState": "current",
-    "staleSourceNames": [],
-    "freshSourceNames": [
-      "Tracked labs / PubMed"
-    ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
-    "sources": [
-      {
-        "route": "Tracked labs / PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-42430517",
-        "url": "https://doi.org/10.1021/acs.jmedchem.6c01496",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
-        "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -724,18 +856,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42922663",
         "url": "https://doi.org/10.64898/2026.09.01.748671",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -776,30 +908,30 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42486993",
         "url": "https://doi.org/10.1038/s41594-026-01830-7",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-42914976",
-    "url": "https://doi.org/10.1016/j.cell.2026.09.045",
-    "doi": "10.1016/j.cell.2026.09.045",
-    "pmid": "42914976",
-    "title": "Cell-state-specific metabolic networks govern ferroptosis versus apoptosis in small cell lung cancer.",
-    "date": "2026-10-23",
-    "onlineDate": "2026-10-23",
-    "issueDate": "2026-10-23",
+    "id": "pubmed-43199296",
+    "url": "https://doi.org/10.1016/j.trecan.2026.12.002",
+    "doi": "10.1016/j.trecan.2026.12.002",
+    "pmid": "43199296",
+    "title": "Prostaglandin E(2) links ferroptosis to tumor immune escape.",
+    "date": "2026-12-16",
+    "onlineDate": "2026-12-16",
+    "issueDate": "2026-12-16",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 86,
@@ -807,10 +939,10 @@
       "cancer translation"
     ],
     "trackedLabIds": [
-      "dixon-stanford"
+      "gan-mdanderson"
     ],
-    "takeaway": "Cell · Laboratory watch match: Scott Dixon.",
-    "canonicalId": "doi:10.1016/j.cell.2026.09.045",
+    "takeaway": "Trends in cancer · Laboratory watch match: Boyi Gan.",
+    "canonicalId": "doi:10.1016/j.trecan.2026.12.002",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -827,18 +959,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
-        "recordId": "pubmed-42914976",
-        "url": "https://doi.org/10.1016/j.cell.2026.09.045",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43199296",
+        "url": "https://doi.org/10.1016/j.trecan.2026.12.002",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -876,38 +1008,22 @@
     "freshnessState": "current",
     "staleSourceNames": [],
     "freshSourceNames": [
-      "Tracked labs / PubMed",
-      "PubMed"
+      "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-43061256",
         "url": "https://doi.org/10.70401/fos.2026.0048",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
-      },
-      {
-        "route": "PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-43061256",
-        "url": "https://doi.org/10.70401/fos.2026.0048",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
-        "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
-    ],
-    "mergedFrom": [
-      "pubmed-43061256",
-      "pubmed-43061256"
-    ],
-    "alsoDiscoveredAutomatically": false
+    ]
   },
   {
     "id": "pubmed-42509416",
@@ -945,18 +1061,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42509416",
         "url": "https://doi.org/10.1038/s41388-026-03921-7",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -996,18 +1112,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42669120",
         "url": "https://doi.org/10.1080/15548627.2026.2726089",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1047,18 +1163,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42551439",
         "url": "https://doi.org/10.1016/j.molcel.2026.07.018",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1099,18 +1215,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42914978",
         "url": "https://doi.org/10.1016/j.cell.2026.09.062",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1151,18 +1267,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42907496",
         "url": "https://doi.org/10.1038/s41556-026-02107-3",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1202,18 +1318,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42959090",
         "url": "https://doi.org/10.3389/fimmu.2026.1891865",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1253,18 +1369,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42817713",
         "url": "https://doi.org/10.1158/2159-8290.CD-26-0232",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1304,18 +1420,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42749797",
         "url": "https://doi.org/10.1038/s41586-026-11020-6",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1327,7 +1443,7 @@
     "title": "LncRNA CCDC152 coordinates a tumor-associated selenoprotein P cycle that sustains selenium-dependent redox homeostasis in glioblastoma.",
     "date": "2026-10-12",
     "onlineDate": "2026-10-12",
-    "issueDate": "2026-10-12",
+    "issueDate": "2026-12-01",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 82,
@@ -1356,18 +1472,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42874130",
         "url": "https://doi.org/10.1016/j.redox.2026.104438",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1407,18 +1523,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42623935",
         "url": "https://doi.org/10.1016/j.redox.2026.104352",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1458,18 +1574,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42290280",
         "url": "https://doi.org/10.1158/0008-5472.CAN-25-4954",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1481,7 +1597,7 @@
     "title": "Safe lysosomal sequestration of ferrous iron is mediated via cholesterol shielding and drives senescence and ferroptosis resistance.",
     "date": "2026-11-02",
     "onlineDate": "2026-11-02",
-    "issueDate": "2026-11-02",
+    "issueDate": "2026-12-01",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 81,
@@ -1509,18 +1625,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42972090",
         "url": "https://doi.org/10.1038/s44318-026-00939-1",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1561,30 +1677,30 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42527514",
         "url": "https://doi.org/10.1038/s43018-026-01224-0",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-42686909",
-    "url": "https://doi.org/10.1038/s41586-026-10981-y",
-    "doi": "10.1038/s41586-026-10981-y",
-    "pmid": "42686909",
-    "title": "Intracellular complement factor H protects neurons during CNS inflammation.",
-    "date": "2026-09-02",
-    "onlineDate": "2026-09-02",
-    "issueDate": "2026-10-01",
+    "id": "pubmed-43139035",
+    "url": "https://doi.org/10.1016/j.cell.2026.11.013",
+    "doi": "10.1016/j.cell.2026.11.013",
+    "pmid": "43139035",
+    "title": "PSTK governs redox-sensitive forms of cell death.",
+    "date": "2026-12-04",
+    "onlineDate": "2026-12-04",
+    "issueDate": "2026-12-04",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 78,
@@ -1592,10 +1708,12 @@
       "ferroptosis"
     ],
     "trackedLabIds": [
-      "conrad-helmholtz"
+      "conrad-helmholtz",
+      "mishima-tohoku",
+      "saito-tohoku"
     ],
-    "takeaway": "Nature · Laboratory watch match: Marcus Conrad.",
-    "canonicalId": "doi:10.1038/s41586-026-10981-y",
+    "takeaway": "Cell · Laboratory watch match: Marcus Conrad, Eikan Mishima, Yoshiro Saito.",
+    "canonicalId": "doi:10.1016/j.cell.2026.11.013",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -1612,18 +1730,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
-        "recordId": "pubmed-42686909",
-        "url": "https://doi.org/10.1038/s41586-026-10981-y",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43139035",
+        "url": "https://doi.org/10.1016/j.cell.2026.11.013",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1635,20 +1753,18 @@
     "title": "Resolving the subcellular redox landscape of Coenzyme Q.",
     "date": "2026-07-30",
     "onlineDate": "2026-07-30",
-    "issueDate": "2026-07-30",
+    "issueDate": "2026-12-17",
     "datePrecision": "day",
     "sourceType": "paper",
-    "relevance": 78,
+    "relevance": 77,
     "topics": [
       "ferroptosis"
     ],
     "trackedLabIds": [
-      "conrad-helmholtz",
       "fedorova-dresden",
-      "pratt-ottawa",
       "kang-snu"
     ],
-    "takeaway": "Cell chemical biology · Laboratory watch match: Marcus Conrad, Maria Fedorova, Derek Pratt, Yun Pyo Kang.",
+    "takeaway": "Cell chemical biology · Laboratory watch match: Maria Fedorova, Yun Pyo Kang.",
     "canonicalId": "doi:10.1016/j.chembiol.2026.07.001",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
@@ -1666,18 +1782,18 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42532041",
         "url": "https://doi.org/10.1016/j.chembiol.2026.07.001",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1713,121 +1829,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07433283",
         "url": "https://clinicaltrials.gov/study/NCT07433283",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
-      }
-    ]
-  },
-  {
-    "id": "pubmed-42523398",
-    "url": "https://doi.org/10.64898/2026.07.10.737883",
-    "doi": "10.64898/2026.07.10.737883",
-    "pmid": "42523398",
-    "title": "Concurrent Stereotactic Body Radiation Therapy and KRAS Inhibition Synergistically Improve Pre-clinical Pancreatic Cancer Treatment.",
-    "date": "2026-07-13",
-    "onlineDate": "2026-07-13",
-    "issueDate": "2026-07-13",
-    "datePrecision": "day",
-    "sourceType": "preprint",
-    "relevance": 74,
-    "topics": [
-      "cancer translation"
-    ],
-    "trackedLabIds": [
-      "gan-mdanderson"
-    ],
-    "takeaway": "bioRxiv : the preprint server for biology · Laboratory watch match: Boyi Gan.",
-    "caveat": "Not peer reviewed.",
-    "canonicalId": "doi:10.64898/2026.07.10.737883",
-    "canonicalIdKind": "doi",
-    "documentType": "preprint",
-    "documentTypeBasis": "pubmed-publication-type",
-    "documentSignals": [
-      "pubtype:journal article+preprint"
-    ],
-    "evidenceGrade": null,
-    "evidenceGradeBasis": "unassessed",
-    "reviewStatus": "automated",
-    "sourceName": "Tracked labs / PubMed",
-    "stale": false,
-    "freshnessState": "current",
-    "staleSourceNames": [],
-    "freshSourceNames": [
-      "Tracked labs / PubMed"
-    ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
-    "sources": [
-      {
-        "route": "Tracked labs / PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-42523398",
-        "url": "https://doi.org/10.64898/2026.07.10.737883",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
-        "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
-      }
-    ]
-  },
-  {
-    "id": "pubmed-42995117",
-    "url": "https://doi.org/10.1016/j.it.2026.10.007",
-    "doi": "10.1016/j.it.2026.10.007",
-    "pmid": "42995117",
-    "title": "The immune code of metal-dependent cell death.",
-    "date": "2026-11-06",
-    "onlineDate": "2026-11-06",
-    "issueDate": "2026-11-06",
-    "datePrecision": "day",
-    "sourceType": "paper",
-    "relevance": 73,
-    "topics": [
-      "ferroptosis"
-    ],
-    "trackedLabIds": [
-      "tang-kang-utsw"
-    ],
-    "takeaway": "Trends in immunology · Laboratory watch match: Daolin Tang · Rui Kang.",
-    "canonicalId": "doi:10.1016/j.it.2026.10.007",
-    "canonicalIdKind": "doi",
-    "documentType": "unknown",
-    "documentTypeBasis": "pubmed-publication-type-unspecific",
-    "documentSignals": [
-      "pubtype:journal article"
-    ],
-    "evidenceGrade": null,
-    "evidenceGradeBasis": "unassessed",
-    "reviewStatus": "automated",
-    "sourceName": "Tracked labs / PubMed",
-    "stale": false,
-    "freshnessState": "current",
-    "staleSourceNames": [],
-    "freshSourceNames": [
-      "Tracked labs / PubMed"
-    ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
-    "sources": [
-      {
-        "route": "Tracked labs / PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-42995117",
-        "url": "https://doi.org/10.1016/j.it.2026.10.007",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
-        "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1839,7 +1852,7 @@
     "title": "Csnk1a1 E98 mutations rewire signaling and metabolism in del(5q) myelodysplastic neoplasms.",
     "date": "2026-09-03",
     "onlineDate": "2026-09-03",
-    "issueDate": "2026-09-03",
+    "issueDate": "2026-12-01",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 73,
@@ -1867,18 +1880,67 @@
     "freshSourceNames": [
       "Tracked labs / PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Tracked labs / PubMed",
         "kind": "automated",
         "recordId": "pubmed-42693162",
         "url": "https://doi.org/10.1038/s41375-026-03122-x",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-43194778",
+    "url": "https://doi.org/10.1002/advs.79118",
+    "doi": "10.1002/advs.79118",
+    "pmid": "43194778",
+    "title": "SELENOP+ Macrophages Drive Ferroptosis Resistance in Lung Squamous Cell Carcinoma via Phospholipid Metabolic Rewiring and Selenoprotein Signaling.",
+    "date": "2026-12-16",
+    "onlineDate": "2026-12-16",
+    "issueDate": "2026-12-16",
+    "datePrecision": "day",
+    "sourceType": "paper",
+    "relevance": 69,
+    "topics": [
+      "lipid peroxidation",
+      "selenium metabolism"
+    ],
+    "takeaway": "Advanced science (Weinheim, Baden-Wurttemberg, Germany) · Xu B, Xu X, Liu K, Lou Y, Li X, Xu X, Huang K, Pan K, Wang S, Xue Y, Chen X",
+    "canonicalId": "doi:10.1002/advs.79118",
+    "canonicalIdKind": "doi",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentSignals": [
+      "pubtype:journal article"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "PubMed",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "PubMed"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43194778",
+        "url": "https://doi.org/10.1002/advs.79118",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -1914,38 +1976,38 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06491394",
         "url": "https://clinicaltrials.gov/study/NCT06491394",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "preprint-10.64898/2026.09.10.750804",
-    "url": "https://doi.org/10.64898/2026.09.10.750804",
-    "doi": "10.64898/2026.09.10.750804",
-    "title": "Oxidized phosphatidylinositol impairs lysosomal membrane repair to promote ferroptosis",
-    "date": "2026-09-14",
-    "onlineDate": "2026-09-14",
+    "id": "preprint-10.64898/2026.11.17.766756",
+    "url": "https://doi.org/10.64898/2026.11.17.766756",
+    "doi": "10.64898/2026.11.17.766756",
+    "title": "Selenoprotein biosynthesis couples ferroptosis defense to disulfidptosis tolerance",
+    "date": "2026-11-25",
+    "onlineDate": "2026-11-25",
     "issueDate": null,
     "datePrecision": "day",
     "sourceType": "preprint",
-    "relevance": 62,
+    "relevance": 64,
     "topics": [
-      "lysosome"
+      "selenium metabolism"
     ],
-    "takeaway": "Shota Fukuyama, Ping-Yen Hsieh, Yuka Jinnouchi, Yuta Matsuoka, Eisho Kozakura, Tomohiro Segawa, Hiroaki Matoba, Hideto Naka, Kyoko Mine, Yuuna Shiraiwa, Miku Yoneda, Takumi Udo, Nao Kato, Hiroki Nakanishi, Eikan Mishima, Yuki Sugiura, Mirinthorn Jutanom, Masami Abe, Pakawit Lerksaipheng, Marcus Conrad, Go Hirai, Ken-ichi Yamada · openRxiv",
+    "takeaway": "Hariharan Moorthy, Mostafa Ejtehadifar, Gholamreza Fazeli, Florencio Porto Freitas, Zhiyi Chen, Biplab Ghosh, Jingkun Ma, Ragini Singh, Shibo Sun, Mami Sato, Marietta Fabiano, Ulrich Schweizer, Seiryo Ogata, Uladzimir Barayeu, Takaaki Akaike, Felix C. E. Vogel, Lisa Schlicker, Almut Schulze, Hellmut G. Augustin, Ashok Kumar Jayavelu, Hamed Alborzinia, José Pedro Friedmann Angeli · openRxiv",
     "caveat": "Not peer reviewed.",
-    "canonicalId": "doi:10.64898/2026.09.10.750804",
+    "canonicalId": "doi:10.64898/2026.11.17.766756",
     "canonicalIdKind": "doi",
     "documentType": "preprint",
     "documentTypeBasis": "crossref-posted-content",
@@ -1960,39 +2022,40 @@
     "freshSourceNames": [
       "Preprints / Crossref"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Preprints / Crossref",
         "kind": "automated",
-        "recordId": "preprint-10.64898/2026.09.10.750804",
-        "url": "https://doi.org/10.64898/2026.09.10.750804",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "preprint-10.64898/2026.11.17.766756",
+        "url": "https://doi.org/10.64898/2026.11.17.766756",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-43052013",
-    "url": "https://doi.org/10.1002/advs.202519738",
-    "doi": "10.1002/advs.202519738",
-    "pmid": "43052013",
-    "title": "Carbene Generation in Endoplasmic Reticulum for O(2)-Independent Tumor Photo-Immunotherapy via Synergism of Ferroptosis and Apoptosis.",
-    "date": "2026-11-18",
-    "onlineDate": "2026-11-18",
-    "issueDate": "2026-11-18",
+    "id": "pubmed-43205736",
+    "url": "https://doi.org/10.1016/j.jep.2026.122739",
+    "doi": "10.1016/j.jep.2026.122739",
+    "pmid": "43205736",
+    "title": "Taxus chinensis var. mairei (Lemée et Lévl) Cheng et L.K. Fu inhibits non-small cell lung cancer by dual-pronged effect: enhance arachidonic acid-driven lipid peroxidation and expand the labile iron pool through cPLA2/ACSL4/LPCAT3 pathway.",
+    "date": "2026-12-17",
+    "onlineDate": "2026-12-17",
+    "issueDate": "2026-12-17",
     "datePrecision": "day",
     "sourceType": "paper",
-    "relevance": 60,
+    "relevance": 62,
     "topics": [
-      "organelle contacts",
+      "lipid peroxidation",
+      "iron homeostasis",
       "cancer translation"
     ],
-    "takeaway": "Advanced science (Weinheim, Baden-Wurttemberg, Germany) · Sun Z, Zhang Y, Yan H, Ding W, Zhang R, Lv Y, He W, Chen Y, Guo Z",
-    "canonicalId": "doi:10.1002/advs.202519738",
+    "takeaway": "Journal of ethnopharmacology · Liu YI, Xiang Y, Li D, Wang B, Zhao F, Yu J, Xu Q, Chen J, Zhang G, Shu Q",
+    "canonicalId": "doi:10.1016/j.jep.2026.122739",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -2009,44 +2072,43 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
-        "recordId": "pubmed-43052013",
-        "url": "https://doi.org/10.1002/advs.202519738",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43205736",
+        "url": "https://doi.org/10.1016/j.jep.2026.122739",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-43064625",
-    "url": "https://doi.org/10.1016/j.tice.2026.104172",
-    "doi": "10.1016/j.tice.2026.104172",
-    "pmid": "43064625",
-    "title": "Corrigendum to \"Temozolomide resistance by sustaining vitamin K reduction and limiting ferroptosis-associated lipid peroxidation\" [Tissue Cell 104(Pt 3) (2026):104057].",
-    "date": "2026-11-20",
-    "onlineDate": "2026-11-20",
-    "issueDate": "2026-11-20",
+    "id": "pubmed-43199506",
+    "url": "https://doi.org/10.1038/s42255-026-01674-x",
+    "doi": "10.1038/s42255-026-01674-x",
+    "pmid": "43199506",
+    "title": "Dietary polyunsaturated fatty acids programme dendritic cell function through NRF2-dependent regulation of ferroptosis.",
+    "date": "2026-12-16",
+    "onlineDate": "2026-12-16",
+    "issueDate": "2026-12-01",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 59,
     "topics": [
       "lipid peroxidation"
     ],
-    "takeaway": "Tissue & cell · Hu YW, Du HL, Zhen WJ, Gong X, Yang JK",
-    "canonicalId": "doi:10.1016/j.tice.2026.104172",
+    "takeaway": "Nature metabolism · Awasthi D, McMinn EK, Sen K, Salvagno C, He Y, Hwang SM, Sandoval TA, Chae CS, Madani WAM, Min D, Tan C, Pilli G, Emmanuelli A, Crater J, Dannenberg AJ, Cantillo E, Chapman-Davis E, Zhang WZ, Cloonan SM, Morales DK, Maddipati KR, Mittal V, Cubillos-Ruiz JR",
+    "canonicalId": "doi:10.1038/s42255-026-01674-x",
     "canonicalIdKind": "doi",
-    "documentType": "correction",
-    "documentTypeBasis": "pubmed-publication-type",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
     "documentSignals": [
-      "no-abstract",
-      "pubtype:published erratum"
+      "pubtype:journal article"
     ],
     "evidenceGrade": null,
     "evidenceGradeBasis": "unassessed",
@@ -2058,18 +2120,114 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
-        "recordId": "pubmed-43064625",
-        "url": "https://doi.org/10.1016/j.tice.2026.104172",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43199506",
+        "url": "https://doi.org/10.1038/s42255-026-01674-x",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-43196263",
+    "url": "https://doi.org/10.1111/acel.70890",
+    "doi": "10.1111/acel.70890",
+    "pmid": "43196263",
+    "title": "Phosphocholine Delays Ovarian Aging Through AIFM2-Associated Ferroptosis Regulation.",
+    "date": "2026-12-01",
+    "onlineDate": null,
+    "issueDate": "2026-12-01",
+    "datePrecision": "month",
+    "sourceType": "paper",
+    "relevance": 59,
+    "topics": [
+      "FSP1"
+    ],
+    "takeaway": "Aging cell · Chen Y, Yu K, Wang Z, Qian K, Chen Y, Yuan Z, Gao Y, Wang S, Zhang J, Wu T",
+    "canonicalId": "doi:10.1111/acel.70890",
+    "canonicalIdKind": "doi",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentSignals": [
+      "pubtype:journal article"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "PubMed",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "PubMed"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43196263",
+        "url": "https://doi.org/10.1111/acel.70890",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-43193478",
+    "url": "https://doi.org/10.1038/s41419-026-09247-2",
+    "doi": "10.1038/s41419-026-09247-2",
+    "pmid": "43193478",
+    "title": "PDLIM2 suppresses the progression of hepatocellular carcinoma via enhancing lipid peroxidation through promoting the ubiquitin-mediated proteasomal degradation of ARL14EP.",
+    "date": "2026-09-25",
+    "onlineDate": "2026-09-25",
+    "issueDate": "2026-09-25",
+    "datePrecision": "day",
+    "sourceType": "paper",
+    "relevance": 59,
+    "topics": [
+      "lipid peroxidation"
+    ],
+    "takeaway": "Cell death & disease · Liu Z, Zhang X, Ji M, Xia N, Xu J, Hu Q, Wu K, Qiu J, Cao K, Zhang B, Shi H",
+    "canonicalId": "doi:10.1038/s41419-026-09247-2",
+    "canonicalIdKind": "doi",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentSignals": [
+      "pubtype:journal article"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "PubMed",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "PubMed"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43193478",
+        "url": "https://doi.org/10.1038/s41419-026-09247-2",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2105,18 +2263,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT05269901",
         "url": "https://clinicaltrials.gov/study/NCT05269901",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2151,65 +2309,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07722637",
         "url": "https://clinicaltrials.gov/study/NCT07722637",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
-      }
-    ]
-  },
-  {
-    "id": "trial-NCT07678073",
-    "url": "https://clinicaltrials.gov/study/NCT07678073",
-    "nctId": "NCT07678073",
-    "title": "Comparison of the Effects of General Anesthesia and Combined Spinal-Epidural Anesthesia on Ferroptosis, Humanin and MOTS-c Levels in Renal Transplantation",
-    "date": "2026-07-01",
-    "datePrecision": "day",
-    "sourceType": "trial",
-    "relevance": 58,
-    "topics": [
-      "clinical study",
-      "kidney injury"
-    ],
-    "takeaway": "RECRUITING · INTERVENTIONAL · Sevoflurane General Anesthesia, Bupivacaine and Morphine for Combined Spinal-Epidural Anesthesia",
-    "caveat": "A clinical outcome does not by itself establish ferroptosis as the mechanism.",
-    "canonicalId": "nct:NCT07678073",
-    "canonicalIdKind": "nct",
-    "documentType": "trial-record",
-    "documentTypeBasis": "clinicaltrials-registry",
-    "documentSignals": [
-      "INTERVENTIONAL"
-    ],
-    "evidenceGrade": null,
-    "evidenceGradeBasis": "unassessed",
-    "reviewStatus": "automated",
-    "sourceName": "ClinicalTrials.gov",
-    "stale": false,
-    "freshnessState": "current",
-    "staleSourceNames": [],
-    "freshSourceNames": [
-      "ClinicalTrials.gov"
-    ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
-    "sources": [
-      {
-        "route": "ClinicalTrials.gov",
-        "kind": "automated",
-        "recordId": "trial-NCT07678073",
-        "url": "https://clinicaltrials.gov/study/NCT07678073",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
-        "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2244,18 +2355,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07260942",
         "url": "https://clinicaltrials.gov/study/NCT07260942",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2290,18 +2401,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06928649",
         "url": "https://clinicaltrials.gov/study/NCT06928649",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2336,38 +2447,39 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT05924074",
         "url": "https://clinicaltrials.gov/study/NCT05924074",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-43052329",
-    "url": "https://doi.org/10.1038/s41467-026-78845-7",
-    "doi": "10.1038/s41467-026-78845-7",
-    "pmid": "43052329",
-    "title": "Chronic TFE3 activation in TFE3-associated neurodevelopmental disorder drives metabolic rigidity, lysosomal failure, and cell-extracellular matrix destabilization.",
-    "date": "2026-10-21",
-    "onlineDate": "2026-10-21",
-    "issueDate": "2026-10-21",
+    "id": "pubmed-43192257",
+    "url": "https://doi.org/10.1016/j.tranon.2026.103158",
+    "doi": "10.1016/j.tranon.2026.103158",
+    "pmid": "43192257",
+    "title": "Platelet infiltration is associated with EMT, polyunsaturated fatty acid metabolic reprogramming and ferroptosis vulnerability in human tumors.",
+    "date": "2026-12-15",
+    "onlineDate": "2026-12-15",
+    "issueDate": "2026-12-15",
     "datePrecision": "day",
     "sourceType": "paper",
-    "relevance": 55,
+    "relevance": 57,
     "topics": [
-      "lysosome"
+      "lipid peroxidation",
+      "cancer translation"
     ],
-    "takeaway": "Nature communications · Martina JA, Prashar A, Pasapera AM, Rollins K, Jeong E, Puertollano R",
-    "canonicalId": "doi:10.1038/s41467-026-78845-7",
+    "takeaway": "Translational oncology · Saidak Z, Veloso De Carvalho L, Dabonneville C, Telliez M, Chakib Z, Demagny J, Panicot-Dubois L, Galmiche A",
+    "canonicalId": "doi:10.1016/j.tranon.2026.103158",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -2384,18 +2496,65 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
-        "recordId": "pubmed-43052329",
-        "url": "https://doi.org/10.1038/s41467-026-78845-7",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43192257",
+        "url": "https://doi.org/10.1016/j.tranon.2026.103158",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ]
+  },
+  {
+    "id": "trial-NCT07969117",
+    "url": "https://clinicaltrials.gov/study/NCT07969117",
+    "nctId": "NCT07969117",
+    "title": "JBZ-001 for the Treatment of Relapsed or Refractory Acute Myeloid Leukemia",
+    "date": "2026-12-02",
+    "datePrecision": "day",
+    "sourceType": "trial",
+    "relevance": 55,
+    "topics": [
+      "clinical study",
+      "cancer translation"
+    ],
+    "takeaway": "NOT_YET_RECRUITING · INTERVENTIONAL · Biospecimen Collection, Bone Marrow Aspiration, Bone Marrow Biopsy, DHODH Inhibitor JBZ-001",
+    "caveat": "A clinical outcome does not by itself establish ferroptosis as the mechanism.",
+    "canonicalId": "nct:NCT07969117",
+    "canonicalIdKind": "nct",
+    "documentType": "trial-record",
+    "documentTypeBasis": "clinicaltrials-registry",
+    "documentSignals": [
+      "INTERVENTIONAL"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "ClinicalTrials.gov",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "ClinicalTrials.gov"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "ClinicalTrials.gov",
+        "kind": "automated",
+        "recordId": "trial-NCT07969117",
+        "url": "https://clinicaltrials.gov/study/NCT07969117",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2430,18 +2589,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07771894",
         "url": "https://clinicaltrials.gov/study/NCT07771894",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2476,18 +2635,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07738562",
         "url": "https://clinicaltrials.gov/study/NCT07738562",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2522,18 +2681,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07623044",
         "url": "https://clinicaltrials.gov/study/NCT07623044",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2568,18 +2727,64 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06218524",
         "url": "https://clinicaltrials.gov/study/NCT06218524",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ]
+  },
+  {
+    "id": "preprint-10.64898/2026.12.17.774933",
+    "url": "https://doi.org/10.64898/2026.12.17.774933",
+    "doi": "10.64898/2026.12.17.774933",
+    "title": "Can Intrinsic C−H Bond Strengths Explain Preferential Peroxidation of Plasmalogens in Ferroptosis?",
+    "date": "2026-12-18",
+    "onlineDate": "2026-12-18",
+    "issueDate": null,
+    "datePrecision": "day",
+    "sourceType": "preprint",
+    "relevance": 54,
+    "topics": [
+      "ferroptosis"
+    ],
+    "takeaway": "Karolina Mikulska-Ruminska, James D. Mattock, Brian Kleiboeker, Yulia Tyurina, Vladimir A. Tyurin, Hulya Bayir, Valerian Kagan · openRxiv",
+    "caveat": "Not peer reviewed.",
+    "canonicalId": "doi:10.64898/2026.12.17.774933",
+    "canonicalIdKind": "doi",
+    "documentType": "preprint",
+    "documentTypeBasis": "crossref-posted-content",
+    "documentSignals": [],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "Preprints / Crossref",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "Preprints / Crossref"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "Preprints / Crossref",
+        "kind": "automated",
+        "recordId": "preprint-10.64898/2026.12.17.774933",
+        "url": "https://doi.org/10.64898/2026.12.17.774933",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2614,38 +2819,38 @@
     "freshSourceNames": [
       "Preprints / Crossref"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "Preprints / Crossref",
         "kind": "automated",
         "recordId": "preprint-10.64898/2026.11.16.767030",
         "url": "https://doi.org/10.64898/2026.11.16.767030",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-43057668",
-    "url": "https://doi.org/10.1016/j.yexcr.2026.115233",
-    "doi": "10.1016/j.yexcr.2026.115233",
-    "pmid": "43057668",
-    "title": "A five-gene programmed cell-death expression score is associated with overall survival in TCGA glioma.",
-    "date": "2026-11-19",
-    "onlineDate": "2026-11-19",
-    "issueDate": "2026-11-19",
+    "id": "pubmed-43218271",
+    "url": "https://doi.org/10.1002/advs.79410",
+    "doi": "10.1002/advs.79410",
+    "pmid": "43218271",
+    "title": "Involvement of STEAP3 in Dibutyl Phthalate (DBP)-Induced Ferroptosis of Mouse Leydig Cells.",
+    "date": "2026-12-20",
+    "onlineDate": "2026-12-20",
+    "issueDate": "2026-12-20",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 52,
     "topics": [
-      "cancer translation"
+      "ferroptosis"
     ],
-    "takeaway": "Experimental cell research · Du W, Zhou F, Wu Y, Yang L, Shi C, Long Y, Wang D",
-    "canonicalId": "doi:10.1016/j.yexcr.2026.115233",
+    "takeaway": "Advanced science (Weinheim, Baden-Wurttemberg, Germany) · Yang S, Huang S, Jin X, Xu L, Yang J, Hao C, Chen J",
+    "canonicalId": "doi:10.1002/advs.79410",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -2662,38 +2867,134 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
-        "recordId": "pubmed-43057668",
-        "url": "https://doi.org/10.1016/j.yexcr.2026.115233",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43218271",
+        "url": "https://doi.org/10.1002/advs.79410",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-43054405",
-    "url": "https://doi.org/10.1002/fsn3.72599",
-    "doi": "10.1002/fsn3.72599",
-    "pmid": "43054405",
-    "title": "UPLC-MS/MS, Transcriptomics Combined With In Vitro and In Vivo Experiments Verify the Mechanism of Yigong San Inducing Ferroptosis in Gastric Cancer.",
+    "id": "pubmed-43205524",
+    "url": "https://doi.org/10.1016/j.cellsig.2026.113081",
+    "doi": "10.1016/j.cellsig.2026.113081",
+    "pmid": "43205524",
+    "title": "EBV-miRNA-BART5-3p promotes gastric cancer progression by inhibiting ferroptosis via p53 pathway.",
+    "date": "2026-12-17",
+    "onlineDate": "2026-12-17",
+    "issueDate": "2026-12-17",
+    "datePrecision": "day",
+    "sourceType": "paper",
+    "relevance": 52,
+    "topics": [
+      "cancer translation"
+    ],
+    "takeaway": "Cellular signalling · Zhao X, Liang S, Da D, Chen Y, Xue L, Dang C, YongYang, Wang R, Ma Y, Lan T, Li H",
+    "canonicalId": "doi:10.1016/j.cellsig.2026.113081",
+    "canonicalIdKind": "doi",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentSignals": [
+      "pubtype:journal article"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "PubMed",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "PubMed"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43205524",
+        "url": "https://doi.org/10.1016/j.cellsig.2026.113081",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-43214380",
+    "url": "https://doi.org/10.1016/j.isci.2026.118447",
+    "doi": "10.1016/j.isci.2026.118447",
+    "pmid": "43214380",
+    "title": "SYT7-ACSL4 negative feedback loop drives oxaliplatin resistance via inhibiting ferroptosis in colorectal cancer.",
+    "date": "2026-12-09",
+    "onlineDate": "2026-12-09",
+    "issueDate": "2027-01-18",
+    "datePrecision": "day",
+    "sourceType": "paper",
+    "relevance": 52,
+    "topics": [
+      "cancer translation"
+    ],
+    "takeaway": "iScience · Zhong S, Jiang D, Wang W, Pan J, Wang Z, Wang K",
+    "canonicalId": "doi:10.1016/j.isci.2026.118447",
+    "canonicalIdKind": "doi",
+    "documentType": "unknown",
+    "documentTypeBasis": "pubmed-publication-type-unspecific",
+    "documentSignals": [
+      "pubtype:journal article"
+    ],
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "reviewStatus": "automated",
+    "sourceName": "PubMed",
+    "stale": false,
+    "freshnessState": "current",
+    "staleSourceNames": [],
+    "freshSourceNames": [
+      "PubMed"
+    ],
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
+    "sources": [
+      {
+        "route": "PubMed",
+        "kind": "automated",
+        "recordId": "pubmed-43214380",
+        "url": "https://doi.org/10.1016/j.isci.2026.118447",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
+        "stale": false,
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
+      }
+    ]
+  },
+  {
+    "id": "pubmed-43195626",
+    "url": "https://doi.org/10.1021/acsptsci.6c00516",
+    "doi": "10.1021/acsptsci.6c00516",
+    "pmid": "43195626",
+    "title": "1,2,4,5-Tetraoxane Conjugates as a Novel Ferrous Iron-Activatable Platform for Targeted Tumor Drug Delivery.",
     "date": "2026-11-18",
     "onlineDate": "2026-11-18",
-    "issueDate": "2026-11-01",
+    "issueDate": "2026-12-11",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 52,
     "topics": [
       "cancer translation"
     ],
-    "takeaway": "Food science & nutrition · Lu D, Song C, Chen Y, Du Y, Liu W, Ma L, Luo L, Nan Y, Yuan L",
-    "canonicalId": "doi:10.1002/fsn3.72599",
+    "takeaway": "ACS pharmacology & translational science · Magalhães E Silva D, Marques V, Bento da Silva A, Pinto CIG, Mourato C, Lopes RMRM, Gaspar MM, Lopes F, Renslo AR, Rodrigues CMP, Moreira R",
+    "canonicalId": "doi:10.1021/acsptsci.6c00516",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -2710,38 +3011,38 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
-        "recordId": "pubmed-43054405",
-        "url": "https://doi.org/10.1002/fsn3.72599",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43195626",
+        "url": "https://doi.org/10.1021/acsptsci.6c00516",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-43046347",
-    "url": "https://doi.org/10.1111/cas.70596",
-    "doi": "10.1111/cas.70596",
-    "pmid": "43046347",
-    "title": "Cardiac Glycosides Drive Immune Remodeling and Ferroptosis-Associated Immunogenic Cell Death in Multiple Myeloma.",
-    "date": "2026-11-17",
-    "onlineDate": "2026-11-17",
-    "issueDate": "2026-11-17",
+    "id": "pubmed-43206387",
+    "url": "https://doi.org/10.1038/s41420-026-03369-4",
+    "doi": "10.1038/s41420-026-03369-4",
+    "pmid": "43206387",
+    "title": "Orphan nuclear receptor 4A (NR4A) ligands induce ferroptosis and modify immune function in colon cancer.",
+    "date": "2026-09-28",
+    "onlineDate": "2026-09-28",
+    "issueDate": "2026-09-28",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 52,
     "topics": [
       "cancer translation"
     ],
-    "takeaway": "Cancer science · Nakamura T, Ri M, Ebina T, Marumo Y, Sasaki H, Oshima Y, Kato C, Nakashima T, Kinoshita S, Suzuki T, Sanda T, Komatsu H, Inoue Y, Hayashi H, Iida S",
-    "canonicalId": "doi:10.1111/cas.70596",
+    "takeaway": "Cell death discovery · Oany AR, Upadhyay S, Wright GA, Farkas E, Sivaram G, Tsui WNT, Hailemariam A, Chen SH, Safe S",
+    "canonicalId": "doi:10.1038/s41420-026-03369-4",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -2758,38 +3059,38 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
-        "recordId": "pubmed-43046347",
-        "url": "https://doi.org/10.1111/cas.70596",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43206387",
+        "url": "https://doi.org/10.1038/s41420-026-03369-4",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-43062622",
-    "url": "https://doi.org/10.1007/s10565-026-10271-3",
-    "doi": "10.1007/s10565-026-10271-3",
-    "pmid": "43062622",
-    "title": "APY0201 inhibits cell invasion and stemness, and induces ferroptosis of esophageal cancer through downregulating METTL16 to affect ALOX5 m6A methylation.",
-    "date": "2026-08-28",
-    "onlineDate": "2026-08-28",
-    "issueDate": "2026-08-28",
+    "id": "pubmed-43199695",
+    "url": "https://doi.org/10.1007/s13402-026-01299-y",
+    "doi": "10.1007/s13402-026-01299-y",
+    "pmid": "43199695",
+    "title": "Ophiobolin derivative DM28 enhances immunoradiotherapy response via regulating SLC3A2-associated ferroptosis in non-small cell lung cancer.",
+    "date": "2026-09-25",
+    "onlineDate": "2026-09-25",
+    "issueDate": "2026-09-25",
     "datePrecision": "day",
     "sourceType": "paper",
     "relevance": 52,
     "topics": [
       "cancer translation"
     ],
-    "takeaway": "Cell biology and toxicology · Li H, Song L, Dong W, Sun Q, Zhang L",
-    "canonicalId": "doi:10.1007/s10565-026-10271-3",
+    "takeaway": "Cellular oncology (Dordrecht, Netherlands) · He J, Jiang J, Liang J, He F, Wang C, Ding S, Ji Q, Guo X, Zeng Z, Gong Y, Hong K, Xie C",
+    "canonicalId": "doi:10.1007/s13402-026-01299-y",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -2806,88 +3107,38 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
-        "recordId": "pubmed-43062622",
-        "url": "https://doi.org/10.1007/s10565-026-10271-3",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43199695",
+        "url": "https://doi.org/10.1007/s13402-026-01299-y",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "pubmed-43064560",
-    "url": "https://doi.org/10.1016/j.scib.2026.11.010",
-    "doi": "10.1016/j.scib.2026.11.010",
-    "pmid": "43064560",
-    "title": "Targeting mitochondrial dysfunction and ferroptosis in cerebral ischemia-reperfusion injury by a self-assembled nanomedicine with dual functions: GPX4 mimicry and energy metabolism restoration.",
-    "date": "2026-11-09",
-    "onlineDate": "2026-11-09",
-    "issueDate": "2026-11-09",
-    "datePrecision": "day",
-    "sourceType": "paper",
-    "relevance": 51,
-    "topics": [
-      "GPX4",
-      "mitochondria",
-      "kidney injury"
-    ],
-    "takeaway": "Science bulletin · Wang S, Shi X, Xiong T, Zheng W, Li R, Lin Y, Liu M, Wei J, Li F, Huang Q, Ai K",
-    "canonicalId": "doi:10.1016/j.scib.2026.11.010",
-    "canonicalIdKind": "doi",
-    "documentType": "unknown",
-    "documentTypeBasis": "pubmed-publication-type-unspecific",
-    "documentSignals": [
-      "pubtype:journal article"
-    ],
-    "evidenceGrade": null,
-    "evidenceGradeBasis": "unassessed",
-    "reviewStatus": "automated",
-    "sourceName": "PubMed",
-    "stale": false,
-    "freshnessState": "current",
-    "staleSourceNames": [],
-    "freshSourceNames": [
-      "PubMed"
-    ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
-    "sources": [
-      {
-        "route": "PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-43064560",
-        "url": "https://doi.org/10.1016/j.scib.2026.11.010",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
-        "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
-      }
-    ]
-  },
-  {
-    "id": "pubmed-43058090",
-    "url": "https://doi.org/10.1038/s41467-026-78546-1",
-    "doi": "10.1038/s41467-026-78546-1",
-    "pmid": "43058090",
-    "title": "2D-PELSA maps multidimensional target landscapes and reveals E2-GPX4 engagement associated with ferroptosis.",
-    "date": "2026-10-21",
-    "onlineDate": "2026-10-21",
-    "issueDate": "2026-10-21",
-    "datePrecision": "day",
+    "id": "pubmed-43213243",
+    "url": "https://doi.org/10.1002/pro.70906",
+    "doi": "10.1002/pro.70906",
+    "pmid": "43213243",
+    "title": "Revealing interactions between glutathione peroxidase 4 and phosphoinositides.",
+    "date": "2026-12-22",
+    "onlineDate": null,
+    "issueDate": "2027-01-01",
+    "datePrecision": "month",
     "sourceType": "paper",
     "relevance": 51,
     "topics": [
       "GPX4"
     ],
-    "takeaway": "Nature communications · Li Y, Yu D, Zhu H, Mei S, Wang Y, Zhou J, Ye Y, Li K, Ruan C, Lai W, Tian K, Liu R, Liu C, Tao Z, Yang H, Fang J, Wang K, Zhang X, Liu H, Xia T, Qiao Q, Liu X, Xu G, Ye M, Wang H",
-    "canonicalId": "doi:10.1038/s41467-026-78546-1",
+    "takeaway": "Protein science : a publication of the Protein Society · Walters SH, Park B, Signorelli RL, Labrecque CL, Musayev FN, Van Lehn RC, Fuglestad B",
+    "canonicalId": "doi:10.1002/pro.70906",
     "canonicalIdKind": "doi",
     "documentType": "unknown",
     "documentTypeBasis": "pubmed-publication-type-unspecific",
@@ -2904,18 +3155,18 @@
     "freshSourceNames": [
       "PubMed"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "PubMed",
         "kind": "automated",
-        "recordId": "pubmed-43058090",
-        "url": "https://doi.org/10.1038/s41467-026-78546-1",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "pubmed-43213243",
+        "url": "https://doi.org/10.1002/pro.70906",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2950,18 +3201,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07412574",
         "url": "https://clinicaltrials.gov/study/NCT07412574",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -2997,66 +3248,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06048367",
         "url": "https://clinicaltrials.gov/study/NCT06048367",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
-      }
-    ]
-  },
-  {
-    "id": "pubmed-43052260",
-    "url": "https://doi.org/10.1038/s41419-026-09214-x",
-    "doi": "10.1038/s41419-026-09214-x",
-    "pmid": "43052260",
-    "title": "Involvement of HOXA3 and chaperone-mediated autophagy in DEHP-induced ferroptosis of mouse Leydig cells via regulating GPX4 expression.",
-    "date": "2026-08-24",
-    "onlineDate": "2026-08-24",
-    "issueDate": "2026-08-24",
-    "datePrecision": "day",
-    "sourceType": "paper",
-    "relevance": 50,
-    "topics": [
-      "GPX4"
-    ],
-    "takeaway": "Cell death & disease · Liu Y, Guan C, Xu L, Yang J, Wang J, Yang S, Chen J",
-    "canonicalId": "doi:10.1038/s41419-026-09214-x",
-    "canonicalIdKind": "doi",
-    "documentType": "unknown",
-    "documentTypeBasis": "pubmed-publication-type-unspecific",
-    "documentSignals": [
-      "pubtype:journal article"
-    ],
-    "evidenceGrade": null,
-    "evidenceGradeBasis": "unassessed",
-    "reviewStatus": "automated",
-    "sourceName": "PubMed",
-    "stale": false,
-    "freshnessState": "current",
-    "staleSourceNames": [],
-    "freshSourceNames": [
-      "PubMed"
-    ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
-    "sources": [
-      {
-        "route": "PubMed",
-        "kind": "automated",
-        "recordId": "pubmed-43052260",
-        "url": "https://doi.org/10.1038/s41419-026-09214-x",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
-        "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -3092,18 +3295,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07733063",
         "url": "https://clinicaltrials.gov/study/NCT07733063",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -3139,18 +3342,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06554392",
         "url": "https://clinicaltrials.gov/study/NCT06554392",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -3185,18 +3388,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT07686887",
         "url": "https://clinicaltrials.gov/study/NCT07686887",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -3231,18 +3434,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT06896383",
         "url": "https://clinicaltrials.gov/study/NCT06896383",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
@@ -3278,36 +3481,37 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
         "recordId": "trial-NCT04378075",
         "url": "https://clinicaltrials.gov/study/NCT04378075",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   },
   {
-    "id": "trial-NCT06891820",
-    "url": "https://clinicaltrials.gov/study/NCT06891820",
-    "nctId": "NCT06891820",
-    "title": "Multifaceted Analysis of the Adaptation of Rowers in the Process of Sports Training",
-    "date": "2025-03-24",
+    "id": "trial-NCT06863116",
+    "url": "https://clinicaltrials.gov/study/NCT06863116",
+    "nctId": "NCT06863116",
+    "title": "Analysis of HIF-1α, MDA, and GPX4 in Peri-Implant Crevicular Fluid",
+    "date": "2025-03-07",
     "datePrecision": "day",
     "sourceType": "trial",
     "relevance": 41,
     "topics": [
-      "clinical study"
+      "clinical study",
+      "GPX4"
     ],
-    "takeaway": "COMPLETED · OBSERVATIONAL · Physical effort",
+    "takeaway": "COMPLETED · OBSERVATIONAL",
     "caveat": "An observational association cannot show that ferroptosis occurs in these patients.",
-    "canonicalId": "nct:NCT06891820",
+    "canonicalId": "nct:NCT06863116",
     "canonicalIdKind": "nct",
     "documentType": "trial-record",
     "documentTypeBasis": "clinicaltrials-registry",
@@ -3324,18 +3528,18 @@
     "freshSourceNames": [
       "ClinicalTrials.gov"
     ],
-    "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-    "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+    "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+    "lastAttemptAt": "2026-12-22T00:33:53.391Z",
     "sources": [
       {
         "route": "ClinicalTrials.gov",
         "kind": "automated",
-        "recordId": "trial-NCT06891820",
-        "url": "https://clinicaltrials.gov/study/NCT06891820",
-        "retrievedAt": "2026-11-22T19:38:33.850Z",
+        "recordId": "trial-NCT06863116",
+        "url": "https://clinicaltrials.gov/study/NCT06863116",
+        "retrievedAt": "2026-12-22T00:33:53.391Z",
         "stale": false,
-        "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-        "lastAttemptAt": "2026-11-22T19:38:33.850Z"
+        "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+        "lastAttemptAt": "2026-12-22T00:33:53.391Z"
       }
     ]
   }
