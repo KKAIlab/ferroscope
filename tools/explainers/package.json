@@ -1,0 +1,13 @@
+{
+  "name": "ferroscope-explainers",
+  "private": true,
+  "type": "module",
+  "description": "Renders the explainer animations in media/. Needs ffmpeg; not used by the site or its checks.",
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": {
+    "@fontsource/dm-mono": "^5.0.0",
+    "@fontsource/noto-sans": "^5.0.0",
+    "@fontsource/playfair-display": "^5.0.0",
+    "playwright": "^1.63.0"
+  }
+}
