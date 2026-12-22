@@ -277,16 +277,44 @@ function fsp1Backup(t, S, title) {
 
 // ------------------------------------------------- 4 · loading the membrane
 
-// A fatty acid as a zigzag chain. `doubles` lists the double bonds; the carbon between two of
-// them is where a radical takes its hydrogen, so those carbons are marked.
-function fattyAcid(x, y, { segments = 13, doubles = [], color = C.orange, step = 15, mark = 0, tag = null, t = 0 } = {}) {
-  const at = (i) => [x + i * step, y + (i % 2 ? -8 : 8)];
-  g.beginPath(); for (let i = 0; i <= segments; i++) g.lineTo(...at(i)); g.strokeStyle = color; g.lineWidth = 5; g.lineJoin = "round"; g.lineCap = "round"; g.stroke();
-  for (const i of doubles) { const [a, b] = [at(i), at(i + 1)]; line(a[0], a[1] + 9, b[0], b[1] + 9, color, 4); }
-  if (mark) for (const i of doubles) if (doubles.includes(i + 3)) alpha(mark, () => { const [mx, my] = at(i + 2); glow(mx, my, 24, C.orange, t); disc(mx, my, 6, C.orange, C.ink, 1.5); });
-  if (tag) pill(tag, x - 32, y, { fill: C.acid, size: 17 }); else disc(x - 9, y, 11, C.white, C.ink);
+// A skeletal formula with the real carbon count and cis double bonds. In a zigzag the chain
+// turns left and right alternately, which at a double bond would draw the trans isomer; a cis
+// bond turns the same way on both sides. That difference is biology here, not notation: the
+// cis MUFAs protect and their trans analogues do not to the same degree.
+// `doubles` lists the double bonds by their first carbon, so oleic acid (cis-9) is [9]. The
+// CH2 between two of them, where a radical takes its hydrogen, is marked.
+function skeletal(cx, cy, { carbons, doubles, color, bond = 25, spin = 0, mark = 0, t = 0 }) {
+  const isDouble = (n) => doubles.includes(n), atoms = [[0, 0]]; let angle = 0, turn = 1;
+  const headings = [];
+  for (let n = 1; n < carbons; n++) {
+    if (n > 1) { if (!isDouble(n - 1)) turn = -turn; angle += turn * Math.PI / 3; }
+    headings.push(angle); const [x, y] = atoms.at(-1); atoms.push([x + Math.cos(angle) * bond, y + Math.sin(angle) * bond]);
+  }
+  // Rotate the middle of the double bonds level (plus `spin`), then centre the whole molecule on (cx, cy).
+  const level = -(headings[doubles[0] - 1] + headings[doubles.at(-1) - 1]) / 2 + spin;
+  const spun = atoms.map(([x, y]) => [x * Math.cos(level) - y * Math.sin(level), x * Math.sin(level) + y * Math.cos(level)]);
+  const [xs, ys] = [0, 1].map((axis) => spun.map((atom) => atom[axis])), mid = (list) => (Math.min(...list) + Math.max(...list)) / 2;
+  const at = spun.map(([x, y]) => [x - mid(xs) + cx, y - mid(ys) + cy]);
+  g.beginPath(); at.forEach((atom) => g.lineTo(...atom)); g.strokeStyle = color; g.lineWidth = 5; g.lineJoin = "round"; g.lineCap = "round"; g.stroke();
+  for (const n of doubles) {
+    // The second stroke goes on the inside of the cis bend, where the two neighbours sit.
+    const [a, b, before] = [at[n - 1], at[n], at[n - 2]], dx = (b[0] - a[0]) / bond, dy = (b[1] - a[1]) / bond;
+    const side = Math.sign((before[0] - a[0]) * -dy + (before[1] - a[1]) * dx) * 8;
+    line(a[0] - dy * side + dx * 3, a[1] + dx * side + dy * 3, b[0] - dy * side - dx * 3, b[1] + dx * side - dy * 3, color, 4);
+    if (mark && isDouble(n + 3)) alpha(mark, () => { const [mx, my] = at[n + 1]; glow(mx, my, 27, C.orange, t); disc(mx, my, 7, C.orange, C.ink, 1.5); });
+  }
+  // The label sits on the first vertex, because carbon 1 is the carboxyl carbon.
+  box(at[0][0] - 54, at[0][1] - 13, 64, 26, 4, C.paper); text("HOOC", at[0][0] + 8, at[0][1] + 1, { size: 19, weight: 700, align: "right" });
 }
-const PUFA_BONDS = [2, 5, 8, 11], MUFA_BONDS = [6];
+
+// A fatty acid in transit: a plain cartoon tail, like the ones in the membrane, that makes no
+// statement about individual bonds.
+function fattyAcid(x, y, { kinks = 3, color = C.orange, tag = null } = {}) {
+  g.beginPath(); g.moveTo(x, y); const w = 84 / Math.max(kinks, 1);
+  for (let i = 0; i < Math.max(kinks, 1); i++) g.quadraticCurveTo(x + w * (i + 0.5), y + (i % 2 ? 15 : -15) * (kinks > 1 ? 1 : 1.2), x + w * (i + 1), y);
+  g.strokeStyle = color; g.lineWidth = 7; g.lineCap = "round"; g.stroke();
+  if (tag) pill(tag, x - 26, y, { fill: C.acid, size: 17 }); else disc(x - 9, y, 11, C.white, C.ink);
+}
 
 function enzyme(x, y, label, on = 1, color = C.teal) { box(x - 70, y - 38, 140, 76, 32, on ? color : "#a9b3ac", C.ink, 2.5); text(label, x, y + 1, { size: 25, weight: 700, color: on && color === C.teal ? C.white : C.ink }); }
 
@@ -302,9 +330,9 @@ function acsl4Loading(t, S, title) {
 
   // Opening comparison.
   alpha(seg(t, 0.4, 0.8) * (1 - seg(t, S[1] - 0.9, 0.7)), () => {
-    text("arachidonic acid · PUFA", 330, 132, { size: 23, weight: 700 }); fattyAcid(200, 190, { segments: 13, doubles: PUFA_BONDS, step: 21, mark: seg(t, 2.4, 0.8), t });
-    text("oleic acid · MUFA", 880, 132, { size: 23, weight: 700 }); fattyAcid(750, 190, { segments: 13, doubles: MUFA_BONDS, step: 21, color: C.teal });
-    alpha(seg(t, 3, 0.7), () => { pill("weak C–H bonds between double bonds", 340, 258, { fill: C.white, size: 19 }); pill("no such position", 890, 258, { fill: C.white, size: 19 }); });
+    text("arachidonic acid (20:4, all-cis) · PUFA", 330, 124, { size: 22, weight: 700 }); skeletal(350, 240, { carbons: 20, doubles: [5, 8, 11, 14], color: C.orange, bond: 27, spin: Math.PI / 2, mark: seg(t, 2.4, 0.8), t });
+    text("oleic acid (18:1, cis-9) · MUFA", 880, 124, { size: 22, weight: 700 }); skeletal(880, 238, { carbons: 18, doubles: [9], color: C.teal });
+    alpha(seg(t, 3, 0.7), () => { pill("weak C–H bonds between double bonds", 330, 356, { fill: C.white, size: 18 }); pill("no such position", 880, 356, { fill: C.white, size: 18 }); });
   });
 
   // Membrane. Slot state: empty (lyso), pufa, mufa or saturated.
@@ -341,16 +369,16 @@ function acsl4Loading(t, S, title) {
 
   // Cargo in transit.
   const carry = (item, kind) => {
-    const isP = kind === "pufa", look = { segments: 10, doubles: isP ? [1, 4, 7] : [5], color: isP ? C.orange : C.teal, step: 9 };
+    const isP = kind === "pufa", look = { kinks: isP ? 4 : 1, color: isP ? C.orange : C.teal };
     const reach = item.load + 0.9, slow = item === pufa[0], leave = slow ? S[2] + 0.2 : item.load + 1.05, arrive = slow ? S[2] + 1.8 : item.insert - 0.55;
     if (t < item.load || t > item.insert + 0.15 || (isP && t > lost + 0.3)) return;
     let p; if (t < leave) p = mix([60, mid + 92], [300, mid + 92], seg(t, item.load, slow ? 1.8 : 0.9)); else if (t < arrive) p = mix([300, mid + 92], [622, mid + 92], seg(t, leave, arrive - leave)); else p = mix([622, mid + 92], [xs[item.slot] - 40, top + 18], seg(t, arrive, item.insert - arrive));
     const tagged = t > (slow ? item.load + 2.6 : reach);
-    alpha(seg(t, item.load, 0.3) * (1 - seg(t, item.insert - 0.05, 0.2)), () => fattyAcid(p[0], p[1], { ...look, tag: tagged ? "CoA" : null, t }));
+    alpha(seg(t, item.load, 0.3) * (1 - seg(t, item.insert - 0.05, 0.2)), () => fattyAcid(p[0], p[1], { ...look, tag: tagged ? "CoA" : null }));
   };
   pufa.forEach((item) => carry(item, "pufa")); mufa.forEach((item) => carry(item, "mufa"));
   // With the enzyme gone, free PUFA waits outside the membrane.
-  alpha(seg(t, lost + 0.8, 0.7) * (1 - seg(t, mufaAt - 0.4, 0.6)), () => { for (let i = 0; i < 3; i++) fattyAcid(60 + i * 26, mid - 50 + i * 74 + Math.sin(t + i) * 4, { segments: 10, doubles: [1, 4, 7], step: 9 }); pill("fewer PUFA tails", 520, 344, { size: 20 }); });
+  alpha(seg(t, lost + 0.8, 0.7) * (1 - seg(t, mufaAt - 0.4, 0.6)), () => { for (let i = 0; i < 3; i++) fattyAcid(60 + i * 26, mid - 50 + i * 74 + Math.sin(t + i) * 4, { kinks: 4 }); pill("fewer PUFA tails", 520, 344, { size: 20 }); });
   alpha(seg(t, S[1] + 2.8, 0.5) * (1 - seg(t, S[2] + 1.4, 0.5)), () => pill("PUFA-CoA", 360, 368, { fill: C.white, size: 18 }));
   alpha(seg(t, mufaAt + 6, 0.6), () => pill("MUFA in, PUFA out", 660, 326, { fill: C.white, size: 20 }));
 }
