@@ -155,6 +155,13 @@ for (const [index, overlay] of overlays.entries()) {
   if (overlay.evidenceGrade !== null && !EVIDENCE_GRADES.includes(overlay.evidenceGrade)) errors.push(`${where}: evidenceGrade must be null or one of ${EVIDENCE_GRADES.join(", ")}`);
   if (!overlay.checkedBy || !overlay.checkedAt) errors.push(`${where}: a curated overlay must name who classified the record and when`);
   if (!overlay.reason) errors.push(`${where}: a curated overlay must state why the record carries this class`);
+  // Folding hides a record behind another one, so it is limited to documents that report no
+  // finding of their own, and to one hop: a chain or a loop would drop records silently.
+  if (overlay.foldedInto !== undefined) {
+    if (!/^(doi|pmid|nct|url|record):/.test(overlay.foldedInto || "")) errors.push(`${where}: foldedInto must be a canonical identity`);
+    if (overlay.documentType !== "commentary") errors.push(`${where}: only a commentary may be folded into the study it discusses`);
+    if (overlay.foldedInto === overlay.canonicalId || overlays.some((other) => other.canonicalId === overlay.foldedInto && other.foldedInto)) errors.push(`${where}: foldedInto must name a record that is not itself folded`);
+  }
 }
 
 // ------------------------------------------------- historical-link correction overlays

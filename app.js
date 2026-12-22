@@ -1,4 +1,4 @@
-import { DOCUMENT_TYPE_LABELS, canonicalIdentity, evidenceGradeFor, formatCalendarDate, mergeSignalLayers } from "./lib/records.mjs";
+import { DOCUMENT_TYPE_LABELS, canonicalIdentity, evidenceGradeFor, foldDerivativeRecords, formatCalendarDate, mergeSignalLayers } from "./lib/records.mjs";
 import { buildGraph, isSourceChecked } from "./lib/graph.mjs";
 import { createResolver, SURFACE_TYPE_LABELS, ACCESS_EXTENT_LABELS, isIndependentEvent } from "./lib/source-registry.mjs";
 
@@ -195,13 +195,19 @@ function aiDraftBadge(draft) {
   return `<span class="review-badge ai-draft" title="Summary and boundary drafted by an AI from the ${escapeHtml(draft.basis)} on ${escapeHtml(draft.draftedAt)}. Not yet reviewed; open the primary source before reuse.">AI-read ${escapeHtml(draft.basis)} · unreviewed</span>`;
 }
 
+// A commentary folded into the study it discusses stays reachable from that study's card.
+function discussedIn(item) {
+  if (!item.foldedRecords?.length) return "";
+  return `<p class="signal-discussed">Discussed in ${item.foldedRecords.map((record) => `<a href="${safeUrl(record.url)}" target="_blank" rel="noreferrer">${escapeHtml(record.title)}</a> <span>(${escapeHtml(DOCUMENT_TYPE_LABELS[record.documentType] || record.documentType)})</span>`).join(" · ")}</p>`;
+}
+
 export function renderSignals() {
   const all = filteredSignals(), visible = all.slice(0, state.visibleSignals);
   // Only records that were not on screen a moment ago animate in. A filter change rebuilds every
   // card, and without this the whole list would replay its entrance every time a dropdown moved —
   // motion that carries no information is just noise.
   const enterFrom = visible.length > renderedSignalCount ? renderedSignalCount : visible.length;
-  $("#signalList").innerHTML = visible.length ? visible.map((item, index) => `<article class="signal-item${index >= enterFrom ? " is-entering" : ""}"${index >= enterFrom ? ` style="--enter-index:${index - enterFrom}"` : ""}><div class="signal-source"><span class="source-badge ${escapeHtml(item.sourceType)}">${escapeHtml(sourceLabels[item.sourceType] || item.sourceType)}</span>${documentBadge(item)}<span class="review-badge ${escapeHtml(item.reviewStatus)}">${item.reviewStatus === "curated" ? "curated" : "automated alert"}</span>${item.alsoDiscoveredAutomatically ? '<span class="review-badge merged">also matched by the laboratory watch</span>' : ""}${aiDraftBadge(item.aiDraft)}${freshnessBadge(item)}<time datetime="${escapeHtml(item.date || "")}">${formatDate(item.date)}</time></div><div class="signal-main"><h3>${escapeHtml(item.title)}</h3><p class="signal-finding">${escapeHtml(item.takeaway)}</p>${item.caveat ? `<p class="signal-boundary"><span>Stops at</span>${escapeHtml(item.caveat)}</p>` : ""}<div class="signal-tags">${(item.trackedLabs || []).slice(0,2).map((lab) => `<span class="chip lab-hit">LAB · ${escapeHtml(lab)}</span>`).join("")}${(item.topics || []).slice(0,4).map((topic) => `<span class="chip">${escapeHtml(topic)}</span>`).join("")}</div></div>${evidenceBlock(item)}<a class="signal-arrow" href="${safeUrl(item.url)}" target="_blank" rel="noreferrer" aria-label="Open primary source">↗</a></article>`).join("") : '<div class="empty">No signals match the current filters.</div>';
+  $("#signalList").innerHTML = visible.length ? visible.map((item, index) => `<article class="signal-item${index >= enterFrom ? " is-entering" : ""}"${index >= enterFrom ? ` style="--enter-index:${index - enterFrom}"` : ""}><div class="signal-source"><span class="source-badge ${escapeHtml(item.sourceType)}">${escapeHtml(sourceLabels[item.sourceType] || item.sourceType)}</span>${documentBadge(item)}<span class="review-badge ${escapeHtml(item.reviewStatus)}">${item.reviewStatus === "curated" ? "curated" : "automated alert"}</span>${item.alsoDiscoveredAutomatically ? '<span class="review-badge merged">also matched by the laboratory watch</span>' : ""}${aiDraftBadge(item.aiDraft)}${freshnessBadge(item)}<time datetime="${escapeHtml(item.date || "")}">${formatDate(item.date)}</time></div><div class="signal-main"><h3>${escapeHtml(item.title)}</h3><p class="signal-finding">${escapeHtml(item.takeaway)}</p>${item.caveat ? `<p class="signal-boundary"><span>Stops at</span>${escapeHtml(item.caveat)}</p>` : ""}${discussedIn(item)}<div class="signal-tags">${(item.trackedLabs || []).slice(0,2).map((lab) => `<span class="chip lab-hit">LAB · ${escapeHtml(lab)}</span>`).join("")}${(item.topics || []).slice(0,4).map((topic) => `<span class="chip">${escapeHtml(topic)}</span>`).join("")}</div></div>${evidenceBlock(item)}<a class="signal-arrow" href="${safeUrl(item.url)}" target="_blank" rel="noreferrer" aria-label="Open primary source">↗</a></article>`).join("") : '<div class="empty">No signals match the current filters.</div>';
   renderedSignalCount = visible.length;
   $("#loadMoreSignals").hidden = visible.length >= all.length;
   $("#collapseSignals").hidden = visible.length <= PAGE_STEP;
@@ -1044,6 +1050,7 @@ async function init() {
     ...curated.map((item) => ({ ...item, reviewStatus: "curated" })),
     ...live.map((item) => ({ ...item, reviewStatus: "automated" })),
   ]).map((item) => normalizeSignal(item, briefMap, labMap));
+  state.signals = foldDerivativeRecords(state.signals, state.recordOverlays);
   renderFrontiers(); renderTopicOptions(); renderDocumentOptions(); renderSignals(); renderPaperThemes(); renderPapers(); renderMethodGroups(); renderMethods(); renderNetwork(); renderLabCategories(); renderLabs(); renderGlossary(); renderResourceTypes(); renderResources(); renderFreshness(); bindEvents();
 }
 
