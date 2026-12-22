@@ -35,6 +35,7 @@ async function renderWith(dataRoot, cacheKey) {
   for (const lab of app.state.labs) app.renderResearchProfile(lab.id);
   for (const method of app.state.methods) app.renderMethodDetail(method.id);
   for (const paper of app.state.papers) app.renderPaperDetail(paper.id);
+  for (const entry of app.state.explainers) app.openExplainer(entry.id);
   for (const mechanism of app.state.network?.mechanisms || []) {
     app.state.selectedMechanism = mechanism.id;
     app.renderNetworkDetail();
@@ -237,6 +238,20 @@ fail(/curated method-module statements/.test(networkHtml), "The mechanism view d
 // never reach a reader looking figure-verified. This is the hole the round-11 bibliographic tier exposed.
 fail(/figure chain audited/.test(networkHtml), "Mechanism edges do not disclose that their evidence anchor was read to its figure chain.");
 fail(/figures not audited/.test(networkHtml), "A mechanism edge anchored only to an abstract-level paper is shown without disclosing that its figures were not audited by this project.");
+
+// -------------------------------------------------------------------- explainers
+//
+// A video looks more certain than a sentence, so the player must always show that it is
+// unreviewed, where the picture stops, and which read papers it rests on.
+fail(app.state.explainers.length > 0, "No explainer loaded, so the player checks prove nothing.");
+for (const entry of app.state.explainers) {
+  fail(harness.htmlFor("#explainerStrip").includes(`data-explainer="${entry.id}"`), `${entry.id} is missing from the explainer strip.`);
+  const player = harness.writes.find((write) => write.selector === "#explainerContent" && write.html.includes(`src="${entry.src}"`))?.html || "";
+  fail(Boolean(player), `${entry.id} did not open with its video.`);
+  fail(entry.status === "reviewed" || /AI-made schematic · unreviewed/.test(player), `${entry.id} plays without saying it is unreviewed.`);
+  fail(/Where the picture stops/.test(player), `${entry.id} plays without its boundary.`);
+  fail((player.match(/class="paper-open"/g) || []).length === entry.sources.length, `${entry.id} does not link every paper it rests on.`);
+}
 
 // The terminology corpus is the only place where Chinese and Japanese are published.
 const glossaryHtml = harness.htmlFor("#glossaryGrid");
