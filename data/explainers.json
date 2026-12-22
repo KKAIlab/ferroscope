@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updatedAt": "2026-12-22",
-  "principle": "Schematic animations of ideas the read papers and the glossary already state. They explain a mechanism; they are not evidence for it. The English is authoritative.",
+  "principle": "Schematic animations of ideas the glossary and the listed papers already state. They explain a mechanism; they are not evidence for it. \"sources\" are read papers in papers-en.json; \"abstractSources\" were checked only at the level of their PubMed abstract. The English is authoritative.",
   "draftedBy": "Claude (AI-made animation and captions)",
   "draftedAt": "2026-12-22",
   "explainers": [
@@ -75,7 +75,8 @@
         "10.1038/nchembio.2238",
         "10.1038/s41589-020-0472-6",
         "10.1038/s41586-025-08974-4"
-      ]
+      ],
+      "posterAt": 30
     },
     {
       "id": "gpx4-two-hits",
@@ -147,7 +148,8 @@
         "10.1016/j.cell.2012.03.042",
         "10.1016/j.cell.2025.11.014",
         "10.1038/nchembio.2238"
-      ]
+      ],
+      "posterAt": 47
     },
     {
       "id": "fsp1-backup",
@@ -213,6 +215,254 @@
       "sources": [
         "10.1038/s41586-019-1707-0",
         "10.1038/s41586-025-09710-8"
+      ],
+      "posterAt": 37
+    },
+    {
+      "id": "acsl4-loading",
+      "src": "media/acsl4-loading.mp4",
+      "poster": "media/acsl4-loading.jpg",
+      "posterAt": 31,
+      "duration": 49,
+      "status": "ai-draft",
+      "termIds": [
+        "acsl4",
+        "lpcat3",
+        "pufa-pl",
+        "acsl3",
+        "mufa"
+      ],
+      "mechanismIds": [
+        "acsl4-lpcat3",
+        "pufa-remodelling",
+        "mufa-membrane-remodelling"
+      ],
+      "title": {
+        "en": "How a membrane becomes easy to oxidize",
+        "zh": "细胞膜是怎样变得容易被氧化的",
+        "ja": "膜はどのように酸化されやすくなるのか"
+      },
+      "steps": [
+        {
+          "start": 0,
+          "en": "How easily a membrane oxidizes depends on its fatty-acid tails. Polyunsaturated ones (PUFA) oxidize easily; monounsaturated ones (MUFA) resist.",
+          "zh": "膜有多容易被氧化，取决于其中的脂肪酸尾链。多不饱和脂肪酸（PUFA）容易被氧化，单不饱和脂肪酸（MUFA）则较难。",
+          "ja": "膜の酸化されやすさは脂肪酸の尾に左右されます。多価不飽和脂肪酸（PUFA）は酸化されやすく、一価不飽和脂肪酸（MUFA）は酸化されにくい分子です。"
+        },
+        {
+          "start": 10,
+          "en": "A free PUFA such as arachidonic acid must be activated first. ACSL4 attaches coenzyme A to it (PUFA-CoA).",
+          "zh": "游离的 PUFA（如花生四烯酸）要先被活化：ACSL4 给它连上辅酶 A，形成 PUFA-CoA。",
+          "ja": "アラキドン酸などの遊離 PUFA は、まず活性化される必要があります。ACSL4 がコエンザイム A を結合させ、PUFA-CoA にします。"
+        },
+        {
+          "start": 18,
+          "en": "LPCAT3 then puts that PUFA into a phospholipid that is missing one tail (a lysophospholipid).",
+          "zh": "接着，LPCAT3 把这条 PUFA 装进一个缺了一条尾链的磷脂（溶血磷脂）。",
+          "ja": "次に LPCAT3 が、尾を一本欠いたリン脂質（リゾリン脂質）にその PUFA を組み込みます。"
+        },
+        {
+          "start": 26,
+          "en": "Repeated many times, this enriches the membrane in PUFA tails. A radical chain now has more to spread through.",
+          "zh": "这一过程反复进行，膜里的 PUFA 尾链越来越多，自由基链式反应就有了更多可以蔓延的对象。",
+          "ja": "これが何度も繰り返されると膜の PUFA の尾が増え、ラジカル連鎖が広がる相手も増えます。"
+        },
+        {
+          "start": 34,
+          "en": "Delete ACSL4 or reduce LPCAT3 and fewer PUFAs get in. Cells tested this way became more resistant to ferroptosis.",
+          "zh": "敲除 ACSL4 或降低 LPCAT3，进入膜的 PUFA 就减少。在这样的实验中，细胞对铁死亡变得更有抵抗力。",
+          "ja": "ACSL4 を欠失させるか LPCAT3 を減らすと、膜に入る PUFA が減ります。そうした実験では、細胞はフェロトーシスに対してより抵抗性になりました。"
+        },
+        {
+          "start": 41,
+          "en": "MUFA works the other way. Activated by ACSL3, it displaces PUFA in the membrane and builds resistance.",
+          "zh": "MUFA 的作用相反：它经 ACSL3 活化后，取代膜中的 PUFA，使细胞逐渐产生抵抗力。",
+          "ja": "MUFA は逆に働きます。ACSL3 によって活性化されると膜の PUFA と置き換わり、抵抗性をもたらします。"
+        }
+      ],
+      "boundary": {
+        "en": "Schematic, not to scale. ACSL4 dependence is common but not universal, and changing LPCAT3 also alters other membrane lipids. Much of this evidence comes from cultured cells given extra arachidonic acid. MUFA protection was seen with added MUFA, builds over hours in culture, does not always need ACSL3, and is not dietary advice.",
+        "zh": "示意动画，不按比例。对 ACSL4 的依赖很常见，但并非普遍成立；改变 LPCAT3 也会影响其他膜脂。这些证据很多来自额外添加了花生四烯酸的培养细胞。MUFA 的保护作用是在额外添加 MUFA 的培养条件下经数小时形成的，并不总是依赖 ACSL3，也不构成饮食建议。",
+        "ja": "模式図であり、縮尺は正確ではありません。ACSL4 依存性は一般的ですが普遍的ではなく、LPCAT3 を変えると他の膜脂質も変化します。証拠の多くは、アラキドン酸を追加した培養細胞によるものです。MUFA の保護作用は、MUFA を添加した培養条件下で数時間かけて生じたもので、必ずしも ACSL3 を必要とせず、食事の助言でもありません。"
+      },
+      "sources": [
+        "10.1038/nchembio.2238",
+        "10.1016/j.chembiol.2018.11.016"
+      ],
+      "abstractSources": [
+        {
+          "doi": "10.1038/nchembio.2239",
+          "title": "ACSL4 dictates ferroptosis sensitivity by shaping cellular lipid composition",
+          "citation": "Doll et al., Nat Chem Biol 2017",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ferritinophagy",
+      "src": "media/ferritinophagy.mp4",
+      "poster": "media/ferritinophagy.jpg",
+      "posterAt": 20.6,
+      "duration": 50,
+      "status": "ai-draft",
+      "termIds": [
+        "ferritinophagy",
+        "labile-iron",
+        "lysosome"
+      ],
+      "mechanismIds": [
+        "iron-homeostasis",
+        "organelle-spatial"
+      ],
+      "title": {
+        "en": "How a cell unlocks its stored iron",
+        "zh": "细胞如何释放储存的铁",
+        "ja": "細胞は貯蔵した鉄をどう取り出すのか"
+      },
+      "steps": [
+        {
+          "start": 0,
+          "en": "Free iron is reactive, so cells store it inside ferritin, a hollow protein cage.",
+          "zh": "游离的铁很活泼，所以细胞把它存放在铁蛋白这个中空的蛋白笼里。",
+          "ja": "遊離の鉄は反応性が高いため、細胞はフェリチンという中空のタンパク質のかごに鉄を貯蔵します。"
+        },
+        {
+          "start": 8,
+          "en": "To get the iron back, the protein NCOA4 binds ferritin and marks it for autophagy.",
+          "zh": "要取回这些铁，NCOA4 蛋白会与铁蛋白结合，把它标记为自噬的对象。",
+          "ja": "鉄を取り出すには、NCOA4 というタンパク質がフェリチンに結合し、オートファジーの対象として選び出します。"
+        },
+        {
+          "start": 16,
+          "en": "A membrane closes around them, forming an autophagosome, which delivers them to the lysosome.",
+          "zh": "一层膜把它们包裹起来，形成自噬体，再送往溶酶体。",
+          "ja": "膜がそれらを包み込んでオートファゴソームとなり、リソソームへ運びます。"
+        },
+        {
+          "start": 25,
+          "en": "In the acidic lysosome, ferritin is broken down and its iron is set free. This route is called ferritinophagy.",
+          "zh": "在酸性的溶酶体里，铁蛋白被降解，铁被释放出来。这条途径叫作铁蛋白自噬。",
+          "ja": "酸性のリソソームでフェリチンが分解され、鉄が放出されます。この経路をフェリチノファジーと呼びます。"
+        },
+        {
+          "start": 34,
+          "en": "The released iron adds to the labile iron pool (Fe²⁺), which can split PLOOH and start new radical chains.",
+          "zh": "释放出的铁进入不稳定铁池（Fe²⁺），它能裂解 PLOOH，引发新的自由基链。",
+          "ja": "放出された鉄は不安定鉄プール（Fe²⁺）に加わり、PLOOH を分解して新たなラジカル連鎖を始めうるようになります。"
+        },
+        {
+          "start": 42,
+          "en": "In cultured cells given a ferroptosis inducer, lowering NCOA4 genetically kept iron locked away and reduced ferroptosis.",
+          "zh": "在加入铁死亡诱导剂的培养细胞中，用遗传学手段降低 NCOA4 后，铁仍被锁在铁蛋白里，铁死亡随之减少。",
+          "ja": "フェロトーシス誘導剤を加えた培養細胞で NCOA4 を遺伝学的に減らすと、鉄は閉じ込められたままとなり、フェロトーシスが減少しました。"
+        }
+      ],
+      "boundary": {
+        "en": "Schematic, not to scale. Ferritinophagy is part of normal iron balance and does not cause ferroptosis by itself; in these experiments an inducer was added. Ferritin is only one source of labile iron, and the amount of NCOA4 alone does not show that iron was released. Where the iron does its damage is still being worked out: iron that stays in the lysosome can also drive lipid oxidation there.",
+        "zh": "示意动画，不按比例。铁蛋白自噬是正常铁平衡的一部分，本身并不等于引发铁死亡；这些实验中额外加入了诱导剂。铁蛋白只是不稳定铁的来源之一，仅凭 NCOA4 的多少也不能说明铁已被释放。铁在哪里造成损伤仍在研究中：留在溶酶体内的铁也能在那里推动脂质氧化。",
+        "ja": "模式図であり、縮尺は正確ではありません。フェリチノファジーは正常な鉄の恒常性維持の一部で、それだけでフェロトーシスを起こすものではなく、これらの実験では誘導剤が添加されています。フェリチンは不安定鉄の供給源の一つにすぎず、NCOA4 の量だけでは鉄が放出されたことを示せません。鉄がどこで損傷を起こすかは研究途上で、リソソームに留まる鉄もそこで脂質の酸化を進めうることが示されています。"
+      },
+      "sources": [
+        "10.1038/s41586-025-08974-4",
+        "10.1038/s41467-025-58909-w"
+      ],
+      "abstractSources": [
+        {
+          "doi": "10.1038/nature13148",
+          "title": "Quantitative proteomics identifies NCOA4 as the cargo receptor mediating ferritinophagy",
+          "citation": "Mancias et al., Nature 2014",
+          "checkedAt": "2026-12-22"
+        },
+        {
+          "doi": "10.1080/15548627.2016.1187366",
+          "title": "Autophagy promotes ferroptosis by degradation of ferritin",
+          "citation": "Hou et al., Autophagy 2016",
+          "checkedAt": "2026-12-22"
+        },
+        {
+          "doi": "10.1038/cr.2016.95",
+          "title": "Ferroptosis is an autophagic cell death process",
+          "citation": "Gao et al., Cell Res 2016",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "bodipy-c11",
+      "src": "media/bodipy-c11.mp4",
+      "poster": "media/bodipy-c11.jpg",
+      "posterAt": 21,
+      "duration": 50,
+      "status": "ai-draft",
+      "termIds": [
+        "bodipy-c11",
+        "redox-lipidomics"
+      ],
+      "mechanismIds": [
+        "lipid-peroxidation"
+      ],
+      "methodIds": [
+        "bodipy-c11-assay"
+      ],
+      "title": {
+        "en": "What BODIPY-C11 does and does not tell you",
+        "zh": "BODIPY-C11 能说明什么，不能说明什么",
+        "ja": "BODIPY-C11 でわかること、わからないこと"
+      },
+      "steps": [
+        {
+          "start": 0,
+          "en": "BODIPY 581/591 C11 is a fluorescent fatty-acid analogue. It settles into membranes and glows red.",
+          "zh": "BODIPY 581/591 C11 是一种荧光脂肪酸类似物，会嵌入膜中，发出红光。",
+          "ja": "BODIPY 581/591 C11 は蛍光性の脂肪酸アナログです。膜に入り込み、赤く光ります。"
+        },
+        {
+          "start": 8,
+          "en": "Radicals that attack membrane lipids oxidize the probe too. Its glow then shifts from red to green.",
+          "zh": "攻击膜脂的自由基同样会氧化探针，探针的荧光随之由红变绿。",
+          "ja": "膜の脂質を攻撃するラジカルはプローブも酸化します。すると発光は赤から緑へ移ります。"
+        },
+        {
+          "start": 17,
+          "en": "A rising green-to-red ratio therefore tells you one thing: oxidation increased around the probe.",
+          "zh": "因此，绿/红比值升高只说明一件事：探针周围的氧化增强了。",
+          "ja": "したがって、緑／赤の比の上昇が示すのはただ一つ、プローブの周囲で酸化が増えたということです。"
+        },
+        {
+          "start": 25,
+          "en": "It does not tell you which of the cell's own lipids were oxidized. The probe reports its own oxidation.",
+          "zh": "它不能告诉你细胞自身的哪种脂质被氧化了，探针报告的只是它自己的氧化。",
+          "ja": "細胞自身のどの脂質が酸化されたかはわかりません。プローブが示すのは自分自身の酸化です。"
+        },
+        {
+          "start": 33,
+          "en": "Nor does it tell you the cause. Oxidative stress without ferroptosis can also turn it green.",
+          "zh": "它也不能告诉你原因。没有发生铁死亡的氧化应激同样能让它变绿。",
+          "ja": "原因もわかりません。フェロトーシスを伴わない酸化ストレスでも緑になりえます。"
+        },
+        {
+          "start": 41,
+          "en": "To argue for ferroptosis, add independent evidence: rescue by a radical trap and an iron chelator, genetics, and redox lipidomics.",
+          "zh": "要论证铁死亡，还需要独立的证据：自由基捕获剂和铁螯合剂能挽救细胞、遗传学实验，以及氧化脂质组学。",
+          "ja": "フェロトーシスを主張するには独立した証拠が必要です。ラジカル捕捉剤と鉄キレート剤による救済、遺伝学的実験、そしてレドックスリピドミクスです。"
+        }
+      ],
+      "boundary": {
+        "en": "Schematic, not to scale; the spectra are drawn, not measured. Two of the studies cited here report that the probe does not react with lipid hydroperoxides themselves. It can also move between membranes, so its location is only a rough guide. Keep probe loading, light exposure and settings constant, and read it before cells rupture.",
+        "zh": "示意动画，不按比例；光谱为示意，并非实测数据。此处引用的研究中有两项报告，该探针不与脂质氢过氧化物本身反应。探针还可能在不同的膜之间重新分布，因此其位置只能作粗略参考。应保持探针上样量、光照和采集参数一致，并在细胞破裂之前读取信号。",
+        "ja": "模式図であり、縮尺は正確ではありません。スペクトルは描いたもので実測値ではありません。ここで引用した研究のうち2件は、このプローブが脂質ヒドロペルオキシドそのものとは反応しないと報告しています。プローブは膜の間で再分布することもあるため、その位置は大まかな目安にすぎません。プローブの添加量、光照射、測定条件を一定に保ち、細胞が破裂する前に測定してください。"
+      },
+      "sources": [
+        "10.1038/nchembio.2238",
+        "10.1038/s41589-020-0472-6"
+      ],
+      "abstractSources": [
+        {
+          "doi": "10.1016/s0891-5849(02)00848-1",
+          "title": "C11-BODIPY(581/591), an oxidation-sensitive fluorescent lipid peroxidation probe: (micro)spectroscopic characterization and validation of methodology",
+          "citation": "Drummen et al., Free Radic Biol Med 2002",
+          "checkedAt": "2026-12-22"
+        }
       ]
     }
   ]

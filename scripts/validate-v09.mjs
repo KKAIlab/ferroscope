@@ -173,8 +173,14 @@ for (const entry of explainerFile.explainers) {
   const where = `Explainer ${entry.id}`;
   for (const id of entry.termIds || []) if (!glossaryIds.has(id)) errors.push(`${where} points to unknown term ${id}`);
   for (const id of entry.mechanismIds || []) if (!mechanismIds.has(id)) errors.push(`${where} points to unknown mechanism ${id}`);
+  for (const id of entry.methodIds || []) if (!methodIds.has(id)) errors.push(`${where} points to unknown method ${id}`);
   if (!entry.sources?.length) errors.push(`${where} names no source paper`);
   for (const doi of entry.sources || []) if (!paperDois.has(doi)) errors.push(`${where} cites ${doi}, which is not a paper in papers-en.json`);
+  // A paper known only from its abstract is declared as such, never listed among the read ones.
+  for (const source of entry.abstractSources || []) {
+    if (!/^10\.\d{4,9}\/\S+$/.test(source.doi || "") || !source.title || !source.citation || !/^\d{4}-\d{2}-\d{2}$/.test(source.checkedAt || "")) errors.push(`${where}: an abstract-level source needs a DOI, title, citation and ISO check date`);
+    if (paperDois.has(source.doi)) errors.push(`${where}: ${source.doi} is a read paper and belongs in sources`);
+  }
   for (const [name, texts] of [["title", entry.title], ["boundary", entry.boundary], ...(entry.steps || []).map((step, index) => [`step ${index + 1}`, step])]) {
     for (const lang of ["en", "zh", "ja"]) if (!texts?.[lang]) errors.push(`${where} ${name} has no ${lang} text`);
     if (cjk.test(texts?.en || "")) errors.push(`${where} ${name}: the English text contains Chinese or Japanese`);

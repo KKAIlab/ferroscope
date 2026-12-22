@@ -16,7 +16,7 @@ FerroScope tracks the ferroptosis field in one place: new papers, preprints and 
 | **Methods atlas** | 16 detection methods (BODIPY-C11, oxidised-PL LC-MS, MDA/4-HNE, genetic epistasis …) against 13 decision axes, with the controls each needs and what it cannot prove alone. |
 | **Mechanism network** | 18 mechanism nodes drawn as a directional reasoning chain (drivers → membrane composition → peroxidation → execution → disease), with every edge anchored to papers in the reading layer. |
 | **Terminology** | 36 terms switchable between English, 中文 and 日本語, sorted by how often the read papers use them, and linked in both directions to the mechanism network. |
-| **Animated explainers** | Three short silent animations (the lipid-peroxidation chain, erastin against RSL3, and FSP1 as the backup to GPX4) with captions in English, 中文 and 日本語. Each shows its review status, where the picture stops and the read papers behind it. |
+| **Animated explainers** | Six short silent animations (the lipid-peroxidation chain, erastin against RSL3, FSP1 beside GPX4, how ACSL4 and LPCAT3 load a membrane with PUFA, ferritinophagy, and what BODIPY-C11 can and cannot show) with captions in English, 中文 and 日本語. Each shows its review status, where the picture stops and the papers behind it. |
 | **External research hub** | 15 curated databases, protocol collections and tools, with authority labels and use boundaries. |
 
 ## Architecture

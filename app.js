@@ -502,7 +502,7 @@ export function renderMethodDetail(methodId) {
     const companions = (bundle.minimumBundle || []).filter((entry) => entry.methodId !== method.id).map((entry) => state.methods.find((item) => item.id === entry.methodId)?.name).filter(Boolean);
     return `<article class="bundle-card"><span class="bundle-model">${escapeHtml(bundle.model)}</span><b>${escapeHtml(bundle.question)}</b><p>${escapeHtml(step ? `Required in this bundle: ${step.why}` : `Optional depth: ${optional?.adds || ""}`)}</p><p class="bundle-companions"><b>Must be read together with</b>${escapeHtml(companions.join(" · ") || "no other measurement recorded")}</p><p class="bundle-boundary"><b>Still cannot support</b>${escapeHtml(bundle.interpretationBoundary)}</p></article>`;
   }).join("");
-  $("#methodContent").innerHTML = `<p class="eyebrow">${escapeHtml(method.group)} · ${escapeHtml(method.evidenceRole)}</p><h3>${escapeHtml(method.name)}</h3><section class="research-question"><span>In simple English</span><strong>${escapeHtml(method.plainEnglish)}</strong><p><b>Measures:</b> ${escapeHtml(method.measures)}</p></section>${standalone ? `<p class="never-standalone"><b>Never a standalone answer</b>${escapeHtml(standalone.reason)}</p>` : ""}<section class="research-block"><h4>Cannot prove alone</h4><p class="method-warning">${escapeHtml(method.cannotProve)}</p></section>${bundleHtml ? `<section class="research-block"><h4>Where this measurement sits in a decision</h4><div class="bundle-grid">${bundleHtml}</div></section>` : ""}${comparisonHtml}<section class="research-block two-columns"><div><h4>Better practice</h4><ol>${method.bestPractice.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ol></div><div><h4>Common failure modes</h4><ol>${method.commonPitfalls.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ol></div></section>${decisionProfileHtml(method)}${sourceRoutesHtml(method)}${capabilityHtml(method)}${datasetReviewHtml()}<div class="research-actions"><a href="${safeUrl(method.source)}" target="_blank" rel="noreferrer">Method source ↗</a></div>`;
+  $("#methodContent").innerHTML = `<p class="eyebrow">${escapeHtml(method.group)} · ${escapeHtml(method.evidenceRole)}</p><h3>${escapeHtml(method.name)}</h3>${watchButtons(state.explainers.filter((entry) => entry.methodIds?.includes(method.id)))}<section class="research-question"><span>In simple English</span><strong>${escapeHtml(method.plainEnglish)}</strong><p><b>Measures:</b> ${escapeHtml(method.measures)}</p></section>${standalone ? `<p class="never-standalone"><b>Never a standalone answer</b>${escapeHtml(standalone.reason)}</p>` : ""}<section class="research-block"><h4>Cannot prove alone</h4><p class="method-warning">${escapeHtml(method.cannotProve)}</p></section>${bundleHtml ? `<section class="research-block"><h4>Where this measurement sits in a decision</h4><div class="bundle-grid">${bundleHtml}</div></section>` : ""}${comparisonHtml}<section class="research-block two-columns"><div><h4>Better practice</h4><ol>${method.bestPractice.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ol></div><div><h4>Common failure modes</h4><ol>${method.commonPitfalls.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ol></div></section>${decisionProfileHtml(method)}${sourceRoutesHtml(method)}${capabilityHtml(method)}${datasetReviewHtml()}<div class="research-actions"><a href="${safeUrl(method.source)}" target="_blank" rel="noreferrer">Method source ↗</a></div>`;
   $("#methodDialog").showModal();
 }
 
@@ -924,8 +924,11 @@ function explainerBadge(entry) {
     : '<span class="review-badge ai-draft" title="Animation and captions were made by an AI from the papers and definitions listed, and await a named reviewer.">AI-made schematic · unreviewed</span>';
 }
 
-function watchButtons(entries) {
-  return entries.map((entry) => `<button type="button" class="watch-button" data-explainer="${escapeHtml(entry.id)}" title="${escapeHtml(entry.title.en)}">▶ Watch · ${clock(entry.duration)}</button>`).join("");
+// Only the terminology section may show Chinese or Japanese, so a button elsewhere asks for
+// the English title whatever the glossary is set to.
+function watchButtons(entries, textLang = "en") {
+  const lang = { en: "en", zh: "zh-Hans", ja: "ja" }[textLang];
+  return entries.map((entry) => `<button type="button" class="watch-button" data-explainer="${escapeHtml(entry.id)}" title="Watch the animation"><span aria-hidden="true">▶</span> <span lang="${lang}">${escapeHtml(entry.title[textLang])}</span> · ${clock(entry.duration)}</button>`).join("");
 }
 
 export function renderExplainers() {
@@ -943,7 +946,8 @@ export function openExplainer(id) {
     <p class="explainer-note">Silent, with captions. Select a step to jump to it.</p>
     <ol class="explainer-steps">${entry.steps.map((step, index) => `<li><button type="button" data-seek="${Number(step.start)}" data-step="${index}"><time>${clock(step.start)}</time><span>${both(step)}</span></button></li>`).join("")}</ol>
     <div class="precision-note"><b>Where the picture stops</b>${both(entry.boundary)}</div>
-    <h4>Read papers behind it</h4><div class="explainer-sources">${papers.map((paper) => `<button type="button" class="paper-open" data-paper-id="${escapeHtml(paper.id)}">${escapeHtml(paper.title)}</button>`).join("")}</div>`;
+    <h4>Read papers behind it</h4><div class="explainer-sources">${papers.map((paper) => `<button type="button" class="paper-open" data-paper-id="${escapeHtml(paper.id)}">${escapeHtml(paper.title)}</button>`).join("")}</div>
+    ${entry.abstractSources?.length ? `<h4>Checked at abstract level only</h4><div class="explainer-sources">${entry.abstractSources.map((source) => `<a href="${safeUrl(`https://doi.org/${source.doi}`)}" target="_blank" rel="noreferrer">${escapeHtml(source.title)} <small>${escapeHtml(source.citation)}</small></a>`).join("")}</div>` : ""}`;
   const video = $("#explainerContent video");
   const steps = $$("#explainerContent [data-step]");
   // Cues are added through the API rather than a .vtt file, so one dataset serves the caption,
@@ -972,7 +976,7 @@ export function renderGlossary() {
   const filtered = sortedGlossary(state.glossary.filter((item) => !term || [item.term, item.abbreviation, item.simpleEnglish, item.precisionNote, ...Object.values(item.aliases || {}).flat()].join(" ").toLowerCase().includes(term)));
   const visible = filtered.slice(0, term ? filtered.length : state.visibleGlossary);
   const enterFrom = visible.length > renderedGlossaryCount ? renderedGlossaryCount : visible.length;
-  $("#glossaryGrid").innerHTML = visible.length ? visible.map((item, index) => `<article class="glossary-card${index >= enterFrom ? " is-entering" : ""}"${index >= enterFrom ? ` style="--enter-index:${index - enterFrom}"` : ""}><div class="glossary-term"><span>${item.abbreviation && normalizeName(item.abbreviation) !== normalizeName(item.term) ? escapeHtml(item.abbreviation) : ""}</span>${usageBadge(item)}</div>${glossaryHeading(item)}${glossaryDefinition(item)}${glossaryAliasRows(item)}${mechanismChips(item)}${watchButtons(state.explainers.filter((entry) => entry.termIds.includes(item.id)))}${glossaryPrecision(item)}</article>`).join("") : '<div class="empty">No terminology entry matches this search.</div>';
+  $("#glossaryGrid").innerHTML = visible.length ? visible.map((item, index) => `<article class="glossary-card${index >= enterFrom ? " is-entering" : ""}"${index >= enterFrom ? ` style="--enter-index:${index - enterFrom}"` : ""}><div class="glossary-term"><span>${item.abbreviation && normalizeName(item.abbreviation) !== normalizeName(item.term) ? escapeHtml(item.abbreviation) : ""}</span>${usageBadge(item)}</div>${glossaryHeading(item)}${glossaryDefinition(item)}${glossaryAliasRows(item)}${mechanismChips(item)}${watchButtons(state.explainers.filter((entry) => entry.termIds.includes(item.id)), state.glossaryLang)}${glossaryPrecision(item)}</article>`).join("") : '<div class="empty">No terminology entry matches this search.</div>';
   renderedGlossaryCount = visible.length;
   $("#loadMoreGlossary").hidden = Boolean(term) || visible.length >= filtered.length;
   $("#collapseGlossary").hidden = Boolean(term) || visible.length <= PAGE_STEP;
@@ -1045,6 +1049,7 @@ function bindEvents() {
   }));
   for (const container of ["#explainerStrip", "#glossaryGrid", "#networkDetail"]) $(container).addEventListener("click", (event) => { const button = event.target.closest?.("[data-explainer]"); if (button) openExplainer(button.dataset.explainer); });
   $("#explainerContent").addEventListener("click", (event) => { const button = event.target.closest?.(".paper-open"); if (button) { $("#explainerDialog").close(); renderPaperDetail(button.dataset.paperId); } });
+  $("#methodContent").addEventListener("click", (event) => { const button = event.target.closest?.("[data-explainer]"); if (button) { $("#methodDialog").close(); openExplainer(button.dataset.explainer); } });
   $("#explainerDialog").addEventListener("close", () => $("#explainerContent video")?.pause?.());
   $("#glossarySort").addEventListener("change", (event) => { state.glossarySort = event.target.value; renderGlossary(); });
   // The two directions of the terminology/network link. A term chip selects its mechanism
