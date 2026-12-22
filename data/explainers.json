@@ -281,9 +281,9 @@
         }
       ],
       "boundary": {
-        "en": "Schematic, not to scale. ACSL4 dependence is common but not universal, and changing LPCAT3 also alters other membrane lipids. Much of this evidence comes from cultured cells given extra arachidonic acid. MUFA protection was seen with added MUFA, builds over hours in culture, does not always need ACSL3, and is not dietary advice.",
-        "zh": "示意动画，不按比例。对 ACSL4 的依赖很常见，但并非普遍成立；改变 LPCAT3 也会影响其他膜脂。这些证据很多来自额外添加了花生四烯酸的培养细胞。MUFA 的保护作用是在额外添加 MUFA 的培养条件下经数小时形成的，并不总是依赖 ACSL3，也不构成饮食建议。",
-        "ja": "模式図であり、縮尺は正確ではありません。ACSL4 依存性は一般的ですが普遍的ではなく、LPCAT3 を変えると他の膜脂質も変化します。証拠の多くは、アラキドン酸を追加した培養細胞によるものです。MUFA の保護作用は、MUFA を添加した培養条件下で数時間かけて生じたもので、必ずしも ACSL3 を必要とせず、食事の助言でもありません。"
+        "en": "Schematic, not to scale. ACSL4 dependence is common but not universal, and changing LPCAT3 also alters other membrane lipids. Much of this evidence comes from cultured cells given extra arachidonic acid. MUFA protection was seen with added MUFA, builds over hours in culture, does not always need ACSL3, and is not dietary advice. The fatty acids drawn are the cis forms; trans forms did not protect equally.",
+        "zh": "示意动画，不按比例。对 ACSL4 的依赖很常见，但并非普遍成立；改变 LPCAT3 也会影响其他膜脂。这些证据很多来自额外添加了花生四烯酸的培养细胞。MUFA 的保护作用是在额外添加 MUFA 的培养条件下经数小时形成的，并不总是依赖 ACSL3，也不构成饮食建议。图中画的是顺式脂肪酸；反式脂肪酸没有同等的保护作用。",
+        "ja": "模式図であり、縮尺は正確ではありません。ACSL4 依存性は一般的ですが普遍的ではなく、LPCAT3 を変えると他の膜脂質も変化します。証拠の多くは、アラキドン酸を追加した培養細胞によるものです。MUFA の保護作用は、MUFA を添加した培養条件下で数時間かけて生じたもので、必ずしも ACSL3 を必要とせず、食事の助言でもありません。描かれているのはシス型の脂肪酸で、トランス型には同等の保護作用は認められませんでした。"
       },
       "sources": [
         "10.1038/nchembio.2238",
