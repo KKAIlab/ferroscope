@@ -275,6 +275,190 @@ function fsp1Backup(t, S, title) {
   if (t > end + 2) for (let i = 0; i < 9; i++) { const at = end + 2.2 + i * 0.32; spark(120 + ((i * 397) % 1060), 450 + ((i * 53) % 44) - 22, seg(t, at, 0.4)); }
 }
 
-const SCENES = { "lipid-chain": lipidChain, "gpx4-two-hits": gpx4TwoHits, "fsp1-backup": fsp1Backup };
+// ------------------------------------------------- 4 · loading the membrane
+
+// A fatty acid as a zigzag chain. `doubles` lists the double bonds; the carbon between two of
+// them is where a radical takes its hydrogen, so those carbons are marked.
+function fattyAcid(x, y, { segments = 13, doubles = [], color = C.orange, step = 15, mark = 0, tag = null, t = 0 } = {}) {
+  const at = (i) => [x + i * step, y + (i % 2 ? -8 : 8)];
+  g.beginPath(); for (let i = 0; i <= segments; i++) g.lineTo(...at(i)); g.strokeStyle = color; g.lineWidth = 5; g.lineJoin = "round"; g.lineCap = "round"; g.stroke();
+  for (const i of doubles) { const [a, b] = [at(i), at(i + 1)]; line(a[0], a[1] + 9, b[0], b[1] + 9, color, 4); }
+  if (mark) for (const i of doubles) if (doubles.includes(i + 3)) alpha(mark, () => { const [mx, my] = at(i + 2); glow(mx, my, 24, C.orange, t); disc(mx, my, 6, C.orange, C.ink, 1.5); });
+  if (tag) pill(tag, x - 32, y, { fill: C.acid, size: 17 }); else disc(x - 9, y, 11, C.white, C.ink);
+}
+const PUFA_BONDS = [2, 5, 8, 11], MUFA_BONDS = [6];
+
+function enzyme(x, y, label, on = 1, color = C.teal) { box(x - 70, y - 38, 140, 76, 32, on ? color : "#a9b3ac", C.ink, 2.5); text(label, x, y + 1, { size: 25, weight: 700, color: on && color === C.teal ? C.white : C.ink }); }
+
+function acsl4Loading(t, S, title) {
+  backdrop(title, t);
+  const xs = Array.from({ length: 13 }, (_, i) => 90 + i * 72), top = 408, bottom = 556, mid = 215;
+  const lost = S[4], mufaAt = S[5];
+  // Deliveries: one slow, then a run that fills the membrane, then the MUFA run.
+  const pufa = [{ slot: 6, load: S[1] + 0.8, insert: S[2] + 3.2 }, ...[2, 9, 4, 11, 7].map((slot, i) => ({ slot, load: S[3] + 0.1 + i * 1.05, insert: S[3] + 2.1 + i * 1.05 }))];
+  // The MUFA act starts from a loaded membrane again, and each MUFA takes a PUFA's place.
+  const mufa = [4, 9, 2, 11].map((slot, i) => ({ slot, load: mufaAt + 0.4 + i * 1.15, insert: mufaAt + 2.5 + i * 1.15 }));
+  const cleared = seg(t, lost + 0.5, 1.6) * (1 - seg(t, mufaAt - 0.5, 0.8)), kept = new Set([6]), stageOn = seg(t, S[1] - 0.5, 0.9);
+
+  // Opening comparison.
+  alpha(seg(t, 0.4, 0.8) * (1 - seg(t, S[1] - 0.9, 0.7)), () => {
+    text("arachidonic acid · PUFA", 330, 132, { size: 23, weight: 700 }); fattyAcid(200, 190, { segments: 13, doubles: PUFA_BONDS, step: 21, mark: seg(t, 2.4, 0.8), t });
+    text("oleic acid · MUFA", 880, 132, { size: 23, weight: 700 }); fattyAcid(750, 190, { segments: 13, doubles: MUFA_BONDS, step: 21, color: C.teal });
+    alpha(seg(t, 3, 0.7), () => { pill("weak C–H bonds between double bonds", 340, 258, { fill: C.white, size: 19 }); pill("no such position", 890, 258, { fill: C.white, size: 19 }); });
+  });
+
+  // Membrane. Slot state: empty (lyso), pufa, mufa or saturated.
+  xs.forEach((x, i) => {
+    lipid(x, bottom, -1, { len: 50, r: 16, t: t + i });
+    const p = pufa.find((item) => item.slot === i && t >= item.insert), m = mufa.find((item) => item.slot === i && t >= item.insert);
+    // A tail leaves shortly before its replacement arrives, so every insertion is into a
+    // lysophospholipid, as LPCAT3 requires.
+    const opening = (list) => { const item = list.find((entry) => entry.slot === i); return item ? seg(t, item === pufa[0] ? S[1] - 0.5 : item.insert - 1, 0.4) : 0; };
+    const openP = opening(pufa), openM = opening(mufa);
+    const wave = Math.sin(t * 1.3 + x * 0.02) * 2.5;
+    line(x - 8, top + 13, x - 9 + wave / 2, top + 66, C.tail, 5);
+    const right = (color, a) => alpha(a, () => { g.beginPath(); g.moveTo(x + 8, top + 13); g.bezierCurveTo(x + 10, top + 34, x + 26 + wave, top + 36, x + 19 + wave, top + 48); g.quadraticCurveTo(x + 14, top + 56, x + 22 + wave, top + 66); g.strokeStyle = color; g.lineWidth = 7; g.lineCap = "round"; g.stroke(); });
+    const straight = (a) => alpha(a, () => line(x + 8, top + 13, x + 9 - wave / 2, top + 66, C.tail, 5));
+    const mIn = m ? seg(t, m.insert, 0.5) : 0, pIn = p ? seg(t, p.insert, 0.5) * (1 - (kept.has(i) ? 0 : cleared)) * (1 - openM) : 0;
+    straight(Math.max(1 - openP, kept.has(i) ? 0 : cleared) * (1 - openM));
+    right(C.orange, pIn); right(C.teal, mIn);
+    disc(x, top, 16, C.head, C.ink);
+  });
+  alpha(seg(t, S[2] + 0.2, 0.6) * (1 - seg(t, pufa[0].insert + 0.6, 0.6)), () => { pill("lysophospholipid", xs[6] - 210, 344, { size: 18 }); arrow(xs[6] - 118, 354, xs[6] - 24, 392, C.ink, 2.5); });
+
+  // Oxidizable share of the membrane.
+  const loaded = pufa.filter((item) => t >= item.insert), swapped = mufa.reduce((sum, item) => sum + seg(t, item.insert, 0.5), 0);
+  const count = loaded.length - cleared * Math.max(0, loaded.length - kept.size) - swapped;
+  alpha(stageOn, () => tank(1108, 150, 76, 330, 0.08 + 0.14 * count, C.orange, "oxidizable"));
+
+  // Enzymes.
+  const acsl4On = t < lost + 0.4, useMufa = seg(t, mufaAt - 0.2, 0.7);
+  alpha(stageOn * (1 - useMufa), () => { enzyme(330, mid, "ACSL4", acsl4On); badge(276, 184, seg(t, lost + 0.2, 0.4)); });
+  alpha(useMufa, () => enzyme(330, mid, "ACSL3", 1, C.acid));
+  const current = [...pufa, ...mufa].filter((item) => t > item.insert - 1.6 && t < item.insert + 0.5).at(-1), lpx = current ? xs[current.slot] : 660;
+  alpha(seg(t, S[2] - 0.4, 0.8) * (1 - useMufa), () => { const down = t > lost + 2 ? 1 : 0; enzyme(660, mid, "LPCAT3", !down); alpha(seg(t, lost + 1.4, 0.4), () => text("or", 495, mid, { size: 26, weight: 700 })); alpha(seg(t, lost + 0.4, 0.4), () => pill("deleted", 330, 276, { size: 18 })); alpha(seg(t, lost + 1.8, 0.4), () => pill("reduced", 660, 276, { size: 18 })); });
+  if (current) alpha(seg(t, current.insert - 0.8, 0.3) * (1 - seg(t, current.insert, 0.5)) * 0.8, () => arrow(lerp(660, lpx, 0.35), 278, lpx, 380, C.ink, 2.5));
+
+  // Cargo in transit.
+  const carry = (item, kind) => {
+    const isP = kind === "pufa", look = { segments: 10, doubles: isP ? [1, 4, 7] : [5], color: isP ? C.orange : C.teal, step: 9 };
+    const reach = item.load + 0.9, slow = item === pufa[0], leave = slow ? S[2] + 0.2 : item.load + 1.05, arrive = slow ? S[2] + 1.8 : item.insert - 0.55;
+    if (t < item.load || t > item.insert + 0.15 || (isP && t > lost + 0.3)) return;
+    let p; if (t < leave) p = mix([60, mid + 92], [300, mid + 92], seg(t, item.load, slow ? 1.8 : 0.9)); else if (t < arrive) p = mix([300, mid + 92], [622, mid + 92], seg(t, leave, arrive - leave)); else p = mix([622, mid + 92], [xs[item.slot] - 40, top + 18], seg(t, arrive, item.insert - arrive));
+    const tagged = t > (slow ? item.load + 2.6 : reach);
+    alpha(seg(t, item.load, 0.3) * (1 - seg(t, item.insert - 0.05, 0.2)), () => fattyAcid(p[0], p[1], { ...look, tag: tagged ? "CoA" : null, t }));
+  };
+  pufa.forEach((item) => carry(item, "pufa")); mufa.forEach((item) => carry(item, "mufa"));
+  // With the enzyme gone, free PUFA waits outside the membrane.
+  alpha(seg(t, lost + 0.8, 0.7) * (1 - seg(t, mufaAt - 0.4, 0.6)), () => { for (let i = 0; i < 3; i++) fattyAcid(60 + i * 26, mid - 50 + i * 74 + Math.sin(t + i) * 4, { segments: 10, doubles: [1, 4, 7], step: 9 }); pill("fewer PUFA tails", 520, 344, { size: 20 }); });
+  alpha(seg(t, S[1] + 2.8, 0.5) * (1 - seg(t, S[2] + 1.4, 0.5)), () => pill("PUFA-CoA", 360, 368, { fill: C.white, size: 18 }));
+  alpha(seg(t, mufaAt + 6, 0.6), () => pill("MUFA in, PUFA out", 660, 326, { fill: C.white, size: 20 }));
+}
+
+// ------------------------------------------------------- 5 · ferritinophagy
+
+function ferritin(x, y, { r = 62, broken = 0, irons = 1 } = {}) {
+  const n = 12;
+  for (let i = 0; i < n; i++) { const a = i * TAU / n + 0.13, d = r + broken * 46; alpha(1 - broken * 0.85, () => disc(x + Math.cos(a) * d, y + Math.sin(a) * d + broken * 14, 17, "#8fb0c9", C.ink)); }
+  alpha(irons, () => { for (let i = 0; i < 9; i++) { const a = i * 2.4, d = 8 + 11 * Math.sqrt(i); disc(x + Math.cos(a) * d * 0.95, y + Math.sin(a) * d * 0.95, 8, C.muted, C.ink, 1.5); } });
+}
+function ncoa4(x, y) { box(x - 46, y - 19, 92, 38, 19, C.acid, C.ink); text("NCOA4", x, y + 1, { size: 19, weight: 700 }); }
+
+function ferritinophagyScene(t, S, title) {
+  backdrop(title, t);
+  const home = [300, 300], lyso = [840, 300], end = S[5], fade = 1 - seg(t, end - 0.2, 0.7);
+  const wrap = seg(t, S[2] + 0.3, 3), travel = seg(t, S[2] + 3.6, 3.2), pos = mix(home, lyso, travel), fused = seg(t, S[2] + 6.6, 1.4);
+  const broken = seg(t, S[3] + 1.6, 2.6), out = S[4] + 0.6;
+  alpha(fade, () => {
+    // Lysosome.
+    alpha(Math.max(0.16 * seg(t, 0.5, 0.8), seg(t, S[2] - 0.6, 0.9)), () => {
+      disc(lyso[0], lyso[1], 172, "#f7d9c9", C.ink, 3); disc(lyso[0], lyso[1], 160, null, "#d99b80", 2);
+      text("lysosome", lyso[0], 104, { size: 23, weight: 700 });
+      for (let i = 0; i < 7; i++) { const a = i * 0.9 + t * 0.12; text("H⁺", lyso[0] + Math.cos(a) * 130, lyso[1] + Math.sin(a) * 130, { size: 18, color: C.orange, weight: 700 }); }
+    });
+    // Iron going into the cage at the start.
+    for (let i = 0; i < 6; i++) { const at = 0.9 + i * 0.75, k = seg(t, at, 1.5), a = i * 1.05; if (t > at && k < 1) disc(...mix([home[0] + Math.cos(a) * 210, home[1] + Math.sin(a) * 170], home, k), 9, C.teal, C.ink, 1.5); }
+    ferritin(pos[0], pos[1], { broken, irons: seg(t, 1.6, 4) * (1 - seg(t, S[3] + 1.8, 1.4)) });
+    alpha(seg(t, 0.4, 0.7) * (1 - seg(t, S[2], 0.6)), () => text("ferritin", home[0], home[1] + 108, { size: 24, weight: 700 }));
+    alpha(seg(t, 4.6, 0.6) * (1 - seg(t, S[1] - 0.3, 0.6)), () => pill("iron stored as Fe³⁺", home[0] + 270, home[1], { size: 20 }));
+    // NCOA4 docks and rides along.
+    if (t > S[1] + 0.2) alpha(seg(t, S[1] + 0.2, 0.6) * (1 - broken), () => ncoa4(...mix([620, 170], [pos[0] + 78, pos[1] - 58], seg(t, S[1] + 0.8, 2.2))));
+    alpha(seg(t, S[1] + 3.4, 0.6) * (1 - seg(t, S[2] - 0.2, 0.5)), () => pill("tagged for autophagy", home[0] + 330, home[1] - 58, { size: 20 }));
+    // Double membrane closing, moving and fusing.
+    if (wrap > 0) alpha(1 - fused, () => { for (const r of [122, 134]) { g.beginPath(); g.arc(pos[0] + 14, pos[1] - 8, r, Math.PI * 0.75, Math.PI * 0.75 + TAU * wrap); g.strokeStyle = C.soft; g.lineWidth = 5; g.stroke(); } });
+    alpha(seg(t, S[2] + 2.2, 0.6) * (1 - fused), () => text("autophagosome", pos[0] + 14, pos[1] + 166, { size: 23, weight: 700 }));
+    // Freed iron, first in the lysosome and then at the membrane.
+    for (let i = 0; i < 6; i++) {
+      const a = i * TAU / 6 + 0.4, inside = [lyso[0] + Math.cos(a) * 84, lyso[1] + Math.sin(a) * 78], k = seg(t, S[3] + 2.2 + i * 0.22, 1.6);
+      if (k <= 0) continue;
+      const leaves = i % 2 === 0, target = [220 + i * 62, 404], e = leaves ? seg(t, out + i * 0.35, 2.2) : 0;
+      const p = mix(mix(lyso, inside, k), target, e); const spent = leaves && t > out + 3 + i * 0.25;
+      alpha(k, () => iron(p[0], p[1] + Math.sin(t * 1.5 + i) * 3, spent));
+    }
+    alpha(seg(t, S[3] + 3, 0.6) * (1 - seg(t, S[4] + 0.2, 0.6)), () => pill("Fe³⁺ is reduced to Fe²⁺", lyso[0], 514, { size: 20 }));
+    // A strip of membrane where the labile iron meets PLOOH.
+    alpha(seg(t, S[4] - 0.4, 0.8), () => {
+      for (let i = 0; i < 9; i++) { const x = 150 + i * 62; lipid(x, 466, 1, { pufa: i % 2 === 1, len: 48, r: 15, t: t + i, heat: i % 2 === 1 ? seg(t, out + 3 + i * 0.25, 0.5) * 0.9 : 0 }); }
+      text("labile iron pool", 344, 350, { size: 22, weight: 700 });
+      [1, 3, 5].forEach((i, n) => pill(t > out + 3 + n * 0.5 ? "LO•" : "PLOOH", 150 + i * 62 + 8, 560, { fill: t > out + 3 + n * 0.5 ? C.orange : C.white, size: 17 }));
+    });
+  });
+  // Summary: the same cell with and without NCOA4.
+  alpha(seg(t, end + 0.3, 0.8), () => {
+    [["inducer added · NCOA4 present", 60, 0.8, 0.78, false], ["inducer added · NCOA4 reduced", 660, 0.22, 0.2, true]].forEach(([name, x, ironLevel, oxLevel, blocked]) => {
+      box(x, 106, 560, 452, 14, C.white, C.ink); text(name, x + 30, 148, { size: 25, weight: 700, align: "left" });
+      ferritin(x + 122, 320, { r: 56, broken: blocked ? 0 : 0.75, irons: blocked ? 1 : 0 }); if (!blocked) for (const [dx, dy] of [[-16, -26], [22, 4], [-14, 32]]) disc(x + 122 + dx, 320 + dy, 11, C.teal, C.ink, 1.5);
+      const k = seg(t, end + 1.2, 2.6); tank(x + 262, 222, 76, 230, lerp(0.2, ironLevel, k), C.teal, "labile iron"); tank(x + 430, 222, 76, 230, lerp(0.15, oxLevel, k), C.orange, "ferroptosis");
+    });
+  });
+}
+
+// ------------------------------------------------------------ 6 · BODIPY-C11
+
+const RED = "#d8322a", GREEN = "#2fa84f";
+function blend(k) { const a = [216, 50, 42], b = [47, 168, 79]; return `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], k))).join(",")})`; }
+function probe(x, y, k, t) { const color = blend(k), hex = k > 0.5 ? GREEN : RED; glow(x, y + 64, 40, hex, t); line(x, y, x, y + 52, C.soft, 5); box(x - 13, y + 44, 26, 44, 9, color, C.ink); }
+function spectrum(x, y, w, h, k) {
+  box(x, y, w, h, 8, C.white, C.ink); const px = (nm) => x + 18 + (nm - 470) / 180 * (w - 36), base = y + h - 34;
+  for (const [peak, color, level] of [[510, GREEN, k], [590, RED, 1 - k * 0.85]]) { g.beginPath(); for (let nm = 470; nm <= 650; nm += 2) g.lineTo(px(nm), base - level * (h - 74) * Math.exp(-(((nm - peak) / 17) ** 2))); g.strokeStyle = color; g.lineWidth = 5; g.lineJoin = "round"; g.stroke(); }
+  line(x + 14, base, x + w - 14, base, C.ink, 2); text("~510", px(510), base + 17, { size: 17, weight: 700 }); text("~590 nm", px(590), base + 17, { size: 17, weight: 700 });
+}
+
+function bodipyC11(t, S, title) {
+  backdrop(title, t);
+  const xs = Array.from({ length: 11 }, (_, i) => 92 + i * 68), top = 196, bottom = 470, probes = [1, 3, 5, 7, 9];
+  const order = [3, 1, 5, 9, 7], hitAt = (n) => S[1] + 1.4 + n * 1.25, oxid = (i) => seg(t, hitAt(order.indexOf(i)), 0.9);
+  const share = probes.reduce((sum, i) => sum + oxid(i), 0) / probes.length, main = 1 - seg(t, S[4] - 0.2, 0.7);
+  alpha(main, () => {
+    xs.forEach((x, i) => {
+      if (!probes.includes(i)) lipid(x, top, 1, { pufa: i % 4 === 0, len: 104, t: t + i });
+      lipid(x, bottom, -1, { pufa: i % 3 === 1, len: 104, t: t + i * 2 });
+    });
+    probes.forEach((i, n) => { const k = seg(t, 1 + n * 0.55, 1.5); alpha(k, () => probe(xs[i], lerp(90, top - 12, k), oxid(i), t)); });
+    alpha(seg(t, 4.4, 0.6) * (1 - seg(t, S[1] - 0.2, 0.5)), () => { pill("BODIPY-C11 probe", xs[5], 128, { size: 20 }); });
+    // Radicals reach each probe in turn.
+    order.forEach((i, n) => { const at = hitAt(n) - 1.2; if (t > at && t < at + 1.5) alpha(1 - seg(t, at + 1.2, 0.3), () => radical(...mix([xs[i] + (n % 2 ? 90 : -90), 372], [xs[i], top + 78], seg(t, at, 1.2)), t)); });
+    alpha(seg(t, 5, 0.8), () => spectrum(886, 118, 330, 230, share));
+    // The one number the assay gives.
+    alpha(seg(t, S[2] + 0.2, 0.7), () => { text("green / red", 1051, 384, { size: 22, weight: 700 }); box(906, 408, 290, 34, 8, C.white, C.ink); const w = 284 * lerp(0.08, 0.9, seg(t, S[2] + 0.8, 2.6)); box(909, 411, w, 28, 6, GREEN); pill("oxidation near the probe rose", 1051, 484, { fill: C.acid, size: 19 }); });
+    // The cell's own lipids stay unnamed.
+    alpha(seg(t, S[3] + 0.4, 0.7), () => [0, 2, 4, 6, 8, 10].forEach((i, n) => alpha(seg(t, S[3] + 0.5 + n * 0.2, 0.5), () => { disc(xs[i], top - 46, 19, C.white, C.ink); text("?", xs[i], top - 45, { size: 24, weight: 700 }); })));
+    alpha(seg(t, S[3] + 2.4, 0.6), () => pill("which lipid? not answered", xs[5], 540, { fill: C.white, size: 20 }));
+  });
+  // Two causes, one signal.
+  alpha(seg(t, S[4] + 0.2, 0.7) * (1 - seg(t, S[5] - 0.2, 0.6)), () => {
+    const cause = (label, y, delay) => alpha(seg(t, S[4] + delay, 0.6), () => { box(110, y - 44, 380, 88, 14, C.white, C.ink); text(label, 300, y + 1, { size: 25, weight: 700 }); arrow(500, y, 742, lerp(y, 320, 0.72), C.ink, 4); });
+    cause("ferroptosis", 215, 0.5); cause("other oxidative stress", 425, 2);
+    disc(880, 320, 122, "#dff0e2", C.ink, 3); probe(880, 266, 1, t); text("same green signal", 880, 478, { size: 24, weight: 700 });
+  });
+  // The rest of the argument.
+  alpha(seg(t, S[5] + 0.2, 0.7), () => {
+    ["BODIPY-C11 turns green", "a radical trap rescues the cells", "an iron chelator rescues them too", "genetics: GPX4, ACSL4 or FSP1", "redox lipidomics names the oxidized lipid"].forEach((label, i) => alpha(seg(t, S[5] + 0.1 + i * 1.05, 0.5), () => {
+      const y = 134 + i * 87; box(270, y - 34, 740, 68, 12, i ? C.white : "#dff0e2", C.ink); disc(316, y, 19, i ? C.teal : GREEN, C.ink); g.beginPath(); g.moveTo(307, y); g.lineTo(314, y + 8); g.lineTo(326, y - 8); g.strokeStyle = C.white; g.lineWidth = 4.5; g.stroke(); text(label, 356, y + 1, { size: 25, weight: 700, align: "left" });
+    }));
+  });
+}
+
+const SCENES = { "lipid-chain": lipidChain, "gpx4-two-hits": gpx4TwoHits, "fsp1-backup": fsp1Backup, "acsl4-loading": acsl4Loading, "ferritinophagy": ferritinophagyScene, "bodipy-c11": bodipyC11 };
 window.renderFrame = (entry, t) => { g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; SCENES[entry.id](t, entry.steps.map((step) => step.start), entry.title.en); };
 window.captureFrame = (entry, t, quality = 0.93) => { window.renderFrame(entry, t); return cv.toDataURL("image/jpeg", quality).slice(23); };
