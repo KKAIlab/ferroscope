@@ -21,7 +21,7 @@ const passes = [];
 
 async function makeCopy() {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), "ferroscope-manifest-"));
-  for (const entry of ["data", "lib", "scripts"]) {
+  for (const entry of ["data", "lib", "media", "scripts"]) {
     await fs.cp(path.join(root, entry), path.join(dir, entry), { recursive: true });
   }
   await fs.cp(path.join(root, "index.html"), path.join(dir, "index.html"));
@@ -265,6 +265,19 @@ await check("an AI reading draft claimed as reviewed without a named reviewer is
   expectExit: 1,
   expectMessage: /reviewed draft must name its reviewer/,
 });
+
+// An explainer's captions are timed to a rendered file, and its claims rest on read papers.
+const editExplainer = async (dir, edit) => {
+  const file = path.join(dir, "data", "explainers.json"), data = JSON.parse(await fs.readFile(file, "utf8"));
+  edit(data.explainers[0]);
+  await fs.writeFile(file, `${JSON.stringify(data, null, 2)}\n`);
+};
+for (const [name, edit, expectMessage] of [
+  ["an explainer whose captions no longer fit its video is rejected", (entry) => { entry.duration += 5; }, /the video runs .* but the data says/],
+  ["an explainer citing a paper this project has not read is rejected", (entry) => { entry.sources = ["10.1000/unread"]; }, /not a paper in papers-en/],
+  ["an explainer missing a translated boundary is rejected", (entry) => { delete entry.boundary.zh; }, /boundary has no zh text/],
+  ["an explainer claimed as reviewed without a named reviewer is rejected", (entry) => { entry.status = "reviewed"; }, /reviewed explainer must name its reviewer/],
+]) await check(name, { seal: false, mutate: (dir) => editExplainer(dir, edit), expectExit: 1, expectMessage });
 
 if (failures.length) {
   console.error(`\n${failures.length} of ${failures.length + passes.length} manifest mutation tests failed.`);

@@ -11,7 +11,7 @@ export const state = {
   source: "all", topic: "all", documentClass: "all", signalSort: "relevance", visibleSignals: 8,
   labCategory: "All", labSearch: "", methodGroup: "All", methodSearch: "",
   resourceType: "All", glossarySearch: "", visibleGlossary: 8, selectedMechanism: "lipid-peroxidation",
-  glossaryLang: "en", glossarySort: "corpus", termUsage: new Map(),
+  explainers: [], glossaryLang: "en", glossarySort: "corpus", termUsage: new Map(),
   paperTheme: "All", paperSearch: "",
 };
 
@@ -766,7 +766,7 @@ export function renderNetworkDetail() {
   const boundaryEdges = (state.graph?.edges || []).filter((edge) => edge.relation === "CANNOT_DISTINGUISH" && edge.to === mechanismNode && edge.provenanceClass === "curated-method-module");
   const boundaryItems = [...new Map(boundaryEdges.map((edge) => [edge.claimScope, edge])).values()];
   const provisionalBoundaries = boundaryItems.filter((edge) => !isSourceChecked(edge.reviewState)).length;
-  $("#networkDetail").innerHTML = `<p class="eyebrow">SELECTED MECHANISM</p><h3>${escapeHtml(node.label)}</h3><p>${escapeHtml(node.description)}</p><div class="network-relations">${edges.map((edge) => { const otherId = edge.source === node.id ? edge.target : edge.source; const other = state.network.mechanisms.find((item) => item.id === otherId); return `<section><span>${escapeHtml(edge.relation)}</span><b>${escapeHtml(other?.label || otherId)}</b><p>${escapeHtml(edge.label)}</p><small>${escapeHtml(edge.confidence)}</small>${edgeAnchorHtml(edge)}</section>`; }).join("")}</div><h4>Figure-audited paper claims for this node</h4><div class="claim-groups">${claimHtml || '<p class="research-pending">No figure-audited paper claim has been recorded against this node yet. The relationships above show its evidence anchors and how deeply each was read.</p>'}</div><h4>Methods that interrogate this node</h4><div class="research-chips">${methods.map((method) => `<span>${escapeHtml(method.name)}</span>`).join("")}</div>${boundaryItems.length ? `<div class="assay-boundaries"><span>Cannot prove alone</span>${provisionalBoundaries ? `<p class="provisional-note">${provisionalBoundaries} of ${boundaryItems.length} of these boundaries are curated method-module statements whose declared source has not been read and dated. They are not paper claims and are shown as provisional.</p>` : ""}<ul>${boundaryItems.map((edge) => `<li>${escapeHtml(edge.claimScope)}${isSourceChecked(edge.reviewState) ? `<small class="edge-review">method source checked ${escapeHtml(edge.checkedAt || "")}</small>` : '<small class="edge-review pending">curated method module · awaiting source review</small>'}</li>`).join("")}</ul></div>` : ""}<h4>Laboratories connected through those methods</h4><div class="network-labs">${labs.map((lab) => `<button type="button" data-network-lab="${escapeHtml(lab.id)}">${escapeHtml(lab.pi)}</button>`).join("")}</div>${terms.length ? `<h4>Terminology for this node</h4><div class="network-terms">${terms.map((entry) => `<button type="button" data-term-jump="${escapeHtml(entry.id)}"><b>${escapeHtml(entry.term)}</b><small>${escapeHtml(termUsageLine(entry))}</small></button>`).join("")}</div>` : ""}${ferrdbGeneLinksHtml(node.id)}${ferrdbBadgeHtml(node.id)}`;
+  $("#networkDetail").innerHTML = `<p class="eyebrow">SELECTED MECHANISM</p><h3>${escapeHtml(node.label)}</h3><p>${escapeHtml(node.description)}</p>${watchButtons(state.explainers.filter((entry) => entry.mechanismIds.includes(node.id)))}<div class="network-relations">${edges.map((edge) => { const otherId = edge.source === node.id ? edge.target : edge.source; const other = state.network.mechanisms.find((item) => item.id === otherId); return `<section><span>${escapeHtml(edge.relation)}</span><b>${escapeHtml(other?.label || otherId)}</b><p>${escapeHtml(edge.label)}</p><small>${escapeHtml(edge.confidence)}</small>${edgeAnchorHtml(edge)}</section>`; }).join("")}</div><h4>Figure-audited paper claims for this node</h4><div class="claim-groups">${claimHtml || '<p class="research-pending">No figure-audited paper claim has been recorded against this node yet. The relationships above show its evidence anchors and how deeply each was read.</p>'}</div><h4>Methods that interrogate this node</h4><div class="research-chips">${methods.map((method) => `<span>${escapeHtml(method.name)}</span>`).join("")}</div>${boundaryItems.length ? `<div class="assay-boundaries"><span>Cannot prove alone</span>${provisionalBoundaries ? `<p class="provisional-note">${provisionalBoundaries} of ${boundaryItems.length} of these boundaries are curated method-module statements whose declared source has not been read and dated. They are not paper claims and are shown as provisional.</p>` : ""}<ul>${boundaryItems.map((edge) => `<li>${escapeHtml(edge.claimScope)}${isSourceChecked(edge.reviewState) ? `<small class="edge-review">method source checked ${escapeHtml(edge.checkedAt || "")}</small>` : '<small class="edge-review pending">curated method module · awaiting source review</small>'}</li>`).join("")}</ul></div>` : ""}<h4>Laboratories connected through those methods</h4><div class="network-labs">${labs.map((lab) => `<button type="button" data-network-lab="${escapeHtml(lab.id)}">${escapeHtml(lab.pi)}</button>`).join("")}</div>${terms.length ? `<h4>Terminology for this node</h4><div class="network-terms">${terms.map((entry) => `<button type="button" data-term-jump="${escapeHtml(entry.id)}"><b>${escapeHtml(entry.term)}</b><small>${escapeHtml(termUsageLine(entry))}</small></button>`).join("")}</div>` : ""}${ferrdbGeneLinksHtml(node.id)}${ferrdbBadgeHtml(node.id)}`;
   $$("[data-network-lab]").forEach((button) => button.addEventListener("click", () => renderResearchProfile(button.dataset.networkLab)));
 }
 
@@ -907,12 +907,72 @@ function sortedGlossary(entries) {
   return entries;
 }
 
+// ------------------------------------------------------------------ explainers
+//
+// Short silent animations of ideas the glossary and the read papers already state. The
+// captions live in data/explainers.json beside their translations, and follow the glossary's
+// language switch; the video itself carries only molecule names. An explainer illustrates a
+// mechanism and is never evidence for it, so the player always shows where the picture stops
+// and which papers it rests on.
+const inLang = (texts) => texts[state.glossaryLang] || texts.en;
+const langAttr = () => ({ en: "en", zh: "zh-Hans", ja: "ja" })[state.glossaryLang];
+const clock = (seconds) => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
+
+function explainerBadge(entry) {
+  return entry.status === "reviewed"
+    ? `<span class="review-badge">Reviewed · ${escapeHtml(entry.reviewedBy)} · ${escapeHtml(entry.reviewedAt)}</span>`
+    : '<span class="review-badge ai-draft" title="Animation and captions were made by an AI from the papers and definitions listed, and await a named reviewer.">AI-made schematic · unreviewed</span>';
+}
+
+function watchButtons(entries) {
+  return entries.map((entry) => `<button type="button" class="watch-button" data-explainer="${escapeHtml(entry.id)}" title="${escapeHtml(entry.title.en)}">▶ Watch · ${clock(entry.duration)}</button>`).join("");
+}
+
+export function renderExplainers() {
+  $("#explainerStrip").innerHTML = state.explainers.map((entry) => `<button type="button" class="explainer-card" data-explainer="${escapeHtml(entry.id)}"><span class="explainer-poster" style="background-image:url('${escapeHtml(entry.poster)}')"><i aria-hidden="true">▶</i><small>${clock(entry.duration)}</small></span><b lang="${langAttr()}">${escapeHtml(inLang(entry.title))}</b></button>`).join("");
+}
+
+export function openExplainer(id) {
+  const entry = state.explainers.find((item) => item.id === id);
+  if (!entry) return;
+  const bilingual = state.glossaryLang !== "en";
+  const both = (texts) => `<span lang="${langAttr()}">${escapeHtml(inLang(texts))}</span>${bilingual ? `<span class="bilingual-en" lang="en"><b>EN</b>${escapeHtml(texts.en)}</span>` : ""}`;
+  const papers = entry.sources.map((doi) => state.papersByDoi.get(doi.toLowerCase())).filter(Boolean);
+  $("#explainerContent").innerHTML = `<p class="eyebrow">ANIMATED EXPLAINER</p><h3 lang="${langAttr()}">${escapeHtml(inLang(entry.title))}</h3>${explainerBadge(entry)}
+    <video src="${escapeHtml(entry.src)}" poster="${escapeHtml(entry.poster)}" width="1280" height="720" controls muted playsinline preload="metadata"></video>
+    <p class="explainer-note">Silent, with captions. Select a step to jump to it.</p>
+    <ol class="explainer-steps">${entry.steps.map((step, index) => `<li><button type="button" data-seek="${Number(step.start)}" data-step="${index}"><time>${clock(step.start)}</time><span>${both(step)}</span></button></li>`).join("")}</ol>
+    <div class="precision-note"><b>Where the picture stops</b>${both(entry.boundary)}</div>
+    <h4>Read papers behind it</h4><div class="explainer-sources">${papers.map((paper) => `<button type="button" class="paper-open" data-paper-id="${escapeHtml(paper.id)}">${escapeHtml(paper.title)}</button>`).join("")}</div>`;
+  const video = $("#explainerContent video");
+  const steps = $$("#explainerContent [data-step]");
+  // Cues are added through the API rather than a .vtt file, so one dataset serves the caption,
+  // the step list and the validator.
+  const track = video.addTextTrack?.("captions", LANGUAGE_LABELS[state.glossaryLang], langAttr());
+  if (track) {
+    entry.steps.forEach((step, index) => {
+      const cue = new VTTCue(step.start, entry.steps[index + 1]?.start ?? entry.duration, inLang(step));
+      // The scenes leave everything below 80% of the frame empty for this line.
+      cue.snapToLines = false; cue.line = 82;
+      track.addCue(cue);
+    });
+    track.mode = "showing";
+  }
+  video.addEventListener("timeupdate", () => {
+    const current = entry.steps.findLastIndex((step) => video.currentTime >= step.start);
+    steps.forEach((button, index) => { button.classList.toggle("active", index === current); if (index === current) button.setAttribute("aria-current", "step"); else button.removeAttribute("aria-current"); });
+  });
+  steps.forEach((button) => button.addEventListener("click", () => { video.currentTime = Number(button.dataset.seek); video.play?.(); }));
+  $("#explainerDialog").showModal();
+  if (!globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches) video.play?.()?.catch(() => {});
+}
+
 export function renderGlossary() {
   const term = state.glossarySearch.trim().toLowerCase();
   const filtered = sortedGlossary(state.glossary.filter((item) => !term || [item.term, item.abbreviation, item.simpleEnglish, item.precisionNote, ...Object.values(item.aliases || {}).flat()].join(" ").toLowerCase().includes(term)));
   const visible = filtered.slice(0, term ? filtered.length : state.visibleGlossary);
   const enterFrom = visible.length > renderedGlossaryCount ? renderedGlossaryCount : visible.length;
-  $("#glossaryGrid").innerHTML = visible.length ? visible.map((item, index) => `<article class="glossary-card${index >= enterFrom ? " is-entering" : ""}"${index >= enterFrom ? ` style="--enter-index:${index - enterFrom}"` : ""}><div class="glossary-term"><span>${item.abbreviation && normalizeName(item.abbreviation) !== normalizeName(item.term) ? escapeHtml(item.abbreviation) : ""}</span>${usageBadge(item)}</div>${glossaryHeading(item)}${glossaryDefinition(item)}${glossaryAliasRows(item)}${mechanismChips(item)}${glossaryPrecision(item)}</article>`).join("") : '<div class="empty">No terminology entry matches this search.</div>';
+  $("#glossaryGrid").innerHTML = visible.length ? visible.map((item, index) => `<article class="glossary-card${index >= enterFrom ? " is-entering" : ""}"${index >= enterFrom ? ` style="--enter-index:${index - enterFrom}"` : ""}><div class="glossary-term"><span>${item.abbreviation && normalizeName(item.abbreviation) !== normalizeName(item.term) ? escapeHtml(item.abbreviation) : ""}</span>${usageBadge(item)}</div>${glossaryHeading(item)}${glossaryDefinition(item)}${glossaryAliasRows(item)}${mechanismChips(item)}${watchButtons(state.explainers.filter((entry) => entry.termIds.includes(item.id)))}${glossaryPrecision(item)}</article>`).join("") : '<div class="empty">No terminology entry matches this search.</div>';
   renderedGlossaryCount = visible.length;
   $("#loadMoreGlossary").hidden = Boolean(term) || visible.length >= filtered.length;
   $("#collapseGlossary").hidden = Boolean(term) || visible.length <= PAGE_STEP;
@@ -981,8 +1041,11 @@ function bindEvents() {
   $$("#glossaryLang button").forEach((button) => button.addEventListener("click", () => {
     state.glossaryLang = button.dataset.lang;
     $$("#glossaryLang button").forEach((item) => { item.classList.toggle("active", item === button); item.setAttribute?.("aria-pressed", String(item === button)); });
-    renderGlossary();
+    renderExplainers(); renderGlossary();
   }));
+  for (const container of ["#explainerStrip", "#glossaryGrid", "#networkDetail"]) $(container).addEventListener("click", (event) => { const button = event.target.closest?.("[data-explainer]"); if (button) openExplainer(button.dataset.explainer); });
+  $("#explainerContent").addEventListener("click", (event) => { const button = event.target.closest?.(".paper-open"); if (button) { $("#explainerDialog").close(); renderPaperDetail(button.dataset.paperId); } });
+  $("#explainerDialog").addEventListener("close", () => $("#explainerContent video")?.pause?.());
   $("#glossarySort").addEventListener("change", (event) => { state.glossarySort = event.target.value; renderGlossary(); });
   // The two directions of the terminology/network link. A term chip selects its mechanism
   // and moves the reader to the network; a node's term button carries them back to the
@@ -1013,12 +1076,13 @@ function bindEvents() {
 }
 
 async function init() {
-  const [rawLabs, englishLabs, curated, live, meta, watchQueries, research, methods, glossary, network, resources, briefs, papers, paperLinks, recordOverlays, coverage, claims, bundles, manifest, sourceReviews, nodeGeneMap, ferrdbRegulators, aiDrafts] = await Promise.all([
-    readJson("data/labs.json", []), readJson("data/labs-en.json", []), readJson("data/intelligence-curated.json", []), readJson("data/live.json", []), readJson("data/meta.json", null), readJson("data/watch-queries.json", []), readJson("data/lab-research.json", { profiles: [], counts: null }), readJson("data/methods.json", []), readJson("data/glossary.json", []), readJson("data/knowledge-network.json", { mechanisms: [], mechanismEdges: [], methodLinks: [] }), readJson("data/resources.json", []), readJson("data/signal-briefs-en.json", []), readJson("data/papers-en.json", []), readJson("data/lab-paper-links.json", []), readJson("data/record-overlays.json", []), readJson("data/monitoring-coverage.json", { labs: [] }), readJson("data/paper-claims.json", { contexts: [], perturbations: [], claims: [] }), readJson("data/evidence-bundles.json", { bundles: [], neverStandalone: [] }), readJson("data/schema-versions.json", { files: {} }), readJson("data/source-reviews.json", { sources: [], reviewEvents: [], reviewers: [] }), readJson("data/node-gene-map.json", { nodes: {} }), readJson("data/ferrdb-regulators.json", { status: "unavailable", publishedCounts: null, regulators: [] }), readJson("data/ai-reading-drafts.json", [])
+  const [rawLabs, englishLabs, curated, live, meta, watchQueries, research, methods, glossary, network, resources, briefs, papers, paperLinks, recordOverlays, coverage, claims, bundles, manifest, sourceReviews, nodeGeneMap, ferrdbRegulators, aiDrafts, explainers] = await Promise.all([
+    readJson("data/labs.json", []), readJson("data/labs-en.json", []), readJson("data/intelligence-curated.json", []), readJson("data/live.json", []), readJson("data/meta.json", null), readJson("data/watch-queries.json", []), readJson("data/lab-research.json", { profiles: [], counts: null }), readJson("data/methods.json", []), readJson("data/glossary.json", []), readJson("data/knowledge-network.json", { mechanisms: [], mechanismEdges: [], methodLinks: [] }), readJson("data/resources.json", []), readJson("data/signal-briefs-en.json", []), readJson("data/papers-en.json", []), readJson("data/lab-paper-links.json", []), readJson("data/record-overlays.json", []), readJson("data/monitoring-coverage.json", { labs: [] }), readJson("data/paper-claims.json", { contexts: [], perturbations: [], claims: [] }), readJson("data/evidence-bundles.json", { bundles: [], neverStandalone: [] }), readJson("data/schema-versions.json", { files: {} }), readJson("data/source-reviews.json", { sources: [], reviewEvents: [], reviewers: [] }), readJson("data/node-gene-map.json", { nodes: {} }), readJson("data/ferrdb-regulators.json", { status: "unavailable", publishedCounts: null, regulators: [] }), readJson("data/ai-reading-drafts.json", []), readJson("data/explainers.json", { explainers: [] })
   ]);
   const overlays = new Map(englishLabs.map((item) => [item.id, item]));
   state.labs = rawLabs.map((lab) => ({ ...lab, ...(overlays.get(lab.id) || {}) })).filter((lab) => overlays.has(lab.id));
   state.methods = methods; state.glossary = glossary; state.network = network; state.resources = resources; state.meta = meta;
+  state.explainers = explainers.explainers || [];
   state.nodeGeneMap = nodeGeneMap; state.ferrdb = ferrdbRegulators;
   state.researchProfiles = new Map(research.profiles.map((profile) => [profile.labId, profile])); state.researchCounts = research.counts; state.watchedLabIds = new Set(watchQueries.map((item) => item.labId));
   state.coverage = coverage; state.coverageByLab = new Map((coverage.labs || []).map((row) => [row.labId, row])); state.bundles = bundles; state.manifest = manifest;
@@ -1051,7 +1115,7 @@ async function init() {
     ...live.map((item) => ({ ...item, reviewStatus: "automated" })),
   ]).map((item) => normalizeSignal(item, briefMap, labMap));
   state.signals = foldDerivativeRecords(state.signals, state.recordOverlays);
-  renderFrontiers(); renderTopicOptions(); renderDocumentOptions(); renderSignals(); renderPaperThemes(); renderPapers(); renderMethodGroups(); renderMethods(); renderNetwork(); renderLabCategories(); renderLabs(); renderGlossary(); renderResourceTypes(); renderResources(); renderFreshness(); bindEvents();
+  renderFrontiers(); renderTopicOptions(); renderDocumentOptions(); renderSignals(); renderPaperThemes(); renderPapers(); renderMethodGroups(); renderMethods(); renderNetwork(); renderLabCategories(); renderLabs(); renderExplainers(); renderGlossary(); renderResourceTypes(); renderResources(); renderFreshness(); bindEvents();
 }
 
 export const ready = init();

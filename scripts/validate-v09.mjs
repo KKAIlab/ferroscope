@@ -7,8 +7,8 @@ import { createResolver, validateRegistry } from "../lib/source-registry.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = async (file) => JSON.parse(await fs.readFile(path.join(root, "data", file), "utf8"));
-const [labs, labsEn, methods, glossary, network, resources, curated, briefs, bundles, paperClaims, paperLinks, sourceReviews, papersEn, ferrdbRegulators, aiDrafts] = await Promise.all([
-  read("labs.json"), read("labs-en.json"), read("methods.json"), read("glossary.json"), read("knowledge-network.json"), read("resources.json"), read("intelligence-curated.json"), read("signal-briefs-en.json"), read("evidence-bundles.json"), read("paper-claims.json"), read("lab-paper-links.json"), read("source-reviews.json"), read("papers-en.json"), read("ferrdb-regulators.json"), read("ai-reading-drafts.json")
+const [labs, labsEn, methods, glossary, network, resources, curated, briefs, bundles, paperClaims, paperLinks, sourceReviews, papersEn, ferrdbRegulators, aiDrafts, explainerFile] = await Promise.all([
+  read("labs.json"), read("labs-en.json"), read("methods.json"), read("glossary.json"), read("knowledge-network.json"), read("resources.json"), read("intelligence-curated.json"), read("signal-briefs-en.json"), read("evidence-bundles.json"), read("paper-claims.json"), read("lab-paper-links.json"), read("source-reviews.json"), read("papers-en.json"), read("ferrdb-regulators.json"), read("ai-reading-drafts.json"), read("explainers.json")
 ]);
 const paperDois = new Set(papersEn.map((paper) => paper.doi).filter(Boolean));
 
@@ -164,6 +164,31 @@ for (const [index, draft] of (aiDrafts || []).entries()) {
   for (const forbidden of ["evidenceGrade", "evidence", "documentType"]) {
     if (forbidden in draft) errors.push(`${where}: a reading draft may not carry ${forbidden}; grading and classification belong to a curated audit overlay`);
   }
+}
+// An explainer pictures a mechanism, so the risks are a picture that says more than the papers
+// and captions that no longer match the video. Every one must name the read papers it rests
+// on and where it stops, in all three languages, and its captions must fit the file on disk.
+unique(explainerFile.explainers, "explainers");
+for (const entry of explainerFile.explainers) {
+  const where = `Explainer ${entry.id}`;
+  for (const id of entry.termIds || []) if (!glossaryIds.has(id)) errors.push(`${where} points to unknown term ${id}`);
+  for (const id of entry.mechanismIds || []) if (!mechanismIds.has(id)) errors.push(`${where} points to unknown mechanism ${id}`);
+  if (!entry.sources?.length) errors.push(`${where} names no source paper`);
+  for (const doi of entry.sources || []) if (!paperDois.has(doi)) errors.push(`${where} cites ${doi}, which is not a paper in papers-en.json`);
+  for (const [name, texts] of [["title", entry.title], ["boundary", entry.boundary], ...(entry.steps || []).map((step, index) => [`step ${index + 1}`, step])]) {
+    for (const lang of ["en", "zh", "ja"]) if (!texts?.[lang]) errors.push(`${where} ${name} has no ${lang} text`);
+    if (cjk.test(texts?.en || "")) errors.push(`${where} ${name}: the English text contains Chinese or Japanese`);
+  }
+  const starts = (entry.steps || []).map((step) => step.start);
+  if (starts[0] !== 0 || starts.some((start, index) => index && start <= starts[index - 1]) || starts.at(-1) >= entry.duration) errors.push(`${where}: step times must start at 0, increase and end inside the video`);
+  if (!["ai-draft", "reviewed"].includes(entry.status)) errors.push(`${where}: status must be "ai-draft" or "reviewed"`);
+  if (entry.status === "reviewed" && (!entry.reviewedBy || !/^\d{4}-\d{2}-\d{2}$/.test(entry.reviewedAt || ""))) errors.push(`${where}: a reviewed explainer must name its reviewer and the ISO review date`);
+  for (const file of [entry.src, entry.poster]) if (!/^media\/[a-z0-9-]+\.(mp4|jpg)$/.test(file || "")) errors.push(`${where}: ${file} is not a file in media/`);
+  const video = await fs.readFile(path.join(root, entry.src || "")).catch(() => null);
+  if (!video || !(await fs.stat(path.join(root, entry.poster || "")).catch(() => null))) { errors.push(`${where}: the video or its poster is missing from media/`); continue; }
+  // The mvhd atom holds the timescale and the duration; a caption edit without a re-render shows up here.
+  const atom = video.indexOf("mvhd"), seconds = video.readUInt32BE(atom + 20) / video.readUInt32BE(atom + 16);
+  if (Math.abs(seconds - entry.duration) > 0.5) errors.push(`${where}: the video runs ${seconds.toFixed(1)} s but the data says ${entry.duration} s`);
 }
 for (const edge of network.mechanismEdges || []) {
   if (!mechanismIds.has(edge.source) || !mechanismIds.has(edge.target)) errors.push(`Unknown mechanism in edge ${edge.source} -> ${edge.target}`);

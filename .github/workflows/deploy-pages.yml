@@ -43,6 +43,7 @@ jobs:
           # runtime; without them the page loads no module at all, so the copy is not
           # optional.
           cp -R lib _site/lib
+          cp -R media _site/media
           touch _site/.nojekyll
       # The guard is derived from app.js's actual import graph rather than a hand-kept
       # list, so adding an import without shipping the module fails the deploy instead
