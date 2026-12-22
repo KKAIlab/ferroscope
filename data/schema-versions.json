@@ -304,6 +304,18 @@
       "reviewedContentSha256": null,
       "purpose": "AI-drafted readings of automated records (what the work adds, where its evidence stops), keyed by canonical identity. Every entry states its basis and status; an ai-draft never grades evidence or promotes a document class.",
       "registeredAt": "2026-09-27"
+    },
+    "explainers.json": {
+      "schemaVersion": "1.0.0",
+      "shape": "object",
+      "maintenance": "curated",
+      "owner": "ferroscope-maintainer",
+      "reviewer": null,
+      "reviewPending": true,
+      "reviewedAt": null,
+      "reviewedContentSha256": null,
+      "purpose": "Animated explainers in media/: captions in English, Chinese and Japanese, the boundary of each picture, and the read papers it rests on. AI-made and unreviewed until a named reviewer signs one off; an explainer is never evidence.",
+      "registeredAt": "2026-12-22"
     }
   }
 }

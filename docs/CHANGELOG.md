@@ -2,6 +2,12 @@
 
 Each round was a review-and-response cycle: an independent review named where a claim on the page was stronger than the evidence behind it, and the round closed it. The review and audit documents cited below live in [`history/`](history/). Counts in older sections are as of that release; the current numbers are in the README.
 
+## 2026-12 — animated explainers and a reviewed reading round
+
+- **Animated explainers.** Three silent animations cover the ideas that take the most words: how a lipid radical chain spreads and why iron multiplies it, how erastin and RSL3 disable GPX4 at different points, and why FSP1 can keep a cell alive without GPX4. Captions come from `data/explainers.json` and follow the glossary's language switch. The player always shows the review status, where the picture stops and the read papers it rests on. The validator rejects an explainer that cites an unread paper, lacks a translation, or whose captions no longer fit its video. Scene code and renderer: `tools/explainers/`.
+- **Reading rounds merged (#18).** 29 AI drafts, each compared with its abstract by an AI reviewer; 11 were corrected before the merge.
+- **Folded commentaries.** An audit overlay can fold a commentary into the study it discusses (`foldedInto`), so one finding takes one card and the commentary stays linked from it.
+
 ## 2026-09 — self-updating loops (pull requests #5–#13)
 
 - **The refresh no longer freezes.** Undated and impossible-dated upstream records are dropped at ingestion instead of failing the whole run. A hard-failed source publishes its failure while the others keep updating. An empty answer counts as a failure only when a previously productive source returns nothing. `npm run check:resilience` pins which states are publishable.

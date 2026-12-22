@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-22",
+  "principle": "Schematic animations of ideas the read papers and the glossary already state. They explain a mechanism; they are not evidence for it. The English is authoritative.",
+  "draftedBy": "Claude (AI-made animation and captions)",
+  "draftedAt": "2026-12-22",
+  "explainers": [
+    {
+      "id": "lipid-chain",
+      "src": "media/lipid-chain.mp4",
+      "poster": "media/lipid-chain.jpg",
+      "duration": 49,
+      "status": "ai-draft",
+      "termIds": [
+        "lipid-peroxidation",
+        "pufa-pl",
+        "plooh",
+        "labile-iron",
+        "radical-trapping-antioxidant"
+      ],
+      "mechanismIds": [
+        "lipid-peroxidation",
+        "iron-homeostasis"
+      ],
+      "title": {
+        "en": "How one radical spreads through a membrane",
+        "zh": "一个自由基如何在膜中引发链式反应",
+        "ja": "一つのラジカルが膜に広がるまで"
+      },
+      "steps": [
+        {
+          "start": 0,
+          "en": "A cell membrane is built largely of phospholipids. Those with a polyunsaturated tail (PUFA, orange) oxidize easily.",
+          "zh": "细胞膜主要由磷脂构成。带有多不饱和脂肪酸（PUFA，橙色）尾链的磷脂容易被氧化。",
+          "ja": "細胞膜は主にリン脂質でできています。多価不飽和脂肪酸（PUFA、橙色）の尾をもつものは酸化されやすい分子です。"
+        },
+        {
+          "start": 8,
+          "en": "A radical (R•) pulls a hydrogen atom off a PUFA tail. The tail itself becomes a radical (L•).",
+          "zh": "自由基（R•）从 PUFA 尾链上夺走一个氢原子，尾链自己就变成了自由基（L•）。",
+          "ja": "ラジカル（R•）が PUFA の尾から水素原子を引き抜くと、尾そのものがラジカル（L•）になります。"
+        },
+        {
+          "start": 15,
+          "en": "Oxygen adds to it almost at once, giving a peroxyl radical (LOO•).",
+          "zh": "氧气几乎立刻加成上去，形成过氧自由基（LOO•）。",
+          "ja": "そこに酸素がほぼ瞬時に付加し、ペルオキシルラジカル（LOO•）になります。"
+        },
+        {
+          "start": 21,
+          "en": "The peroxyl radical takes a hydrogen from the next tail. The first becomes a hydroperoxide (PLOOH), the next a radical, and the chain moves on.",
+          "zh": "过氧自由基再从相邻尾链夺氢：前一个变成氢过氧化物（PLOOH），后一个变成自由基，链式反应就这样传下去。",
+          "ja": "ペルオキシルラジカルは隣の尾から水素を奪います。前者はヒドロペルオキシド（PLOOH）に、後者はラジカルになり、連鎖が進みます。"
+        },
+        {
+          "start": 31,
+          "en": "Reactive iron (Fe²⁺) splits a PLOOH and frees a new radical, which starts another chain. The more PLOOH, the more chains.",
+          "zh": "活性铁（Fe²⁺）裂解一个 PLOOH，释放出一个新的自由基，引发另一条链。PLOOH 越多，链就越多。",
+          "ja": "反応性の鉄（Fe²⁺）が PLOOH を分解すると新たなラジカルが生じ、別の連鎖が始まります。PLOOH が多いほど連鎖も増えます。"
+        },
+        {
+          "start": 40,
+          "en": "A radical-trapping antioxidant (RTA), such as ferrostatin-1, gives up a hydrogen atom and ends the chain.",
+          "zh": "自由基捕获抗氧化剂（RTA，如 ferrostatin-1）交出一个氢原子，链式反应就此终止。",
+          "ja": "フェロスタチン-1 のようなラジカル捕捉型抗酸化剤（RTA）が水素原子を渡すと、連鎖は止まります。"
+        }
+      ],
+      "boundary": {
+        "en": "Schematic, not to scale. What starts the first radical in a cell is still debated, with both iron chemistry and enzymes implicated. Lipid peroxidation occurs in other processes too, so seeing it does not by itself identify ferroptosis. Rescue by an RTA may reflect general radical chemistry rather than a ferroptosis-specific target.",
+        "zh": "示意动画，不按比例。细胞内第一个自由基如何产生仍有争议，铁化学反应和酶都可能参与。脂质过氧化也出现在其他过程中，因此仅凭观察到它并不能认定为铁死亡。RTA 能挽救细胞，也可能只反映一般的自由基化学作用，而不是铁死亡的特异靶点。",
+        "ja": "模式図であり、縮尺は正確ではありません。細胞内で最初のラジカルがどう生じるかは議論が続いており、鉄の化学反応と酵素の双方が関与しうるとされます。脂質過酸化は他の過程でも起こるため、それだけでフェロトーシスとは判定できません。RTA による救済は、フェロトーシスに特有の標的ではなく、一般的なラジカル化学を反映している可能性があります。"
+      },
+      "sources": [
+        "10.1021/acscentsci.7b00028",
+        "10.1038/nchembio.2238",
+        "10.1038/s41589-020-0472-6",
+        "10.1038/s41586-025-08974-4"
+      ]
+    },
+    {
+      "id": "gpx4-two-hits",
+      "src": "media/gpx4-two-hits.mp4",
+      "poster": "media/gpx4-two-hits.jpg",
+      "duration": 48,
+      "status": "ai-draft",
+      "termIds": [
+        "gpx4",
+        "system-xc",
+        "slc7a11",
+        "glutathione",
+        "erastin",
+        "rsl3"
+      ],
+      "mechanismIds": [
+        "gpx4-gsh",
+        "system-xc"
+      ],
+      "title": {
+        "en": "Erastin and RSL3: two ways to disable GPX4",
+        "zh": "Erastin 与 RSL3：让 GPX4 失效的两种方式",
+        "ja": "エラスチンと RSL3：GPX4 を止める二つの方法"
+      },
+      "steps": [
+        {
+          "start": 0,
+          "en": "System xᴄ⁻ brings cystine into the cell and sends glutamate out.",
+          "zh": "system xᴄ⁻ 把胱氨酸运进细胞，同时把谷氨酸运出去。",
+          "ja": "system xᴄ⁻ はシスチンを細胞内に取り込み、代わりにグルタミン酸を外へ出します。"
+        },
+        {
+          "start": 7,
+          "en": "The cell turns cystine into cysteine and builds glutathione (GSH) with it.",
+          "zh": "细胞把胱氨酸还原成半胱氨酸，再用它合成谷胱甘肽（GSH）。",
+          "ja": "細胞はシスチンをシステインに変え、それを使ってグルタチオン（GSH）を合成します。"
+        },
+        {
+          "start": 14,
+          "en": "GPX4 spends GSH to turn lipid hydroperoxides (PLOOH) into lipid alcohols (PLOH), which no longer feed the chain.",
+          "zh": "GPX4 消耗 GSH，把脂质氢过氧化物（PLOOH）还原成脂质醇（PLOH），后者不再推动链式反应。",
+          "ja": "GPX4 は GSH を使って脂質ヒドロペルオキシド（PLOOH）を脂質アルコール（PLOH）に還元し、連鎖の材料をなくします。"
+        },
+        {
+          "start": 23,
+          "en": "Erastin blocks the supply line. Less cystine means less GSH, and GPX4 runs short of what it needs.",
+          "zh": "Erastin 切断的是供应线：胱氨酸减少，GSH 随之减少，GPX4 缺少所需的还原剂。",
+          "ja": "エラスチンは供給路を断ちます。シスチンが減ると GSH も減り、GPX4 は必要なものを使えなくなります。"
+        },
+        {
+          "start": 32,
+          "en": "RSL3 acts at the other end. It disables GPX4 itself, rather than cutting off its GSH.",
+          "zh": "RSL3 作用在另一端：它直接让 GPX4 失活，而不是切断 GSH 的供应。",
+          "ja": "RSL3 は反対側に作用します。GSH の供給を断つのではなく、GPX4 そのものを働けなくします。"
+        },
+        {
+          "start": 40,
+          "en": "Both routes end the same way: PLOOH builds up. The step that failed is different, so the two are not interchangeable.",
+          "zh": "两条路的结局相同：PLOOH 不断累积。但失效的环节不同，所以两者不能互相替代。",
+          "ja": "どちらの経路でも PLOOH が蓄積します。ただし壊れた段階が異なるため、両者は互いの代わりにはなりません。"
+        }
+      ],
+      "boundary": {
+        "en": "Schematic, not to scale. Some cells also make cysteine by other routes, erastin's effect depends on nutrients, and sensitivity to either compound varies strongly between cell types. A nominal dose does not show that the target was hit; confirm with a chemically distinct inducer or genetics.",
+        "zh": "示意动画，不按比例。有些细胞还能通过其他途径获得半胱氨酸，erastin 的作用受营养条件影响，不同细胞对这两种化合物的敏感性差异很大。名义剂量并不能说明靶点已被命中，应使用化学结构不同的诱导剂或遗传学手段加以确认。",
+        "ja": "模式図であり、縮尺は正確ではありません。別の経路でシステインを得る細胞もあり、エラスチンの作用は栄養条件に左右され、両化合物への感受性は細胞の種類によって大きく異なります。公称用量は標的に作用したことの証明にはならないため、化学構造の異なる誘導剤や遺伝学的手法で確認する必要があります。"
+      },
+      "sources": [
+        "10.1016/j.cell.2012.03.042",
+        "10.1016/j.cell.2025.11.014",
+        "10.1038/nchembio.2238"
+      ]
+    },
+    {
+      "id": "fsp1-backup",
+      "src": "media/fsp1-backup.mp4",
+      "poster": "media/fsp1-backup.jpg",
+      "duration": 48,
+      "status": "ai-draft",
+      "termIds": [
+        "fsp1",
+        "coq"
+      ],
+      "mechanismIds": [
+        "fsp1-coq"
+      ],
+      "title": {
+        "en": "Why blocking GPX4 is not always enough",
+        "zh": "为什么只阻断 GPX4 有时还不够",
+        "ja": "GPX4 を止めるだけでは足りないことがある理由"
+      },
+      "steps": [
+        {
+          "start": 0,
+          "en": "GPX4 clears lipid hydroperoxides from membranes. Yet some cancer cells survive when GPX4 is lost.",
+          "zh": "GPX4 负责清除膜上的脂质氢过氧化物。可是有些癌细胞失去 GPX4 后依然能存活。",
+          "ja": "GPX4 は膜の脂質ヒドロペルオキシドを除去します。ところが、GPX4 を失っても生き延びるがん細胞があります。"
+        },
+        {
+          "start": 9,
+          "en": "One reason is a second system. FSP1 is anchored at the membrane and does not need glutathione.",
+          "zh": "原因之一是还有第二套系统：FSP1 锚定在膜上，而且不需要谷胱甘肽。",
+          "ja": "理由の一つは第二の防御系です。FSP1 は膜につなぎ留められ、グルタチオンを必要としません。"
+        },
+        {
+          "start": 17,
+          "en": "FSP1 uses NAD(P)H to turn coenzyme Q₁₀ (CoQ) into its reduced form, ubiquinol (CoQH₂).",
+          "zh": "FSP1 利用 NAD(P)H，把辅酶 Q₁₀（CoQ）变成还原型的泛醇（CoQH₂）。",
+          "ja": "FSP1 は NAD(P)H を使い、コエンザイム Q₁₀（CoQ）を還元型のユビキノール（CoQH₂）に変えます。"
+        },
+        {
+          "start": 25,
+          "en": "Ubiquinol traps the lipid radicals that carry the chain. It is used up as CoQ, and FSP1 recharges it.",
+          "zh": "泛醇捕获传递链式反应的脂质自由基，自己变回 CoQ，再由 FSP1 重新“充电”。",
+          "ja": "ユビキノールは連鎖を担う脂質ラジカルを捕捉して CoQ に戻り、FSP1 が再び還元します。"
+        },
+        {
+          "start": 33,
+          "en": "The two systems do different jobs. GPX4 removes hydroperoxides; FSP1 helps stop the radicals that make them.",
+          "zh": "两套系统分工不同：GPX4 清除氢过氧化物，FSP1 帮助拦住产生它们的自由基。",
+          "ja": "二つの系の役割は異なります。GPX4 はヒドロペルオキシドを除去し、FSP1 はそれを生むラジカルを止めるのを助けます。"
+        },
+        {
+          "start": 40,
+          "en": "In a number of cancer cell types, FSP1 inhibitors and GPX4 inhibitors strongly reinforce each other in triggering ferroptosis.",
+          "zh": "在多种癌细胞中，FSP1 抑制剂与 GPX4 抑制剂在触发铁死亡上有很强的协同作用。",
+          "ja": "複数の種類のがん細胞で、FSP1 阻害剤と GPX4 阻害剤はフェロトーシスの誘導において強い相乗作用を示します。"
+        }
+      ],
+      "boundary": {
+        "en": "Schematic, not to scale. How much a cell relies on FSP1 depends on the cell and the compartment, and it is more than a backup: in mouse lung tumours FSP1 was needed even with GPX4 intact. FSP1 is also not the only parallel defence. The combined-inhibition result is preclinical.",
+        "zh": "示意动画，不按比例。细胞对 FSP1 的依赖程度取决于细胞类型和所在区室。它也不只是后备：在小鼠肺肿瘤中，即使 GPX4 完好，FSP1 仍不可缺少。FSP1 也不是唯一的平行防御系统。联合抑制的结果来自临床前研究。",
+        "ja": "模式図であり、縮尺は正確ではありません。FSP1 への依存度は細胞や区画によって異なります。また単なる予備でもなく、マウスの肺腫瘍では GPX4 が正常でも FSP1 が必要でした。FSP1 は唯一の並行する防御系でもありません。同時阻害の結果は前臨床段階のものです。"
+      },
+      "sources": [
+        "10.1038/s41586-019-1707-0",
+        "10.1038/s41586-025-09710-8"
+      ]
+    }
+  ]
+}

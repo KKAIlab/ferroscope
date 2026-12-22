@@ -16,6 +16,7 @@ FerroScope tracks the ferroptosis field in one place: new papers, preprints and 
 | **Methods atlas** | 16 detection methods (BODIPY-C11, oxidised-PL LC-MS, MDA/4-HNE, genetic epistasis …) against 13 decision axes, with the controls each needs and what it cannot prove alone. |
 | **Mechanism network** | 18 mechanism nodes drawn as a directional reasoning chain (drivers → membrane composition → peroxidation → execution → disease), with every edge anchored to papers in the reading layer. |
 | **Terminology** | 36 terms switchable between English, 中文 and 日本語, sorted by how often the read papers use them, and linked in both directions to the mechanism network. |
+| **Animated explainers** | Three short silent animations (the lipid-peroxidation chain, erastin against RSL3, and FSP1 as the backup to GPX4) with captions in English, 中文 and 日本語. Each shows its review status, where the picture stops and the read papers behind it. |
 | **External research hub** | 15 curated databases, protocol collections and tools, with authority labels and use boundaries. |
 
 ## Architecture
@@ -42,7 +43,7 @@ flowchart LR
 ```
 
 - **Front end:** a static site of plain ES modules (`index.html`, `app.js`, `lib/*.mjs`) with no framework or build step. The same `lib/` modules run in the browser, in the ingestion pipeline and in the validators, so the three cannot disagree about what a record means.
-- **Data:** 25 JSON datasets under `data/`. Each is registered in a manifest (`data/schema-versions.json`) with a schema version, shape, accountable owner and review state.
+- **Data:** 26 JSON datasets under `data/`. Each is registered in a manifest (`data/schema-versions.json`) with a schema version, shape, accountable owner and review state.
 - **Automation:** five GitHub Actions workflows handle the data refresh, deployment, verification of every push and pull request, laboratory link health and the curated-enrichment queue. [`docs/AUTOMATION.md`](docs/AUTOMATION.md) describes each loop and what it deliberately leaves to a person.
 
 ## Engineering highlights
@@ -142,6 +143,7 @@ Reading depth belongs to a unique paper, identified by normalised DOI. A laborat
 | `data/methods.json`, `data/evidence-bundles.json` | The methods atlas with its 13 decision axes, and question-to-minimum-evidence decision paths. |
 | `data/knowledge-network.json` | Mechanism nodes, typed evidence-anchored edges and method links. |
 | `data/glossary.json` | Trilingual terminology, with review status for each translation. |
+| `data/explainers.json` | Captions, boundaries and sources for the animations in `media/`. |
 | `data/ai-reading-drafts.json` | Abstract-level AI drafts awaiting human review. |
 | `data/record-overlays.json`, `data/signal-briefs-en.json` | Curated document-class and evidence-grade decisions, and English briefs for signals. |
 | `data/watch-queries.json`, `data/monitoring-coverage.json` | Per-laboratory PubMed author watches and their run state. |
@@ -156,6 +158,8 @@ index.html, app.js, styles.css, v09.css   the site
 lib/                                      record semantics, provenance graph, source registry (shared by site, pipeline and validators)
 scripts/                                  ingestion, validators, mutation suites, build tools
 data/                                     all datasets
+media/                                    explainer animations, rendered from tools/explainers/
+tools/explainers/                         scene code and renderer for the animations (not needed by the site)
 docs/                                     automation, honesty contracts, recipes, enrichment queue, changelog
 docs/history/                             review-round reports and delivery audits from development
 .github/workflows/                        refresh, deploy, verify, link health, enrichment queue
