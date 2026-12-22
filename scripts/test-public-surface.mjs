@@ -501,6 +501,29 @@ if (mergeTarget) {
 }
 await fs.rm(mergeDir, { recursive: true, force: true });
 
+// ------------------------------------------------------------- folded commentaries
+//
+// A commentary folded into the study it discusses must not take a second card while the study
+// is present, and must stay reachable from the study's card. The overlay probes above already
+// prove the other half: with the study absent, the commentary renders on its own.
+{
+  const foldDir = await fs.mkdtemp(path.join(os.tmpdir(), "ferroscope-fold-"));
+  await fs.cp(path.join(root, "data"), path.join(foldDir, "data"), { recursive: true });
+  const base = { date: "2026-09-01", sourceType: "paper", relevance: 100, topics: ["ferroptosis"], takeaway: "Fold probe.", sourceName: "PubMed" };
+  await fs.writeFile(path.join(foldDir, "data", "live.json"), `${JSON.stringify([
+    { ...base, id: "fold-study", title: "FOLD-STUDY-PROBE", url: "https://doi.org/10.1000/fold-study" },
+    { ...base, id: "fold-commentary", title: "FOLD-COMMENTARY-PROBE", url: "https://doi.org/10.1000/fold-commentary" },
+  ], null, 2)}\n`);
+  await fs.writeFile(path.join(foldDir, "data", "record-overlays.json"), `${JSON.stringify([
+    { canonicalId: "doi:10.1000/fold-commentary", documentType: "commentary", evidenceGrade: null, foldedInto: "doi:10.1000/fold-study" },
+  ], null, 2)}\n`);
+  const { harness: foldHarness, app: foldApp } = await renderWith(foldDir, "fold");
+  fail(foldApp.state.signals.some((item) => item.id === "fold-study"), "The study a commentary folds into did not render.");
+  fail(!foldApp.state.signals.some((item) => item.id === "fold-commentary"), "A folded commentary still takes its own card beside the study it discusses.");
+  fail(/Discussed in <a href="https:\/\/doi\.org\/10\.1000\/fold-commentary"[^>]*>FOLD-COMMENTARY-PROBE<\/a>/.test(foldHarness.htmlFor("#signalList")), "A folded commentary is not linked from the study it discusses.");
+  await fs.rm(foldDir, { recursive: true, force: true });
+}
+
 // ------------------------------------------------------------- AI reading drafts
 //
 // A draft explains an automated record; it must never certify one. Built as a fixture so it

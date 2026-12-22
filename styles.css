@@ -207,6 +207,8 @@ select { min-width: 128px; border: 1px solid var(--line); border-radius: 3px; pa
    reader meets one vocabulary for the limit of a claim wherever they are in the interface. */
 .signal-main .signal-boundary { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 9px 0 0; color: var(--caution-strong); font-size: var(--fs-body); line-height: 1.55; }
 .signal-main .signal-boundary span { font: 600 var(--fs-micro) var(--mono); text-transform: uppercase; letter-spacing: .06em; padding-top: 2px; }
+.signal-main .signal-discussed { margin: 9px 0 0; color: var(--muted); font-size: var(--fs-body); line-height: 1.55; }
+.signal-main .signal-discussed a { text-decoration: underline; text-underline-offset: 3px; }
 .signal-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .chip { padding: 4px 7px; background: var(--paper-2); border-radius: 2px; color: var(--ink-soft); font-size: var(--fs-note); }
 .chip.lab-hit { color: var(--teal); background: #dcece5; font-family: var(--mono); }

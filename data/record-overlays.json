@@ -26,5 +26,20 @@
     "checkedBy": "Independent review (Codex), recorded in docs/history/HANDOFF.md section 3, finding P0.1",
     "checkDepth": "review-report-only",
     "checkLimit": "The classification is taken from the independent review report. The publisher page was not re-opened in the round-2 pass, which had no outbound network access."
+  },
+  {
+    "canonicalId": "doi:10.1016/j.molcel.2026.11.014",
+    "pmid": "43132017",
+    "documentType": "commentary",
+    "documentSubtype": "Molecular Cell commentary",
+    "documentTypeBasis": "curated-audit",
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "foldedInto": "doi:10.1126/science.aec5473",
+    "reason": "The abstract presents the piece as a discussion of Barayeu et al. in Science and reports no experiment of its own. Both records describe one finding, so the study keeps the card and the commentary is linked from it.",
+    "checkedAt": "2026-12-22",
+    "checkedBy": "Claude (AI), from the PubMed abstract; folding decided by the site owner",
+    "checkDepth": "abstract",
+    "checkLimit": "Classified from the PubMed abstract; the publisher page was not opened."
   }
 ]
