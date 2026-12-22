@@ -123,8 +123,12 @@ nav { gap: 21px; font-size: var(--fs-card); }
 .explainer-poster { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--paper) center / cover; border-bottom: 1px solid var(--line); }
 .explainer-poster i { position: absolute; inset: 0; width: 46px; height: 46px; margin: auto; display: grid; place-items: center; padding-left: 3px; background: var(--acid); border: 1px solid var(--ink); border-radius: 50%; font-style: normal; }
 .explainer-poster small { position: absolute; right: 8px; bottom: 8px; padding: 2px 7px; color: var(--white); background: var(--ink); font: var(--fs-micro) var(--mono); }
-.watch-button { margin: 10px 0 12px; padding: 5px 11px; color: var(--ink); background: var(--acid); border: 1px solid var(--ink); font: 600 var(--fs-note) var(--mono); cursor: pointer; }
-.watch-button + .watch-button { margin-left: 6px; }
+.watch-button { margin: 10px 0 12px; padding: 5px 11px; color: var(--ink); background: var(--acid); border: 1px solid var(--ink); font: 600 var(--fs-note)/1.5 var(--sans); text-align: left; cursor: pointer; }
+.watch-button + .watch-button { margin-top: -4px; }
+/* The top padding sits on the content, so the pinned video reaches the dialog edge and no
+   text scrolls past above it. */
+.explainer-dialog, .explainer-dialog.research-dialog { padding-top: 0; }
+#explainerContent { padding-top: 34px; }
 .explainer-dialog video { position: sticky; top: 0; z-index: 1; display: block; width: 100%; height: auto; margin-top: 12px; background: var(--paper); border: 1px solid var(--line); }
 .explainer-dialog video::cue { font-family: var(--sans); font-size: .82em; line-height: 1.45; color: #fffdf8; background: rgba(14, 23, 20, .86); }
 .explainer-note { margin: 8px 0 10px; color: var(--muted); font-size: var(--fs-note); }
@@ -135,6 +139,8 @@ nav { gap: 21px; font-size: var(--fs-card); }
 .explainer-steps time { color: var(--teal); font: var(--fs-note)/1.95 var(--mono); }
 .explainer-steps .bilingual-en { display: block; }
 .explainer-sources { display: grid; gap: 6px; justify-items: start; }
+.explainer-sources a { color: var(--ink-soft); font-size: var(--fs-body-lg); line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }
+.explainer-sources a small { display: inline-block; color: var(--muted); font: var(--fs-micro) var(--mono); }
 .glossary-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
 .glossary-card { padding: 15px 16px; background: var(--white); border: 1px solid var(--line); }
 .glossary-term { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }

@@ -19,7 +19,7 @@ const { explainers } = JSON.parse(await fs.readFile(path.join(root, "data", "exp
 const args = process.argv.slice(2), stillsAt = args.indexOf("--stills"), stills = stillsAt >= 0 ? args[stillsAt + 1] : null;
 const wanted = args.filter((arg, index) => !arg.startsWith("--") && (stillsAt < 0 || index !== stillsAt + 1));
 const selected = explainers.filter((entry) => !wanted.length || wanted.includes(entry.id));
-const FPS = 30, POSTER_SECONDS = { "lipid-chain": 30, "gpx4-two-hits": 47, "fsp1-backup": 37 };
+const FPS = 30;
 
 const face = async (family, weight, file, range) => {
   const bytes = await fs.readFile(path.join(here, "node_modules", "@fontsource", file));
@@ -42,7 +42,7 @@ async function render(entry) {
     for (let t = 0; t < entry.duration; t++) await fs.writeFile(path.join(stills, `${entry.id}-${String(t).padStart(2, "0")}.jpg`), await frame(t + 0.5));
     return;
   }
-  await fs.writeFile(path.join(root, entry.poster), await frame(POSTER_SECONDS[entry.id], 0.82));
+  await fs.writeFile(path.join(root, entry.poster), await frame(entry.posterAt, 0.82));
   const ffmpeg = spawn("ffmpeg", ["-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-map_metadata", "-1", path.join(root, entry.src)], { stdio: ["pipe", "inherit", "inherit"] });
   for (let i = 0; i < entry.duration * FPS; i++) if (!ffmpeg.stdin.write(await frame(i / FPS))) await once(ffmpeg.stdin, "drain");
   ffmpeg.stdin.end();
