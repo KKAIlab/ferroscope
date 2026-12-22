@@ -251,6 +251,7 @@ for (const entry of app.state.explainers) {
   fail(entry.status === "reviewed" || /AI-made schematic · unreviewed/.test(player), `${entry.id} plays without saying it is unreviewed.`);
   fail(/Where the picture stops/.test(player), `${entry.id} plays without its boundary.`);
   fail((player.match(/class="paper-open"/g) || []).length === entry.sources.length, `${entry.id} does not link every paper it rests on.`);
+  fail(!entry.abstractSources?.length || /Checked at abstract level only/.test(player), `${entry.id} lists abstract-level sources without saying so.`);
 }
 
 // The terminology corpus is the only place where Chinese and Japanese are published.
