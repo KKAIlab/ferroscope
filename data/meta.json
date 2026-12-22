@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-22T19:38:33.850Z",
+  "generatedAt": "2026-12-22T00:33:53.391Z",
   "version": "0.1.0",
   "schemaVersion": "1.1.0",
   "generator": "scripts/update-data.mjs",
   "generatorVersion": "1.1.0",
   "counts": {
-    "clinicalTrials": 31,
+    "clinicalTrials": 32,
     "curatedSignals": 23,
-    "liveSignals": 67,
+    "liveSignals": 71,
     "staleSignals": 0,
     "partiallyStaleSignals": 0,
     "droppedUndatedRecords": 0
@@ -17,8 +17,8 @@
       "name": "Tracked labs / PubMed",
       "ok": true,
       "state": "ok",
-      "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-      "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+      "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+      "lastAttemptAt": "2026-12-22T00:33:53.391Z",
       "retainedItems": 0,
       "retainedAgeDays": null,
       "maxAgeDays": 14,
@@ -29,37 +29,37 @@
       "name": "PubMed",
       "ok": true,
       "state": "ok",
-      "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-      "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+      "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+      "lastAttemptAt": "2026-12-22T00:33:53.391Z",
       "retainedItems": 0,
       "retainedAgeDays": null,
       "maxAgeDays": 14,
       "errorClass": null,
-      "note": "12 records passed the quality filter in this run."
+      "note": "15 records passed the quality filter in this run."
     },
     {
       "name": "Preprints / Crossref",
       "ok": true,
       "state": "ok",
-      "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-      "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+      "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+      "lastAttemptAt": "2026-12-22T00:33:53.391Z",
       "retainedItems": 0,
       "retainedAgeDays": null,
       "maxAgeDays": 14,
       "errorClass": null,
-      "note": "2 records passed the quality filter in this run."
+      "note": "3 records passed the quality filter in this run."
     },
     {
       "name": "ClinicalTrials.gov",
       "ok": true,
       "state": "ok",
-      "lastSuccessAt": "2026-11-22T19:38:33.850Z",
-      "lastAttemptAt": "2026-11-22T19:38:33.850Z",
+      "lastSuccessAt": "2026-12-22T00:33:53.391Z",
+      "lastAttemptAt": "2026-12-22T00:33:53.391Z",
       "retainedItems": 0,
       "retainedAgeDays": null,
       "maxAgeDays": 14,
       "errorClass": null,
-      "note": "Retrieved 31 registry records; the 20 most relevant are published."
+      "note": "Retrieved 32 registry records; the 20 most relevant are published."
     },
     {
       "name": "Lab / Network sites",

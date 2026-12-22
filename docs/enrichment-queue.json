@@ -1,10 +1,39 @@
 {
-  "generatedAt": "2026-11-16T13:49:11.987Z",
+  "generatedAt": "2026-12-21T13:16:49.521Z",
   "generator": "scripts/build-enrichment-queue.mjs",
   "status": "pre-read work list — no entry here carries any review state",
   "minRelevance": 65,
-  "candidateCount": 30,
+  "candidateCount": 33,
   "candidates": [
+    {
+      "canonicalId": "doi:10.1038/s41589-026-02393-w",
+      "recordId": "pubmed-43167370",
+      "title": "Frontiers in ferroptosis research.",
+      "date": "2026-12-10",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 92,
+      "trackedLabs": [
+        "Yilong Zou",
+        "Ken-ichi Yamada",
+        "Marcus Conrad",
+        "James Olzmann",
+        "Maria Fedorova",
+        "Derek Pratt",
+        "Raphaël Rodriguez",
+        "Eikan Mishima",
+        "Brent Stockwell",
+        "Scott Dixon",
+        "Ana García-Sáez",
+        "Jessalyn Ubellacker",
+        "Boyi Gan"
+      ],
+      "url": "https://doi.org/10.1038/s41589-026-02393-w",
+      "doi": "10.1038/s41589-026-02393-w",
+      "pmid": "43167370",
+      "takeaway": "Nature chemical biology · Laboratory watch match: Yilong Zou, Ken-ichi Yamada, Marcus Conrad, James Olzmann, Maria Fedorova, Derek Pratt, Raphaël Rodriguez, Eikan Mishima, Brent Stockwell, Scott Dixon, Ana García-Sáez, Jessalyn Ubellacker, Boyi Gan.",
+      "abstract": null
+    },
     {
       "canonicalId": "doi:10.1039/d6cb00321d",
       "recordId": "pubmed-43023136",
@@ -57,40 +86,60 @@
       "abstract": "Ferroptosis is implicated as a vulnerability in multiple cancers, yet approaches for effectively inducing ferroptosis in vivo are limited. Bypassing conventional strategies targeting the antiferroptotic glutathione peroxidase 4 (GPX4) and ferroptosis suppressor protein 1 (FSP1) proteins, we designed metabolic initiators of lipid peroxidation (MILPOs) and developed the compounds WMK-1/2, which contain tetraoxane radical-generating and mitochondria-targeting groups, as de novo ferroptosis inducers. WMK-1 localizes primarily to mitochondria, induces local lipid peroxidation, and impairs oxidative phosphorylation. WMK-1 induces a \"mito-ferroptosis\" sub-pathway that skips GPX4 inhibition as a prerequisite, can be rescued by lipophilic radical-trapping antioxidants, yet is minimally sensitive to acyl-coenzyme A synthetase long-chain family member 4 (ACSL4) perturbation and long-chain polyunsaturated fatty acid (PUFA) supplementation, and evades retinol-mediated protection. Instead, WMK-1-induced cell death requires labile Fe2+ and can be selectively suppressed by &#x251;-lipoic acid, an endogenous, mitochondria-resident antioxidant. WMK-1/2 are bioavailable and exhibit significant efficacy in tumor suppression by eliciting ferroptosis in multiple cancer models and augmenting the antitumor effects of immune-checkpoint blockers. Our work provides a protein-targeting-independent metabolic ferroptosis induction strategy for potential cancer therapy."
     },
     {
-      "canonicalId": "doi:10.1021/acschembio.6c00581",
-      "recordId": "pubmed-42874009",
-      "title": "Pooled Screening of Cancer Cell Lines Identifies Vulnerability to Polyunsaturated Fatty-Acid-Induced Ferroptosis.",
-      "date": "2026-10-15",
-      "sourceType": "paper",
-      "documentType": "unknown",
-      "relevance": 92,
-      "trackedLabs": [
-        "Yilong Zou"
-      ],
-      "url": "https://doi.org/10.1021/acschembio.6c00581",
-      "doi": "10.1021/acschembio.6c00581",
-      "pmid": "42874009",
-      "takeaway": "ACS chemical biology · Laboratory watch match: Yilong Zou.",
-      "abstract": "Polyunsaturated fatty acids (PUFAs) are essential nutrients supporting numerous cellular processes in normal and neoplastic cells, yet PUFA-containing phospholipids predispose cells to ferroptosis. How cancer cells from various lineages or genetic backgrounds proliferate in the presence of PUFA remains poorly understood. Here, by systematically profiling various fatty acids using a barcoded and pooled cancer cell line library, we show that a subset of cell lines is sensitive to PUFA treatment at concentrations comparable to physiological levels. We demonstrate that PUFA treatment alone is sufficient to induce ferroptosis in these cell lines that are also vulnerable to GPX4 inhibition. By correlating patterns of PUFA sensitivity with cancer cell line features including basal mRNA transcript levels, we show that PUFA sensitivity is positively associated with fatty acid binding protein 1 (FABP1) expression. Additionally, by profiling a diverse collection of fatty acids and analogs, we find that ferroptosis in cancer cells can be effectively induced by conjugated linolenic acids, in addition to PUFAs containing 1,4-pentadiene groups. Genome-wide CRISPR modifier screens in the PUFA-sensitive ES2 cells reveal a pro-ferroptosis pathway defined by enzymes that convert PUFAs to membrane-associated phospholipids, and an anti-ferroptosis pathway that segregates PUFAs by delivering them to lipid droplets. Together, we present the first comprehensive data set of PUFA-induced ferroptosis sensitivity in a collection of 554 cell lines from 19 primary lineages and suggest a potential therapeutic avenue to induce tumor cell ferroptosis using dietary metabolites."
-    },
-    {
-      "canonicalId": "doi:10.1126/science.aec5473",
-      "recordId": "pubmed-42784683",
-      "title": "Mammals produce cyclo-octasulfur to suppress lipid peroxidation and ferroptosis.",
-      "date": "2026-09-24",
+      "canonicalId": "doi:10.1021/jacs.6c14133",
+      "recordId": "pubmed-43211189",
+      "title": "Basic Amines Confer Exceptional Potency to Ferroptosis Inhibitors.",
+      "date": "2026-12-18",
       "sourceType": "paper",
       "documentType": "unknown",
       "relevance": 90,
       "trackedLabs": [
         "Marcus Conrad",
-        "James Olzmann",
-        "Eikan Mishima"
+        "Derek Pratt",
+        "Scott Dixon"
       ],
-      "url": "https://doi.org/10.1126/science.aec5473",
-      "doi": "10.1126/science.aec5473",
-      "pmid": "42784683",
-      "takeaway": "Science (New York, N.Y.) · Laboratory watch match: Marcus Conrad, James Olzmann, Eikan Mishima.",
-      "abstract": "Elemental sulfur is an evolutionarily ancient metabolite, yet its generation, storage, and function in animals have remained unclear. We show that mammals harbor elemental sulfur in the form of its most stable allotrope, cyclo-octasulfur (S8). We found that S8 accumulates to millimolar concentrations in mitochondrial membranes and in lipid droplets in both mouse and human cells. We further identified lipid droplet-associated nitric oxide synthase as a source of S8 biosynthesis and found that S8 accumulation in lipid droplets limits lipid peroxidation and suppresses ferroptosis. Accordingly, intra-articular injection of solubilized S8 reduces lipid peroxidation in a mouse model of osteoarthritis. Together, these findings reveal an endogenous pool of S8 in mammals that may protect cells from oxidative membrane damage by modulating cellular sensitivity to ferroptosis."
+      "url": "https://doi.org/10.1021/jacs.6c14133",
+      "doi": "10.1021/jacs.6c14133",
+      "pmid": "43211189",
+      "takeaway": "Journal of the American Chemical Society · Laboratory watch match: Marcus Conrad, Derek Pratt, Scott Dixon.",
+      "abstract": "Ferroptosis, a cell death modality driven by iron-dependent lipid peroxidation (LPO), has been implicated in numerous pathologies, including neurodegeneration and ischemia-reperfusion injury. Although LPO proceeds via a well-established radical chain reaction, the molecular design principles governing the efficacy of radical-trapping antioxidant (RTA) inhibitors of LPO within living cells remain poorly understood. Here we show that installation of appropriately positioned basic amines on the lipophilic phenoxazine scaffold markedly enhanced their antiferroptotic activity, suggesting that lysosomal membranes are privileged targets. Extension of the same design strategy to chemically distinct RTA scaffolds - including phenols, organoboranes, and metal thiosemicarbazones - produced corresponding increases in potency, demonstrating the generality of the approach. Molecular dynamics simulations reveal that these RTAs accumulate near the membrane-water interface, positioning them adjacent to the bis-allylic sites of ferroptosis-relevant polyunsaturated phospholipids. In an inducible GPX4-deficient model of acute kidney injury, a phenoxazine featuring a pendant piperazine moiety afforded unprecedented protection against renal failure and mortality. Underscoring the key role of the basic amine, simply replacing the basic nitrogen atom in the targeting moiety with oxygen abolished the potency enhancement, yielding activity comparable to previously reported inhibitors. These findings suggest subcellular membrane localization is a fundamental determinant of RTA-based ferroptosis inhibitor function, implicate lysosomal membranes as a privileged site for intercepting LPO-propagating radicals, and provide a widely bioavailable scaffold for interrogating ferroptosis in disease."
+    },
+    {
+      "canonicalId": "doi:10.1038/s41586-026-11333-6",
+      "recordId": "pubmed-43052444",
+      "title": "Ferroptosis in cancer cells triggers PGE(2) production for tumour immune escape.",
+      "date": "2026-11-18",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 90,
+      "trackedLabs": [
+        "Marcus Conrad",
+        "Scott Dixon"
+      ],
+      "url": "https://doi.org/10.1038/s41586-026-11333-6",
+      "doi": "10.1038/s41586-026-11333-6",
+      "pmid": "43052444",
+      "takeaway": "Nature · Laboratory watch match: Marcus Conrad, Scott Dixon.",
+      "abstract": "Ferroptosis, a form of cell death induced by overwhelming membrane lipid peroxidation, is a vulnerability of many cancers, including cancers resistant to current molecular and immune-based therapies1-7. Triggering of ferroptosis therefore provides an opportunity to achieve elimination of difficult-to-treat cancers1-4,8,9. Studies in mouse cancer models have demonstrated that anticancer immunity, mediated by dendritic cells (DCs) and CD8+ T cells, is essential for effective tumour eradication by ferroptosis-inducing strategies10-13. However, ferroptotic cells limit this response8-10,14, resulting in immune escape and tumour growth through mechanisms that remain unclear. Here we demonstrate that ferroptotic cancer cells activate a molecular program resulting in aberrant production of prostaglandin E2 (PGE2), which limits the stimulation of anticancer CD8+ T cell responses by type 1 conventional DCs (cDC1s), thereby promoting immune escape. In ferroptotic cancer cells, lipid peroxidation-mediated membrane permeabilization enables Ca2+ influx, which activates p38 MAPK signalling and thereby drives PGE2 production. This signalling axis is uncoupled from cancer cell death and can be targeted to selectively interfere with immune-inhibitory PGE2 production while preserving ferroptotic cancer cell elimination. In the context of cancer cell ferroptosis, ablation of PGE2 production or disrupting PGE2 signalling restores cDC1-mediated anticancer CD8+ T cell responses and leads to effective tumour elimination. Our findings identify a key mechanism that limits antitumour immunity and prevents tumour elimination upon ferroptosis induction in cancer cells, which could be exploited for cancer therapy."
+    },
+    {
+      "canonicalId": "doi:10.1126/science.aei8587",
+      "recordId": "pubmed-43165685",
+      "title": "Androgen deprivation induces prostate epithelial ferroptosis.",
+      "date": "2026-12-10",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 89,
+      "trackedLabs": [
+        "Valerian Kagan",
+        "Brent Stockwell",
+        "Hülya Bayır"
+      ],
+      "url": "https://doi.org/10.1126/science.aei8587",
+      "doi": "10.1126/science.aei8587",
+      "pmid": "43165685",
+      "takeaway": "Science (New York, N.Y.) · Laboratory watch match: Valerian Kagan, Brent Stockwell, Hülya Bayır.",
+      "abstract": "The mechanisms by which sex hormones maintain tissue integrity-and by which their disruption promotes cancer-are of central biological interest. In men, androgens are crucial for prostate development, homeostasis, and cancer. In this study, we show that androgen deprivation induces luminal epithelial cell death in normal prostate and prostate tumors through ferroptosis. Using genetically engineered mice and human organotypic cultures, we demonstrate that androgen receptor (AR) signaling maintains prostate homeostasis through an intrinsic luminal epithelial pathway downstream of the transcription factor NK3 homeobox 1 (NKX3.1) and an extrinsic stromal signal mediated by the secreted factor pleiotrophin. These AR-dependent pathways coordinately regulate monounsaturated fatty acid phospholipid biosynthesis and glutathione peroxidase 4 (GPX4) expression to suppress ferroptosis. Our findings reveal epithelial and stromal sex hormone-regulated programs governing tissue homeostasis and suggest pharmacological and/or dietary modulation of ferroptosis as a therapeutic strategy for prostate cancer."
     },
     {
       "canonicalId": "doi:10.1073/pnas.2616933123",
@@ -110,21 +159,73 @@
       "abstract": "Tumor reliance on antioxidant defenses creates a vulnerability to ferroptosis, yet strategies to therapeutically disable these systems remain limited. Here, we identify targeted degradation of the selenium uptake receptor lipoprotein receptor-related protein 8 (LRP8) as an effective approach to decrease the abundance of the ferroptosis-protective enzyme glutathione peroxidase 4 (GPX4). Using bispecific cytokine receptor-targeting chimeras (KineTACs) that couple LRP8 to cytokine receptor internalization pathways, we selectively direct LRP8 to the lysosome for degradation. LRP8 degradation reduces the abundance of several selenoproteins, including GPX4, lowering the cellular threshold for lipid peroxidation and sensitizing cancer cells to ferroptosis. These findings establish receptor-mediated selenium uptake as a critical, targetable node in ferroptosis resistance and demonstrate that extracellular protein degradation can be leveraged to reprogram intracellular translational dependencies in cancer cells. More broadly, this work provides a framework for exploiting nutrient acquisition pathways to overcome therapy resistance."
     },
     {
-      "canonicalId": "doi:10.1021/acschembio.6c00583",
-      "recordId": "pubmed-42805600",
-      "title": "On the Inhibition of Lipid Peroxidation and Ferroptosis by Fatty Acids.",
-      "date": "2026-10-16",
+      "canonicalId": "doi:10.1126/science.aec5473",
+      "recordId": "pubmed-42784683",
+      "title": "Mammals produce cyclo-octasulfur to suppress lipid peroxidation and ferroptosis.",
+      "date": "2026-09-24",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 89,
+      "trackedLabs": [
+        "James Olzmann",
+        "Eikan Mishima"
+      ],
+      "url": "https://doi.org/10.1126/science.aec5473",
+      "doi": "10.1126/science.aec5473",
+      "pmid": "42784683",
+      "takeaway": "Science (New York, N.Y.) · Laboratory watch match: James Olzmann, Eikan Mishima.",
+      "abstract": "Elemental sulfur is an evolutionarily ancient metabolite, yet its generation, storage, and function in animals have remained unclear. We show that mammals harbor elemental sulfur in the form of its most stable allotrope, cyclo-octasulfur (S8). We found that S8 accumulates to millimolar concentrations in mitochondrial membranes and in lipid droplets in both mouse and human cells. We further identified lipid droplet-associated nitric oxide synthase as a source of S8 biosynthesis and found that S8 accumulation in lipid droplets limits lipid peroxidation and suppresses ferroptosis. Accordingly, intra-articular injection of solubilized S8 reduces lipid peroxidation in a mouse model of osteoarthritis. Together, these findings reveal an endogenous pool of S8 in mammals that may protect cells from oxidative membrane damage by modulating cellular sensitivity to ferroptosis."
+    },
+    {
+      "canonicalId": "doi:10.1002/chem.71991",
+      "recordId": "pubmed-43193178",
+      "title": "Structure-Reactivity-Potency Studies Reveal Key Determinant of the Remarkable Anti-Ferroptotic Activity of Metal Thiosemicarbazones.",
+      "date": "2026-12-15",
       "sourceType": "paper",
       "documentType": "unknown",
       "relevance": 88,
       "trackedLabs": [
         "Derek Pratt"
       ],
-      "url": "https://doi.org/10.1021/acschembio.6c00583",
-      "doi": "10.1021/acschembio.6c00583",
-      "pmid": "42805600",
-      "takeaway": "ACS chemical biology · Laboratory watch match: Derek Pratt.",
-      "abstract": "Most inhibitors of lipid peroxidation (LPO) and associated ferroptosis are small molecules that trap LPO-propagating radicals. Among the handful of other inhibitors are select fatty acids: monounsaturated fatty acids (MUFAs) and polyunsaturated fatty acids substituted with deuterium atoms at their reactive bis-allylic positions (D-PUFAs), which render them significantly less reactive to LPO-propagating radicals. To probe whether the simple replacement of oxidizable PUFAs with non-oxidizable FAs is a general strategy for ferroptosis suppression, we prepared derivatives of representative PUFAs-linoleic acid (LA) and arachidonic acid (AA)-with cyclopropane rings in place of their unsaturations (CP-PUFAs). Cyclopropanation was predicted to boost the strength of the neighboring C-H bonds by &#x223c;20 kcal/mol and increase the barrier to reaction with peroxyl radicals by &#x223c;104-fold while preserving their cis geometry. CP-PUFAs suppressed ferroptosis induced by erastin2 in HT-1080 cells and RSL3 in HEK-293 cells, similarly to D-PUFAs and MUFAs. Palmitate, a representative endogenous saturated FA, did not suppress ferroptosis. Whereas d6-AA was more effective than d2-LA, the opposite was true of the CP-PUFAs, with CP4-AA possessing only modest activity while CP2-LA was comparable to the D-PUFAs. Lipidomics provides evidence for more extensive lipid remodeling upon treatment with CP2-LA relative to CP4-AA, with PUFAs being enriched in triacylglycerols at the expense of the diacylglycerols used for phospholipid synthesis. Overall, these results suggest that replacement of oxidizable PUFAs with non-oxidizable FAs is a general strategy to suppress ferroptosis-provided that the non-oxidizable FA can be utilized by the biosynthetic machinery and is not lipotoxic at concentrations necessary for protection."
+      "url": "https://doi.org/10.1002/chem.71991",
+      "doi": "10.1002/chem.71991",
+      "pmid": "43193178",
+      "takeaway": "Chemistry (Weinheim an der Bergstrasse, Germany) · Laboratory watch match: Derek Pratt.",
+      "abstract": "CuATSM is one of the few blood-brain-barrier penetrant ferroptosis inhibitors reported to date. It suppresses lipid peroxidation (LPO) by undergoing rate-limiting radical addition by propagating lipid peroxyl radicals. This ligand-based reactivity is supported by the retention of activity upon replacement of Cu with other metals, including the diamagnetic group 10 metals Ni, Pd, and Pt. Herein we investigate how changes to the bis(thiosemicarbazone) ligand affect activity. Most importantly, we find that sterically-demanding substituents (Ph, tBu) on the diacetyl moiety linking the two thiosemicarbazone units favor formation of an unsymmetric (4-6-5) linkage isomer over the symmetric (5-5-5) structure of CuATSM. Unlike the 5-5-5 isomers, the 4-6-5 isomers fail to inhibit LPO. Computations suggest that radical additions to the 4-6-5 isomers have higher barriers and yield thermodynamically unfavorable adducts in which the unpaired electron spin is poorly delocalized. Bulky terminal substituents, on the other hand, enable synthesis of both isomers, confirming their contrasting activities. Interestingly, complexes lacking conjugation between thiosemicarbazone units remain effective LPO inhibitors. Consistent with these findings, 4-6-5 isomers fail to suppress RSL3-induced ferroptosis in mouse embryonic fibroblasts, whereas 5-5-5 isomers exhibit EC50s as low as 33&#xa0;nM, outperforming CuATSM (160&#xa0;nM) and rivaling archetype inhibitors ferrostatin-1 and liproxstatin-1."
+    },
+    {
+      "canonicalId": "doi:10.1016/j.molcel.2026.11.014",
+      "recordId": "pubmed-43132017",
+      "title": "Elemental protection against ferroptosis.",
+      "date": "2026-12-03",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 88,
+      "trackedLabs": [
+        "Derek Pratt"
+      ],
+      "url": "https://doi.org/10.1016/j.molcel.2026.11.014",
+      "doi": "10.1016/j.molcel.2026.11.014",
+      "pmid": "43132017",
+      "takeaway": "Molecular cell · Laboratory watch match: Derek Pratt.",
+      "abstract": "Long associated with microbial bioenergetics, elemental sulfur has now emerged as an unexpected component of mammalian antioxidant defense. In a recent publication in Science, Barayeu et al.1 reveal that nitric oxide synthases generate cyclo-octasulfur (S8), which serves as a reservoir for the formation of radical-trapping hydropolysulfides that suppress lipid peroxidation and ferroptosis."
+    },
+    {
+      "canonicalId": "doi:10.1016/j.chembiol.2026.11.002",
+      "recordId": "pubmed-43118921",
+      "title": "Gold-masked thiomalate induces ferroptosis through GPX4 inhibition.",
+      "date": "2026-12-01",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 88,
+      "trackedLabs": [
+        "Raphaël Rodriguez"
+      ],
+      "url": "https://doi.org/10.1016/j.chembiol.2026.11.002",
+      "doi": "10.1016/j.chembiol.2026.11.002",
+      "pmid": "43118921",
+      "takeaway": "Cell chemical biology · Laboratory watch match: Raphaël Rodriguez.",
+      "abstract": "Ferroptosis, an iron-dependent form of oxidative cell death, is predominantly regulated by glutathione peroxidase 4 (GPX4). Utilizing an interdisciplinary approach, we show that sodium aurothiomalate (ATM), a clinically approved gold-containing drug for rheumatoid arthritis, acts as a multi-target ferroptosis inducer affecting GPX4, GPX1, and PRDX6 protein levels. Despite its low-micromolar potency, when combined with ferric ammonium citrate, a synergistic effect results in a significant reduction of tumor growth in neuroblastoma and acute myeloid leukemia (AML) preclinical models. We discover that ATM's mechanism, contrary to the current models, is not driven by gold but by thiomalate-mediated covalent modifications. These modifications target the GPX4 active-site selenocysteine and other critical cysteines, resulting in the direct loss of enzymatic activity, protein destabilization, and compromised phospholipid binding. We propose a mechanistic model in which the gold component of ATM acts as a transient thiol-masking agent, thereby providing a conceptual basis for the rational development of drug-like thiol-based inhibitors."
     },
     {
       "canonicalId": "doi:10.64898/2026.09.01.748671",
@@ -162,57 +263,38 @@
       "abstract": "Ferroptosis is an iron-dependent form of regulated cell death driven by phospholipid peroxidation, and it has emerged as a potential therapeutic vulnerability of cancer. Here we identify the secretory phospholipase PLA2G2F (phospholipase A2 group IIF) as a ferroptosis suppressor in bladder cancer and elucidate its regulation and mechanism of action. PLA2G2F functions through an intracellular mechanism by localizing to the endoplasmic reticulum to inhibit ferroptosis. Our genetic and pharmacological analyses reveal that peroxisome proliferator-activated receptor &#x3b3; (PPARG), a nuclear hormone receptor and transcription factor previously implicated in ferroptosis regulation, upregulates PLA2G2F and that PPARG-mediated ferroptosis resistance is largely dependent on PLA2G2F in bladder cancer. Further, lipidomic profiling suggests that PLA2G2F preferentially acts on ether-linked phospholipids containing polyunsaturated fatty acids, thereby reducing the pool of peroxidation-prone polyunsaturated fatty acid-containing phospholipids. Together, our findings establish PLA2G2F as an endoplasmic reticulum-resident ferroptosis suppressor regulated by PPARG and show that inhibiting PPARG signaling or PLA2G2F activity can sensitize bladder cancer cells to ferroptosis induction."
     },
     {
-      "canonicalId": "doi:10.1016/j.cell.2026.09.045",
-      "recordId": "pubmed-42914976",
-      "title": "Cell-state-specific metabolic networks govern ferroptosis versus apoptosis in small cell lung cancer.",
-      "date": "2026-10-23",
+      "canonicalId": "doi:10.1016/j.trecan.2026.12.002",
+      "recordId": "pubmed-43199296",
+      "title": "Prostaglandin E(2) links ferroptosis to tumor immune escape.",
+      "date": "2026-12-16",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 86,
+      "trackedLabs": [
+        "Boyi Gan"
+      ],
+      "url": "https://doi.org/10.1016/j.trecan.2026.12.002",
+      "doi": "10.1016/j.trecan.2026.12.002",
+      "pmid": "43199296",
+      "takeaway": "Trends in cancer · Laboratory watch match: Boyi Gan.",
+      "abstract": "Although ferroptosis eliminates cancer cells, its occurrence within tumors does not necessarily restrain tumor growth. Ramsauer and colleagues report in Nature that ferroptotic cancer cells release prostaglandin E2, impairing dendritic cell support for antitumor T cell responses. Disrupting this immunosuppressive signaling enhances immune-mediated tumor clearance, revealing a strategy to improve the therapeutic efficacy of ferroptosis induction."
+    },
+    {
+      "canonicalId": "doi:10.70401/fos.2026.0048",
+      "recordId": "pubmed-43061256",
+      "title": "Beyond ferroptosis induction: Defining ferroptosis vulnerability in glioblastoma.",
+      "date": "2026-10-01",
       "sourceType": "paper",
       "documentType": "unknown",
       "relevance": 86,
       "trackedLabs": [
         "Scott Dixon"
       ],
-      "url": "https://doi.org/10.1016/j.cell.2026.09.045",
-      "doi": "10.1016/j.cell.2026.09.045",
-      "pmid": "42914976",
-      "takeaway": "Cell · Laboratory watch match: Scott Dixon.",
-      "abstract": "Cellular heterogeneity and plasticity are hallmarks of cancer that contribute to tumor growth and therapy resistance. Here, we investigated metabolic heterogeneity in small cell lung cancer (SCLC), an aggressive cancer type with considerable plasticity between neuroendocrine (NE) and non-NE cellular states. Through integrated transcriptomic and metabolomic analyses, we identified a universal dependency on exogenous cysteine/cystine (Cys) across all NE/non-NE SCLC cell states. Notably, NE and non-NE cells with low ASCL1 transcription factor levels underwent ferroptosis upon Cys depletion, whereas ASCL1high cells underwent apoptosis while remaining resistant to ferroptosis. This ferroptosis resistance was driven by the direct transcriptional activation of GCH1 by ASCL1, resulting in increased levels of the antioxidants BH4/BH2. Accordingly, combined Cys depletion and inhibition of BH4/BH2 synthesis reduced tumor growth in patient-derived xenografts. These findings demonstrate that metabolic state influences cell-death susceptibility in SCLC and provide a rationale for therapeutic strategies that exploit these metabolic differences."
-    },
-    {
-      "canonicalId": "doi:10.1038/s41556-026-02107-3",
-      "recordId": "pubmed-42907496",
-      "title": "The rise of reducing reagent-resistant TfR1 dimer marks ferroptosis.",
-      "date": "2026-10-21",
-      "sourceType": "paper",
-      "documentType": "unknown",
-      "relevance": 86,
-      "trackedLabs": [
-        "Scott Dixon",
-        "Thales Papagiannakopoulos",
-        "Tom Vanden Berghe"
-      ],
-      "url": "https://doi.org/10.1038/s41556-026-02107-3",
-      "doi": "10.1038/s41556-026-02107-3",
-      "pmid": "42907496",
-      "takeaway": "Nature cell biology · Laboratory watch match: Scott Dixon, Thales Papagiannakopoulos, Tom Vanden Berghe.",
-      "abstract": "Ferroptosis is an iron-dependent type of cell death caused by excessive membrane lipid peroxidation. It remains a challenge to detect ferroptotic cells, especially in in vivo settings, hindering translational studies. Here we discover that a reducing reagent-resistant (3R) dimer of the transferrin receptor 1 (TfR1) is a highly specific indicator for lipid peroxidation. The 3R dimer is elevated in cells when ferroptosis is induced, either by pharmacological agents or by genetic perturbations. Furthermore, the 3R dimer can be used to detect disease-associated ferroptosis in tissue and in extracellular vesicles isolated from mouse or patient plasma. Given the near-ubiquitous expression of TfR1, we posit that the 3R dimer may function as a ferroptosis marker with widespread potential utility for basic and translational studies."
-    },
-    {
-      "canonicalId": "doi:10.1016/j.chembiol.2026.09.020",
-      "recordId": "pubmed-42906555",
-      "title": "Proteasome inhibition bidirectionally regulates ferroptosis sensitivity.",
-      "date": "2026-10-21",
-      "sourceType": "paper",
-      "documentType": "unknown",
-      "relevance": 86,
-      "trackedLabs": [
-        "Scott Dixon"
-      ],
-      "url": "https://doi.org/10.1016/j.chembiol.2026.09.020",
-      "doi": "10.1016/j.chembiol.2026.09.020",
-      "pmid": "42906555",
-      "takeaway": "Cell chemical biology · Laboratory watch match: Scott Dixon.",
-      "abstract": "Ferroptosis is a non-apoptotic cell death mechanism whose fundamental regulation continues to be elucidated. The proteasome is an essential multiprotein complex important for protein turnover. How proteasome function regulates ferroptosis is difficult to study given that proteasome inhibition causes apoptosis. Here, we isolated the effects of proteasome inhibition on ferroptosis by combining small molecule cell death inducers, pathway-specific cell death inhibitors, and direct cell death imaging. We find that proteasome inhibition enhances sensitivity to ferroptosis induced by glutathione peroxidase 4 (GPX4) inhibition while simultaneously promoting resistance to ferroptosis induced by system xc- inhibition. Sensitization to GPX4 inhibition requires protein synthesis but not the apoptosis execution machinery and is opposed by the activating transcription factor 4 (ATF4) stress response pathway. These findings establish proteasome-mediated protein turnover as a context-dependent regulator of ferroptosis and identify protein synthesis and ATF4 as key determinants of GPX4 inhibitor sensitivity."
+      "url": "https://doi.org/10.70401/fos.2026.0048",
+      "doi": "10.70401/fos.2026.0048",
+      "pmid": "43061256",
+      "takeaway": "Ferroptosis and oxidative stress · Laboratory watch match: Scott Dixon.",
+      "abstract": "Glioblastoma (GBM) is the most lethal primary brain tumor, with minimal therapeutic progress over the past two decades. A defining feature of GBM is its intrinsic resistance to apoptosis, prompting interest in activating alternative cell death pathways such as ferroptosis, an iron-dependent process driven by lipid peroxidation. In GBM, ferroptosis represents a context-dependent vulnerability that arises directly from tumor-specific lipid metabolic reprogramming. Here, we outline a unifying framework in which ferroptosis sensitivity is governed by three interdependent axes: availability of oxidizable lipids, redox buffering, and iron handling. Genetic alterations common in GBM, such as CDKN2A loss, EGFR amplification or mutation, and PTEN loss, reshape these axes to either suppress or promote ferroptotic cell death. This susceptibility is further modulated by cellular state and the tumor microenvironment. Effective therapeutic targeting will require biomarker-driven patient stratification, rational combination strategies, and the development of brain-penetrant agents with tumor-selective activity. Together, this framework positions ferroptosis not as a universally inducible death pathway in GBM, but as a context-dependent vulnerability that can be therapeutically exploited in tumors already poised near the ferroptosis threshold."
     },
     {
       "canonicalId": "doi:10.1038/s41388-026-03921-7",
@@ -281,6 +363,24 @@
       "pmid": "42914978",
       "takeaway": "Cell · Laboratory watch match: Weiping Zou.",
       "abstract": "Cytotoxic CD8+ T cells and natural killer cells are critical effectors of anti-tumor immunity. Cytotoxic lymphocytes eliminate tumor cells by releasing perforin (Prf1), a pore-forming protein that enables granzymes (Gzms) to enter target cells and trigger both caspase-dependent and -independent cell death. Here, we uncover a previously unrecognized, Gzm-independent function of Prf1. We find that Prf1 directly induces tumoral ferroptosis, an iron- and lipid-dependent form of cell death. Mechanistically, Prf1-mediated pore formation drives endocytosis of the transferrin receptor, which increases cellular iron uptake. Prf1 promotes the formation of endosomal-mitochondrial contacts, which leads to mitochondrial iron accumulation, mitochondrial dysfunction, and tumor cell ferroptosis. Dietary iron supplementation suppresses tumor progression in murine tumor models in a Prf1-dependent manner. Higher Prf1 expression correlates with improved survival and enhanced response to immune checkpoint blockade in patients with cancer. These findings define a Gzm-independent function of Prf1 as a direct executioner of cancer cell death through ferroptosis."
+    },
+    {
+      "canonicalId": "doi:10.1038/s41556-026-02107-3",
+      "recordId": "pubmed-42907496",
+      "title": "The rise of reducing reagent-resistant TfR1 dimer marks ferroptosis.",
+      "date": "2026-10-21",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 83,
+      "trackedLabs": [
+        "Thales Papagiannakopoulos",
+        "Tom Vanden Berghe"
+      ],
+      "url": "https://doi.org/10.1038/s41556-026-02107-3",
+      "doi": "10.1038/s41556-026-02107-3",
+      "pmid": "42907496",
+      "takeaway": "Nature cell biology · Laboratory watch match: Thales Papagiannakopoulos, Tom Vanden Berghe.",
+      "abstract": "Ferroptosis is an iron-dependent type of cell death caused by excessive membrane lipid peroxidation. It remains a challenge to detect ferroptotic cells, especially in in vivo settings, hindering translational studies. Here we discover that a reducing reagent-resistant (3R) dimer of the transferrin receptor 1 (TfR1) is a highly specific indicator for lipid peroxidation. The 3R dimer is elevated in cells when ferroptosis is induced, either by pharmacological agents or by genetic perturbations. Furthermore, the 3R dimer can be used to detect disease-associated ferroptosis in tissue and in extracellular vesicles isolated from mouse or patient plasma. Given the near-ubiquitous expression of TfR1, we posit that the 3R dimer may function as a ferroptosis marker with widespread potential utility for basic and translational studies."
     },
     {
       "canonicalId": "doi:10.3389/fimmu.2026.1891865",
@@ -419,38 +519,23 @@
       "abstract": null
     },
     {
-      "canonicalId": "doi:10.1016/j.redox.2026.104293",
-      "recordId": "pubmed-42442115",
-      "title": "Iron-catalyzed oxidative stress reveals an exposome-related ferroptosis-resistant karyomegalic niche in BRCA1-linked renal carcinogenesis.",
-      "date": "2026-07-08",
-      "sourceType": "paper",
-      "documentType": "unknown",
-      "relevance": 81,
-      "trackedLabs": [
-        "Shinya Toyokuni"
-      ],
-      "url": "https://doi.org/10.1016/j.redox.2026.104293",
-      "doi": "10.1016/j.redox.2026.104293",
-      "pmid": "42442115",
-      "takeaway": "Redox biology · Laboratory watch match: Shinya Toyokuni.",
-      "abstract": "Early cancer initiation under chronic oxidative stress requires the survival of epithelial cells that should otherwise be eliminated by regulated cell death. However, the spatial and morphological identity of such stress-adapted cells remains poorly defined. Here, we integrated Xenium single-cell spatial transcriptomics, quantitative nuclear morphometrics, mitochondrial analyses, and human cancer datasets to investigate iron-driven renal carcinogenesis in Brca1(L63X/+) rats. Ferric nitrilotriacetate exposure induced dynamic remodeling of proximal tubular epithelium, characterized by loss of homeostatic transport and mitochondrial programs, and activation of Myc, Met, Lcn2, Anxa2 and iron-handling genes. BRCA1 haploinsufficiency expanded a karyomegalic proximal tubular state associated with mitochondrial dysfunction, chromatin hyperchromasia, nuclear remodeling, and ferroptosis-resistant transcriptional features. Subclassification of karyomegalic cells identified distinct stress-adaptive populations, including a BRCA1-associated K2 state enriched for Myc/Met/Lcn2 signaling and preferentially embedded within a pro-oncogenic epithelial-stromal microenvironment. Of note, neighboring non-karyomegalic proximal tubular cells acquired related iron-handling and survival-biased programs, indicating that karyomegaly marks a broader pre-neoplastic field rather than an isolated abnormality. Human TCGA renal cancer analyses and morphometric assessment of BRCA1-mutant breast tissue further supported the clinical relevance of karyomegaly-associated gene modules and nuclear remodeling. These findings define a spatially organized, ferroptosis-resistant karyomegalic niche as an early lesion in iron-driven carcinogenesis and establish quantitative nuclear morphology as a functional readout of exposome-related oxidative stress adaptation in genetically susceptible tissues."
-    },
-    {
-      "canonicalId": "doi:10.1038/s41586-026-10981-y",
-      "recordId": "pubmed-42686909",
-      "title": "Intracellular complement factor H protects neurons during CNS inflammation.",
-      "date": "2026-09-02",
+      "canonicalId": "doi:10.1016/j.cell.2026.11.013",
+      "recordId": "pubmed-43139035",
+      "title": "PSTK governs redox-sensitive forms of cell death.",
+      "date": "2026-12-04",
       "sourceType": "paper",
       "documentType": "unknown",
       "relevance": 78,
       "trackedLabs": [
-        "Marcus Conrad"
+        "Marcus Conrad",
+        "Eikan Mishima",
+        "Yoshiro Saito"
       ],
-      "url": "https://doi.org/10.1038/s41586-026-10981-y",
-      "doi": "10.1038/s41586-026-10981-y",
-      "pmid": "42686909",
-      "takeaway": "Nature · Laboratory watch match: Marcus Conrad.",
-      "abstract": "Neurodegeneration is a major driver of disability in multiple sclerosis (MS), the most common chronic inflammatory disease of the central nervous system (CNS)1. Retinal ganglion cells (RGCs), a heterogeneous neuronal population in the eye, undergo degeneration in MS and provide a model to study neuronal subtype-specific resilience to inflammatory injury2. However, the neuron-intrinsic mechanisms underlying differential vulnerability remain unclear. Here we identify a neuroprotective role for intracellular complement factor H (CFH) in neurons. Using single-nucleus RNA-sequencing analysis of RGCs from donors with MS and control individuals, we found that CFH expression was strongly correlated with intrinsic resilience to RGC degeneration. Mechanistically, CFH was induced in retinal and other CNS neurons in response to inflammatory and oxidative stress, where it limited reactive oxygen species accumulation and lipid peroxidation. CFH localized to the endoplasmic reticulum, a major site of lipid peroxidation during neuronal ferroptosis. Its protective activity was dependent on its C-terminal SCR20 domain, was independent of CFH secretion and was preserved in the absence of complement component C3. These findings reveal a non-canonical intracellular function of CFH in neurons. Together, our results identify CFH as a key mediator of neuronal resilience across the CNS in mice and humans and provide mechanistic insight into inflammatory neurodegeneration with implications for MS therapy and neuroprotection more broadly."
+      "url": "https://doi.org/10.1016/j.cell.2026.11.013",
+      "doi": "10.1016/j.cell.2026.11.013",
+      "pmid": "43139035",
+      "takeaway": "Cell · Laboratory watch match: Marcus Conrad, Eikan Mishima, Yoshiro Saito.",
+      "abstract": "Selenium sustains redox homeostasis through selenoprotein synthesis, including glutathione (GSH) peroxidase 4 (GPX4), a guardian against ferroptosis. Although GPX4 inactivation triggers ferroptosis in vitro, tumors often evade it in vivo, suggesting that upstream selenocysteine (Sec) metabolism more broadly governs redox-dependent cell fate. Here, we identify the Sec-biosynthesis enzyme phosphoseryl-tRNA[Ser]Sec kinase (PSTK) as a gatekeeper of two oxidative cell-death pathways. While PSTK deletion induces ferroptosis via GPX4 loss, GSH limitation in PSTK-deficient cells uncovers an alternative oxidative death driven by thioredoxin reductase 1 (TXNRD1) inactivation and characterized by widespread protein S-cysteinylation and terminal features shared with disulfidptosis. Disrupting Sec incorporation recapitulates these redox vulnerabilities in vivo, rendering the kidney particularly susceptible to selenoproteome collapse. Combined PSTK depletion and GSH limitation induce potent tumor regression, a synergy phenocopied by a rationally designed PSTK-targeting compound. Thus, targeting Sec-biosynthesis coordinately impairs redox-regulating selenoenzymes, exposing a vulnerability that ferroptosis-targeted single strategies have failed to exploit."
     },
     {
       "canonicalId": "doi:10.1016/j.chembiol.2026.07.001",
@@ -459,52 +544,16 @@
       "date": "2026-07-30",
       "sourceType": "paper",
       "documentType": "unknown",
-      "relevance": 78,
+      "relevance": 77,
       "trackedLabs": [
-        "Marcus Conrad",
         "Maria Fedorova",
-        "Derek Pratt",
         "Yun Pyo Kang"
       ],
       "url": "https://doi.org/10.1016/j.chembiol.2026.07.001",
       "doi": "10.1016/j.chembiol.2026.07.001",
       "pmid": "42532041",
-      "takeaway": "Cell chemical biology · Laboratory watch match: Marcus Conrad, Maria Fedorova, Derek Pratt, Yun Pyo Kang.",
+      "takeaway": "Cell chemical biology · Laboratory watch match: Maria Fedorova, Yun Pyo Kang.",
       "abstract": "Coenzyme Q (CoQ) is an essential electron carrier and lipophilic antioxidant whose biological functions depend on its redox state. However, accurate measurement of reduced and oxidized CoQ is hindered by rapid ex vivo oxidation during sample preparation and analysis. Here, we develop a dual-isotope-based oxidation-correction LC-MS/MS platform that enables accurate quantification of CoQ redox status across diverse biological matrices. Coupled with rapid subcellular fractionation, this approach resolves cytosolic and mitochondrial CoQ pools and reveals that the CoQ10H2/CoQ10 ratio is substantially higher in the cytosol than in mitochondria. During ferroptosis, compartment-specific remodeling of CoQ redox status is observed, consistent with distinct roles for CoQ in plasma membrane and mitochondrial biology. The platform also enables robust analysis of plasma CoQ redox status in mouse and human samples. These advances provide a broadly applicable approach for studying redox biology, ferroptosis, mitochondrial metabolism, and biomarker discovery."
-    },
-    {
-      "canonicalId": "doi:10.64898/2026.07.10.737883",
-      "recordId": "pubmed-42523398",
-      "title": "Concurrent Stereotactic Body Radiation Therapy and KRAS Inhibition Synergistically Improve Pre-clinical Pancreatic Cancer Treatment.",
-      "date": "2026-07-13",
-      "sourceType": "preprint",
-      "documentType": "preprint",
-      "relevance": 74,
-      "trackedLabs": [
-        "Boyi Gan"
-      ],
-      "url": "https://doi.org/10.64898/2026.07.10.737883",
-      "doi": "10.64898/2026.07.10.737883",
-      "pmid": "42523398",
-      "takeaway": "bioRxiv : the preprint server for biology · Laboratory watch match: Boyi Gan.",
-      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most challenging cancers to treat due to the dismal survival rate, poor post-treatment outcome and profound resistance to a wide range of therapies. With mutant KRAS being a key driver, small molecule inhibitors targeting KRAS or pan-RAS (KRASi) have demonstrated exciting preclinical and early clinical anti-tumor efficacy, and the pan-RAS(ON) inhibitor daraxonrasib (RMC-6236) recently achieved Phase 3 clinically meaningful improvements in patient survival compared to chemotherapy. But resistance to RAS/KRAS inhibitor inevitably develops, which limits and compromises the treatment outcome. In this study, we investigated the combination of stereotactic body radiation therapy (SBRT) and KRAS inhibition (MRTX1133 and daraxonrasib) in the treatment of preclinical PDAC models. We found that this combination strategy synergistically suppresses PDAC cell growth in vitro and enhances tumor control while minimizing local recurrence in orthotopically implanted KPC (LSL-KrasG12D/+;Trp53R172H/+;Pdx1-Cre) murine PDAC tumors in vivo. As radiation therapy (RT) induces ferroptosis in multiple cancer types and mutant KRAS promotes various anti-ferroptotic mechanisms, we tested the role of ferroptosis in promoting tumor-control efficacy. Intriguingly, the addition of a ferroptosis inhibitor, liproxstatin-1, to the combination therapy significantly abrogated the in vivo synergism between SBRT and KRAS inhibition, suggesting that treatment-induced ferroptosis at least partially drives the synergistic efficacy of this combination strategy. Our study indicates that this SBRT-KRASi combination has the potential to overcome treatment resistance and improve outcomes in PDAC patients. These data directly support the design of a planned multicenter Phase 2 clinical trial with this combination strategy in locally advanced PDAC."
-    },
-    {
-      "canonicalId": "doi:10.1016/j.it.2026.10.007",
-      "recordId": "pubmed-42995117",
-      "title": "The immune code of metal-dependent cell death.",
-      "date": "2026-11-06",
-      "sourceType": "paper",
-      "documentType": "unknown",
-      "relevance": 73,
-      "trackedLabs": [
-        "Daolin Tang · Rui Kang"
-      ],
-      "url": "https://doi.org/10.1016/j.it.2026.10.007",
-      "doi": "10.1016/j.it.2026.10.007",
-      "pmid": "42995117",
-      "takeaway": "Trends in immunology · Laboratory watch match: Daolin Tang · Rui Kang.",
-      "abstract": "Metal-dependent cell death can provoke, suppress, or evade immune recognition. We propose that these divergent outcomes reflect two interacting sources of information: signals generated by dying cells and changes in metal availability and localization that shape their perception. Their integration, rather than the death pathway alone, may determine immunogenicity."
     },
     {
       "canonicalId": "doi:10.1038/s41375-026-03122-x",
@@ -522,6 +571,21 @@
       "pmid": "42693162",
       "takeaway": "Leukemia · Laboratory watch match: Andreas Linkermann.",
       "abstract": "Deletion of chromosome 5q [del(5q)] is the most common cytogenetic abnormality in myelodysplastic neoplasms (MDS) and results in haploinsufficiency of multiple genes, including CSNK1A1. Recurrent CSNK1A1 mutations, predominantly affecting the E98 hotspot, occur almost exclusively in del(5q) MDS and are associated with adverse outcomes, yet their impact on CK1&#x251; function remains unclear. Using integrated transcriptomic, (phospho)proteomic, and kinome activity profiling in hematopoietic stem and progenitor cells (HSPCs), combined with in vivo serial transplantation assays, we show that Csnk1a1 E98V represents a change-of-function rather than a loss-of-function mutation. Unlike Csnk1a1 haploinsufficiency, Csnk1a1 E98V preserves long-term hematopoietic reconstitution and does not enhance clonal expansion in vivo. Instead, the mutation induces suppression of kinase signaling networks, leading to coordinated repression of ribosomal gene expression, protein translation, and cell cycle programs. This signaling rewiring is accompanied by metabolic reprogramming characterized by reduced mitochondrial respiration, increased glycolytic flux, and an inability to adapt to metabolic challenges, creating a stress-tolerant but inflexible cellular state. Notably, Csnk1a1 E98V cells exhibit impaired megakaryopoiesis and increased vulnerability to iron overload, as well as RSL-3-mediated ferroptosis. Analysis of del(5q) MDS patients confirmed that CSNK1A1 mutations are associated with distinct clinical features, including thrombocytopenia, elevated myeloblasts, and reduced bone marrow iron levels. Together, our findings support a two-step model in which del(5q)-associated CSNK1A1 haploinsufficiency drives clonal expansion, followed by acquisition of CSNK1A1 mutations that promote stress tolerance rather than increased proliferation. This adaptive rewiring exposes metabolic and iron-dependent vulnerabilities that may be therapeutically exploited."
+    },
+    {
+      "canonicalId": "doi:10.1002/advs.79118",
+      "recordId": "pubmed-43194778",
+      "title": "SELENOP+ Macrophages Drive Ferroptosis Resistance in Lung Squamous Cell Carcinoma via Phospholipid Metabolic Rewiring and Selenoprotein Signaling.",
+      "date": "2026-12-16",
+      "sourceType": "paper",
+      "documentType": "unknown",
+      "relevance": 69,
+      "trackedLabs": [],
+      "url": "https://doi.org/10.1002/advs.79118",
+      "doi": "10.1002/advs.79118",
+      "pmid": "43194778",
+      "takeaway": "Advanced science (Weinheim, Baden-Wurttemberg, Germany) · Xu B, Xu X, Liu K, Lou Y, Li X, Xu X, Huang K, Pan K, Wang S, Xue Y, Chen X",
+      "abstract": "The dynamic evolution of the tumor microenvironment (TME) is a critical driver of cancer progression and therapy resistance in lung squamous cell carcinoma (LUSC). This study utilized single-cell RNA sequencing on patient-matched normal, early-stage, and mid-stage tissues to systematically reveal the dynamic remodeling of the TME during LUSC progression. Macrophages were identified as pivotal signaling hubs, with a distinct SELENOP+ subset exhibiting both activation and immunosuppressive signatures. This subset significantly expands in mid-stage tumors and drives progression through a dual mechanism: on one hand, it secretes SELENOP to activate the LRP8/GPX4 antioxidant pathway in cancer cells, forming a direct \"shield\" against ferroptosis; on the other, it reprograms its own lipid metabolism to suppress the synthesis and transfer of pro-ferroptotic polyunsaturated phospholipids. Stable isotope tracing confirmed reduced phospholipid transfer, and Mendelian randomization analysis supported a causal link between systemic phospholipid levels and increased lung cancer risk. Targeted delivery of SELENOP-silencing nanoliposomes in a mouse model effectively inhibited tumor growth, restored ferroptosis sensitivity (evidenced by increased lipid peroxidation), and mitigated immunosuppressive T-cell features, offering a promising strategy to overcome therapy resistance in LUSC."
     }
   ],
   "awaitingReview": [
@@ -579,7 +643,7 @@
       "title": "Suppression of Lipid Peroxidation by Necrostatins and Their Potential for Dual Targeting of Ferroptosis and Necroptosis.",
       "basis": "abstract",
       "draftedAt": "2026-09-28",
-      "stillInLiveWindow": true
+      "stillInLiveWindow": false
     }
   ],
   "labReviewsDue": [
@@ -629,6 +693,90 @@
       "labId": "bayir-columbia",
       "pi": "Hülya Bayır",
       "nextReviewDue": "2026-10-23",
+      "overdue": true
+    },
+    {
+      "labId": "wang-zhejiang",
+      "pi": "Fudi Wang · Junxia Min · Qiang Zhang",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "jiang-msk",
+      "pi": "Xuejun Jiang",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "gan-mdanderson",
+      "pi": "Boyi Gan",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "chen-nankai",
+      "pi": "Quan Chen",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "saito-tohoku",
+      "pi": "Yoshiro Saito",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "fujita-iwai-kyoto",
+      "pi": "Hiroaki Fujita · Kazuhiro Iwai",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "gao-hit",
+      "pi": "Minghui Gao",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "ai-igdb",
+      "pi": "Youwei Ai",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "kang-snu",
+      "pi": "Yun Pyo Kang",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "tang-kang-utsw",
+      "pi": "Daolin Tang · Rui Kang",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "zhang-ufscripps",
+      "pi": "Donna Zhang",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "zoulab-michigan",
+      "pi": "Weiping Zou",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "gil-tate-imperial",
+      "pi": "Jesus Gil · Edward Tate",
+      "nextReviewDue": "2026-12-19",
+      "overdue": true
+    },
+    {
+      "labId": "bush-florey",
+      "pi": "Ashley Bush",
+      "nextReviewDue": "2026-12-19",
       "overdue": true
     }
   ]
