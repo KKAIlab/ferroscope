@@ -4143,5 +4143,290 @@
    "baselineBoundary": "This record is bibliographic: only the Crossref metadata spine was source-checked. The scientific summary is abstract-level and no figure, method or supplement of the paper was opened, so every scientific claim falls back to a recorded-unverified baseline.",
    "baselineVerificationDepth": "metadata-checked"
   }
+ },
+ {
+  "id": "doi:10.1038/nature13148",
+  "doi": "10.1038/nature13148",
+  "url": "https://doi.org/10.1038/nature13148",
+  "title": "Quantitative proteomics identifies NCOA4 as the cargo receptor mediating ferritinophagy",
+  "journal": "Nature",
+  "year": 2014,
+  "citation": "Nature 509, 105-109",
+  "articleStage": "version-of-record",
+  "postPublicationStatus": "none",
+  "versionEvents": [],
+  "readingDepth": "figure-chain",
+  "verificationDepth": "methods-checked",
+  "theme": "ferritinophagy and iron release",
+  "noTrackedLaboratory": {
+   "reason": "The PubMed author list (Mancias, Wang, Gygi, Harper, Kimmelman) contains no principal investigator of a laboratory this project tracks, so no attribution is recorded.",
+   "checkedAt": "2026-12-23"
+  },
+  "conditionVector": "Human cell lines in culture (PANC1, 8988T, MCF7, U2OS, 293T, IMR90 and HPDE); perturbations are chloroquine or wortmannin for autophagosome profiling, shRNA or siRNA against NCOA4, 24 h iron loading with ferric ammonium citrate followed by hours of chelation, and 30 min hydrogen peroxide; readouts are SILAC proteomics, affinity purification-mass spectrometry, ferritin immunoblots, ferritin-LAMP2 imaging, IRP2 and transferrin receptor levels, and viability at 72 h.",
+  "sixtySecond": {
+   "story": "Earlier work showed that ferritin reaches lysosomes through autophagy when iron is scarce, presumably to free its iron, but how autophagy picked out ferritin among other cell contents was unknown.",
+   "advance": "Quantitative proteomics of autophagosomes finds NCOA4 among the most consistently enriched proteins. It associates with ferritin and is needed to deliver it to lysosomes. Cells depleted of NCOA4 keep their ferritin and behave as if short of iron.",
+   "evidenceAnchor": "Repeated enrichment of NCOA4 in autophagosomes, reciprocal pull-down with ferritin, loss of ferritin delivery with two shRNAs in several cell lines and with two siRNAs in 8988T cells, and rescue by mouse NCOA4 in 8988T cells.",
+   "scope": "All work is in cultured human cells, and the ferritin-delivery experiments use iron loading followed by chelation. Iron availability is inferred from IRP2 and transferrin receptor. The paper does not test ferroptosis: the protection it reports is against hydrogen peroxide.",
+   "openQuestion": "How is NCOA4 recruited to autophagosomes without a canonical LC3-interacting motif, and how much of the iron released this way feeds lipid peroxidation in a given cell?"
+  },
+  "figureAudit": [
+   {
+    "figure": "Fig. 1",
+    "question": "Which proteins travel with autophagosomes rather than merely co-migrate with them?",
+    "intervention": "Heavy-labelled cells treated with chloroquine to accumulate autophagosomes, mixed with light-labelled cells treated with wortmannin to suppress them, then density-gradient purification. PANC1 and MCF7 cells were profiled; the text ties wortmannin to the high-autophagy pancreatic lines and does not state the light-cell treatment for MCF7.",
+    "readout": "Heavy-to-light protein ratios by mass spectrometry, filtered against each protein's abundance in the whole cell.",
+    "answer": "86 proteins passed in all three PANC1 replicates and 102 in both MCF7 replicates. The combined list contains known cargo receptors such as p62 and NDP52, and NCOA4 is among the most consistently enriched proteins.",
+    "boundary": "Enrichment shows that a protein accumulates with autophagosomes, not that it selects cargo. Overlap with an earlier dataset from the same MCF7 line was two proteins (Extended Data Fig. 5), which to the authors appears to reflect largely their abundance filter.",
+    "sourceScope": "Figure caption, main text and Methods read in the PMC full text on 2026-12-23; the rendered figure image and the supplementary tables were not opened.",
+    "scopeRef": "Fig. 1"
+   },
+   {
+    "figure": "Fig. 2",
+    "question": "Does NCOA4 sit in autophagosomes and associate with ferritin?",
+    "intervention": "Tagged NCOA4 or FTH1 expressed in cells, chloroquine or bafilomycin A1 to block degradation, GST-ATG8 pull-down, and iron loading with ferric ammonium citrate.",
+    "readout": "Co-localisation with LC3B, immunoblots of autophagosome fractions, and affinity purification-mass spectrometry.",
+    "answer": "NCOA4 builds up when autophagosome degradation is blocked, overlaps with LC3B and is pulled down by ATG8 proteins. Both ferritin chains are high-confidence partners of NCOA4, and FTH1 recovers NCOA4 in the reverse experiment.",
+    "boundary": "Pull-downs from cell extracts show association in a complex, not direct binding. The bait proteins were tagged and overexpressed, although endogenous partners were recovered, and no canonical LC3-interacting motif was found in NCOA4.",
+    "sourceScope": "Figure caption, main text and Methods read in the PMC full text on 2026-12-23; the rendered figure image and the supplementary tables were not opened.",
+    "scopeRef": "Fig. 2"
+   },
+   {
+    "figure": "Fig. 3",
+    "question": "Is NCOA4 needed to deliver ferritin to lysosomes and make its iron available?",
+    "intervention": "Two shRNAs against NCOA4 in 8988T and U2OS cells, iron loading then chelation with several chelators, lysosomal protease inhibitors, and a separate hydrogen peroxide challenge.",
+    "readout": "FTH1 immunoblots, ferritin overlap with the lysosome marker LAMP2, IRP2 and transferrin receptor levels, and viability at 72 h.",
+    "answer": "Depleting NCOA4 prevents the loss of ferritin during chelation and its move into lysosomes. IRP2 rises to a level comparable to iron chelation, and the cells tolerate hydrogen peroxide better.",
+    "boundary": "Iron itself is not measured; its availability is inferred from IRP2 and transferrin receptor. The peroxide test uses one shRNA in one cell line and includes no lipid-peroxidation readout, GPX4 inhibitor or ferroptosis inhibitor, so it is not evidence about ferroptosis. Error bars in the peroxide test are technical triplicates, and within this figure the delivery and IRP2 data come from 8988T cells only.",
+    "sourceScope": "Figure caption, main text and Methods read in the PMC full text on 2026-12-23; the rendered figure image and the supplementary tables were not opened.",
+    "scopeRef": "Fig. 3"
+   },
+   {
+    "figure": "Extended Data Fig. 7",
+    "question": "Is ferritin lost through lysosomes during chelation, and does that need autophagy?",
+    "intervention": "Several chemically distinct chelators with lysosomal protease inhibitors or the proteasome inhibitor bortezomib, siRNA against ATG5, and NCOA4 shRNAs in U2OS cells.",
+    "readout": "FTH1 immunoblots, with quantification from three biological replicates for the U2OS chelation series.",
+    "answer": "Ferritin loss is mainly lysosomal with each chelator tested, is reduced when ATG5 is knocked down, and is prevented by NCOA4 depletion in a second cell line.",
+    "boundary": "The proteasome comparison rests on one inhibitor in 8988T cells, so it does not exclude proteasomal loss of ferritin in other cells or conditions. The ATG5 result comes from one cell line and one chelator.",
+    "sourceScope": "Figure caption, main text and Methods read in the PMC full text on 2026-12-23; the rendered figure image and the supplementary tables were not opened.",
+    "scopeRef": "Extended Data Fig. 7"
+   },
+   {
+    "figure": "Extended Data Fig. 8",
+    "question": "Does the requirement for NCOA4 hold beyond pancreatic cancer cells?",
+    "intervention": "NCOA4 shRNAs in U2OS cells and in non-transformed IMR90 and HPDE cells, under chelation with lysosomal protease inhibitors for 9 h.",
+    "readout": "The share of ferritin immunofluorescence found in puncta, with LAMP2 co-stained to mark lysosomes.",
+    "answer": "Ferritin loses its punctate, lysosomal pattern after NCOA4 depletion in U2OS and IMR90 cells, and the HPDE images are described in the same terms.",
+    "boundary": "The IMR90 count is small, at 26 to 31 cells per condition, and HPDE could not be quantified because of high background, so the HPDE result is qualitative.",
+    "sourceScope": "Figure caption, main text and Methods read in the PMC full text on 2026-12-23; the rendered figure image and the supplementary tables were not opened.",
+    "scopeRef": "Extended Data Fig. 8"
+   },
+   {
+    "figure": "Extended Data Fig. 9",
+    "question": "Is the shRNA effect specific to NCOA4?",
+    "intervention": "Mouse NCOA4 that the shRNAs cannot target, expressed in 8988T cells carrying each NCOA4 shRNA.",
+    "readout": "The share of ferritin in puncta, from at least 100 cells per condition.",
+    "answer": "Mouse NCOA4 significantly restores the lysosomal localisation of ferritin in the depleted cells.",
+    "boundary": "The rescue uses an expression vector in one cell line. It supports the specificity of the shRNAs but says nothing about how much NCOA4 a normal cell needs.",
+    "sourceScope": "Figure caption, main text and Methods read in the PMC full text on 2026-12-23; the rendered figure image and the supplementary tables were not opened.",
+    "scopeRef": "Extended Data Fig. 9"
+   },
+   {
+    "figure": "Extended Data Fig. 10",
+    "question": "Do independent reagents and iron-sensing proteins agree with the shRNA result?",
+    "intervention": "Two siRNAs against NCOA4 (imaging in 8988T cells; immunoblots in 8988T, U2OS and IMR90 cells). In 8988T cells only, siRNAs against the NCOA4 partner HERC2 as a control and mouse NCOA4 expressed during iron loading.",
+    "readout": "Ferritin imaging and immunoblots for IRP2, FTH1 and transferrin receptor.",
+    "answer": "NCOA4 siRNAs reproduce the loss of ferritin delivery in 8988T cells and raise IRP2, FTH1 and transferrin receptor in all three lines. In 8988T cells, HERC2 knockdown leaves ferritin delivery unchanged, and extra NCOA4 blunts the rise in ferritin during iron loading.",
+    "boundary": "Protein levels show how the cell responds to its iron status; they do not measure how much iron was released or how fast.",
+    "sourceScope": "Figure caption, main text and Methods read in the PMC full text on 2026-12-23; the rendered figure image and the supplementary tables were not opened.",
+    "scopeRef": "Extended Data Fig. 10"
+   }
+  ],
+  "verification": {
+   "checkedAt": "2026-12-23",
+   "sources": [
+    {
+     "kind": "crossref",
+     "url": "https://api.crossref.org/works/10.1038/nature13148",
+     "scope": [],
+     "status": "not-checked",
+     "checkedAt": null,
+     "checkedBy": null,
+     "finding": "Crossref could not be reached in this pass. Title, journal, pages, dates and authors were taken from the PubMed record instead.",
+     "reviewState": "recorded-unverified",
+     "verificationDepth": "not-read",
+     "sourceVersion": "https://api.crossref.org/works/10.1038/nature13148 (declared source)",
+     "boundary": "Declared but not opened, so any correction registered only at Crossref would be missed.",
+     "sourceId": "crossref-10-1038-nature13148",
+     "reviewEventId": null
+    },
+    {
+     "kind": "pubmed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24695223/",
+     "scope": [
+      "citation",
+      "authors",
+      "abstract"
+     ],
+     "status": "source-checked",
+     "checkedAt": "2026-12-23",
+     "checkedBy": "Claude Code December 2026 primary-source reading (implementer, not an independent reviewer)",
+     "finding": "Nature, volume 509, issue 7498, pages 105-109, issued 1 May 2014 and online 30 March 2014. Five authors, from Joseph D. Mancias to Alec C. Kimmelman. The central claims match the abstract.",
+     "reviewState": "source-checked",
+     "verificationDepth": "abstract-checked",
+     "sourceVersion": "pubmed response as retrieved on 2026-12-22; no content hash was captured at the time of that query",
+     "boundary": "The indexed citation, author list and abstract were read. An abstract is the authors' summary; it does not establish any figure-level or methods-level detail.",
+     "sourceId": "pubmed-24695223",
+     "reviewEventId": "claude-2026-12-pubmed-24695223"
+    },
+    {
+     "kind": "publisher-full-text",
+     "url": "https://doi.org/10.1038/nature13148",
+     "scope": [],
+     "status": "not-checked",
+     "checkedAt": null,
+     "checkedBy": null,
+     "finding": "The publisher version of record was not opened. The reading rests on the PMC full text.",
+     "reviewState": "recorded-unverified",
+     "verificationDepth": "not-read",
+     "sourceVersion": "https://doi.org/10.1038/nature13148 (declared source)",
+     "boundary": "Declared but not opened.",
+     "sourceId": "doi-10-1038-nature13148",
+     "reviewEventId": null
+    },
+    {
+     "kind": "pmc-author-manuscript",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180099/",
+     "scope": [
+      "abstract",
+      "Main text",
+      "Methods: Cell culture and reagents",
+      "Methods: Antibodies",
+      "Methods: RNAi",
+      "Methods: Chemicals",
+      "Methods: SILAC-based density gradient autophagosome enrichment",
+      "Methods: Autophagosome immunoisolation",
+      "Methods: Mass spectrometry analysis of autophagosomes",
+      "Methods: Bioinformatic analysis",
+      "Methods: Electron microscopy",
+      "Methods: Interaction proteomics",
+      "Methods: Immunological methods and microscopy",
+      "Methods: GST pull-down",
+      "Methods: Chelation assays",
+      "Methods: H2O2 assay",
+      {
+       "id": "fig-1",
+       "label": "Fig. 1",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "fig-2",
+       "label": "Fig. 2",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "fig-3",
+       "label": "Fig. 3",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "extended-data-fig-1",
+       "label": "Extended Data Fig. 1",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "extended-data-fig-2",
+       "label": "Extended Data Fig. 2",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "extended-data-fig-3",
+       "label": "Extended Data Fig. 3",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "extended-data-fig-4",
+       "label": "Extended Data Fig. 4",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "extended-data-fig-5",
+       "label": "Extended Data Fig. 5",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "extended-data-fig-6",
+       "label": "Extended Data Fig. 6",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "extended-data-fig-7",
+       "label": "Extended Data Fig. 7",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "extended-data-fig-8",
+       "label": "Extended Data Fig. 8",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "extended-data-fig-9",
+       "label": "Extended Data Fig. 9",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      },
+      {
+       "id": "extended-data-fig-10",
+       "label": "Extended Data Fig. 10",
+       "verificationDepth": "figures-legends-checked",
+       "accessSurface": "PMC full-text figure caption",
+       "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+      }
+     ],
+     "status": "source-checked",
+     "reviewState": "source-checked",
+     "verificationDepth": "methods-checked",
+     "checkedAt": "2026-12-23",
+     "checkedBy": "Claude Code December 2026 primary-source reading (implementer, not an independent reviewer)",
+     "sourceVersion": "PMC4180099 full text as returned by the PubMed Central connector on 2026-12-22; the hash covers the returned text string, not the PMC file",
+     "finding": "Main text, Methods and all captions read. NCOA4 loss was by shRNA and siRNA, never knockout. Ferritin degradation was triggered by iron chelation after iron loading. The only cell-death test is hydrogen peroxide in 8988T cells with one shRNA; ferroptosis is not mentioned.",
+     "boundary": "Read as the PMC full text, not the publisher version of record; figure panels were read as captions only, and the supplementary tables were not opened. One study's implementation, not a universal protocol.",
+     "id": "mancias2014-pmc4180099",
+     "reviewerId": "claude-code-2026-12-reading",
+     "sourceId": "pmc4180099",
+     "reviewEventId": "claude-2026-12-mancias2014"
+    }
+   ],
+   "derivation": null,
+   "unresolved": [
+    "Crossref was not reachable in this pass, so correction and version relations registered there were not checked."
+   ],
+   "baselineReviewState": "recorded-unverified",
+   "baselineBoundary": "Anything on this record that is not tied to a reading event below was summarised by the implementer and has not been checked by a second reader.",
+   "baselineVerificationDepth": "metadata-checked"
+  }
  }
 ]

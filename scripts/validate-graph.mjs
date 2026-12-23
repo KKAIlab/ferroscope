@@ -70,7 +70,7 @@ for (const claim of claims.claims || []) {
 for (const paper of papers) {
   const paperNode = `paper:${paper.doi}`;
   const attributed = graph.edges.some((edge) => edge.to === paperNode && ["CONTRIBUTED_TO", "PRE_INDEPENDENCE_WORK"].includes(edge.relation));
-  if (!attributed) errors.push(`${paper.id} has no laboratory attribution edge`);
+  if (!attributed && !paper.noTrackedLaboratory) errors.push(`${paper.id} has no laboratory attribution edge`);
   // A bibliographic (abstract-level) record legitimately carries no figure boundary: its figures were
   // never opened, so fabricating one would be the dishonesty this project exists to prevent. Its limit
   // is instead the metadata-checked depth and recorded-unverified baseline that validate-papers enforces,

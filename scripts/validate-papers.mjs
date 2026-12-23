@@ -16,6 +16,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { VERIFICATION_DEPTHS, checkReviewRecord, verificationDepthRank } from "../lib/graph.mjs";
+import { attributionProblem } from "../lib/records.mjs";
 import { createResolver, isCheckedState } from "../lib/source-registry.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -265,7 +266,6 @@ for (const paper of papers) {
 }
 
 const labIds = new Set(labs.map((lab) => lab.id));
-const linkedPapers = new Set();
 for (const [index, link] of links.entries()) {
   const where = `lab-paper-links[${index}]`;
   fail(labIds.has(link.labId), `${where}: unknown laboratory ${link.labId}`);
@@ -274,10 +274,12 @@ for (const [index, link] of links.entries()) {
   fail((link.roleBasis || "").length >= 40, `${where}: roleBasis must state the evidence for the role`);
   fail(/author|corresponding|contribution|archive/i.test(link.roleBasis || ""), `${where}: roleBasis must name the attribution evidence, not assert the role`);
   fail((link.continuity || "").length >= 30, `${where}: continuity must connect the paper to the laboratory question`);
-  linkedPapers.add(link.paperId);
 }
 
-for (const id of paperIds) if (!linkedPapers.has(id)) errors.push(`Paper has no laboratory attribution record: ${id}`);
+for (const paper of papers) {
+  const problem = attributionProblem(paper, links.filter((link) => link.paperId === paper.id));
+  if (problem) errors.push(`${paper.id} ${problem}`);
+}
 
 const leadCounts = new Map();
 for (const link of links.filter((item) => item.role === "lead")) leadCounts.set(link.paperId, (leadCounts.get(link.paperId) || 0) + 1);

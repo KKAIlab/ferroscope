@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0.0",
- "updatedAt": "2026-07-24",
+ "updatedAt": "2026-12-23",
  "owner": "ferroscope-maintainer",
  "note": "Canonical source / scope / review-event registry. One source has one record; one reading has one review event; every method, paper, notice, graph edge and UI statement resolves these objects instead of embedding a private copy. Surfaces are described by surfaceType and accessExtent, not ranked on an ordinal depth ladder. The two PMC author manuscripts carry objective byte pins independently fetched by Codex; recording bytes is not a scientific review. No independent (second-reader) event exists yet.",
  "reviewers": [
@@ -37,6 +37,11 @@
   {
    "id": "claude-code-round11-migration",
    "name": "Claude Code round-11 bibliographic-migration pass (implementer, not an independent reviewer)",
+   "role": "implementer"
+  },
+  {
+   "id": "claude-code-2026-12-reading",
+   "name": "Claude Code December 2026 primary-source reading (implementer, not an independent reviewer)",
    "role": "implementer"
   }
  ],
@@ -3195,6 +3200,293 @@
     "sha256": null
    },
    "scopes": []
+  },
+  {
+   "id": "pubmed-24695223",
+   "documentClass": "pubmed-record",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24695223/",
+   "identifiers": {
+    "doi": "10.1038/nature13148"
+   },
+   "version": {
+    "label": "pubmed response as retrieved on 2026-12-22; no content hash was captured at the time of that query",
+    "retrievedAt": "2026-12-22",
+    "byteLength": null,
+    "sha256": null
+   },
+   "scopes": [
+    {
+     "id": "abstract",
+     "label": "abstract",
+     "surfaceType": "abstract-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the abstract was read at this scope; the full text was not."
+    },
+    {
+     "id": "citation",
+     "label": "citation",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "authors",
+     "label": "authors",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    }
+   ]
+  },
+  {
+   "id": "doi-10-1038-nature13148",
+   "documentClass": "version-of-record",
+   "url": "https://doi.org/10.1038/nature13148",
+   "identifiers": {
+    "doi": "10.1038/nature13148"
+   },
+   "version": {
+    "label": "https://doi.org/10.1038/nature13148 (declared source)",
+    "retrievedAt": "2026-12-22",
+    "byteLength": null,
+    "sha256": null
+   },
+   "scopes": []
+  },
+  {
+   "id": "pmc4180099",
+   "documentClass": "accepted-author-manuscript",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180099/",
+   "identifiers": {
+    "corpusPaperId": "doi:10.1038/nature13148",
+    "doi": "10.1038/nature13148"
+   },
+   "version": {
+    "label": "PMC4180099 full text as returned by the PubMed Central connector on 2026-12-22; the hash covers the returned text string, not the PMC file",
+    "retrievedAt": "2026-12-22",
+    "byteLength": 64492,
+    "sha256": "2e07e3603e601072aa1f92053ffb8d384e5effbc8d5045a5746a4dcf7e823389"
+   },
+   "scopes": [
+    {
+     "id": "abstract",
+     "label": "abstract",
+     "surfaceType": "abstract-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the abstract was read at this scope."
+    },
+    {
+     "id": "main-text",
+     "label": "Main text",
+     "surfaceType": "results-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-cell-culture-and-reagents",
+     "label": "Methods: Cell culture and reagents",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-antibodies",
+     "label": "Methods: Antibodies",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-rnai",
+     "label": "Methods: RNAi",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-chemicals",
+     "label": "Methods: Chemicals",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-silac-based-density-gradient-autophagosome-enrichment",
+     "label": "Methods: SILAC-based density gradient autophagosome enrichment",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-autophagosome-immunoisolation",
+     "label": "Methods: Autophagosome immunoisolation",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-mass-spectrometry-analysis-of-autophagosomes",
+     "label": "Methods: Mass spectrometry analysis of autophagosomes",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-bioinformatic-analysis",
+     "label": "Methods: Bioinformatic analysis",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-electron-microscopy",
+     "label": "Methods: Electron microscopy",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-interaction-proteomics",
+     "label": "Methods: Interaction proteomics",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-immunological-methods-and-microscopy",
+     "label": "Methods: Immunological methods and microscopy",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-gst-pull-down",
+     "label": "Methods: GST pull-down",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-chelation-assays",
+     "label": "Methods: Chelation assays",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-h2o2-assay",
+     "label": "Methods: H2O2 assay",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "fig-1",
+     "label": "Fig. 1",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "fig-2",
+     "label": "Fig. 2",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "fig-3",
+     "label": "Fig. 3",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-1",
+     "label": "Extended Data Fig. 1",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-2",
+     "label": "Extended Data Fig. 2",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-3",
+     "label": "Extended Data Fig. 3",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-4",
+     "label": "Extended Data Fig. 4",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-5",
+     "label": "Extended Data Fig. 5",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-6",
+     "label": "Extended Data Fig. 6",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-7",
+     "label": "Extended Data Fig. 7",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-8",
+     "label": "Extended Data Fig. 8",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-9",
+     "label": "Extended Data Fig. 9",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-10",
+     "label": "Extended Data Fig. 10",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    }
+   ]
+  },
+  {
+   "id": "crossref-10-1038-nature13148",
+   "documentClass": "crossref-metadata-record",
+   "url": "https://api.crossref.org/works/10.1038/nature13148",
+   "identifiers": {
+    "doi": "10.1038/nature13148"
+   },
+   "version": {
+    "label": "https://api.crossref.org/works/10.1038/nature13148 (declared source)",
+    "retrievedAt": "2026-12-23",
+    "byteLength": null,
+    "sha256": null
+   },
+   "scopes": []
   }
  ],
  "reviewEvents": [
@@ -4083,6 +4375,64 @@
     "volume-pages"
    ],
    "boundary": "Crossref confirms the exact title, Nature volume 626 issue 7998 pages 401-410 (2024), the forty-seven-author list opening with Florencio Porto Freitas and closing with Jose Pedro Friedmann Angeli, and the DOI. It settles the bibliographic record only and establishes nothing about the paper's figures, in vivo models or specific quantitative claims.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-pubmed-24695223",
+   "sourceId": "pubmed-24695223",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-23",
+   "scopeIds": [
+    "abstract",
+    "citation",
+    "authors"
+   ],
+   "boundary": "The indexed citation, author list and abstract were read. An abstract is the authors' summary; it does not establish any figure-level or methods-level detail.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-mancias2014",
+   "sourceId": "pmc4180099",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-23",
+   "scopeIds": [
+    "abstract",
+    "main-text",
+    "methods-cell-culture-and-reagents",
+    "methods-antibodies",
+    "methods-rnai",
+    "methods-chemicals",
+    "methods-silac-based-density-gradient-autophagosome-enrichment",
+    "methods-autophagosome-immunoisolation",
+    "methods-mass-spectrometry-analysis-of-autophagosomes",
+    "methods-bioinformatic-analysis",
+    "methods-electron-microscopy",
+    "methods-interaction-proteomics",
+    "methods-immunological-methods-and-microscopy",
+    "methods-gst-pull-down",
+    "methods-chelation-assays",
+    "methods-h2o2-assay",
+    "fig-1",
+    "fig-2",
+    "fig-3",
+    "extended-data-fig-1",
+    "extended-data-fig-2",
+    "extended-data-fig-3",
+    "extended-data-fig-4",
+    "extended-data-fig-5",
+    "extended-data-fig-6",
+    "extended-data-fig-7",
+    "extended-data-fig-8",
+    "extended-data-fig-9",
+    "extended-data-fig-10"
+   ],
+   "boundary": "Read as the PMC full text, not the publisher version of record; figure panels were read as captions only, and the supplementary tables were not opened. One study's implementation, not a universal protocol.",
    "priorReviewEventId": null,
    "agreement": null,
    "discrepancyNote": null

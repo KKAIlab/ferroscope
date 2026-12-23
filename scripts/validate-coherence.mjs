@@ -28,11 +28,13 @@
 //   * A paper with no `lead` attribution. Attribution records the position of a tracked
 //     laboratory. When the senior author of a paper runs no lab we track, the honest
 //     record is the contributing or pre-independence position we can verify, not a lead
-//     invented to fill the slot.
+//     invented to fill the slot. When no author runs one, the paper declares
+//     noTrackedLaboratory with the evidence, and carries no link at all.
 
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { attributionProblem } from "../lib/records.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = async (file) => JSON.parse(await fs.readFile(path.join(root, "data", file), "utf8"));
@@ -174,7 +176,8 @@ for (const link of links) {
   linksByPaper.get(link.paperId).push(link);
 }
 for (const paper of papers) {
-  if (!linksByPaper.has(paper.id)) contradictions.push(`${paper.id} carries no laboratory attribution`);
+  const problem = attributionProblem(paper, linksByPaper.get(paper.id) || []);
+  if (problem) contradictions.push(`${paper.id} ${problem}`);
 }
 // Two leads on one paper would be two claims to the same senior position.
 for (const [paperId, paperLinks] of linksByPaper) {

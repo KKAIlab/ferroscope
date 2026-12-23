@@ -363,16 +363,11 @@
         "ja": "模式図であり、縮尺は正確ではありません。フェリチノファジーは正常な鉄の恒常性維持の一部で、それだけでフェロトーシスを起こすものではなく、これらの実験では誘導剤が添加されています。フェリチンは不安定鉄の供給源の一つにすぎず、NCOA4 の量だけでは鉄が放出されたことを示せません。鉄がどこで損傷を起こすかは研究途上で、リソソームに留まる鉄もそこで脂質の酸化を進めうることが示されています。"
       },
       "sources": [
+        "10.1038/nature13148",
         "10.1038/s41586-025-08974-4",
         "10.1038/s41467-025-58909-w"
       ],
       "abstractSources": [
-        {
-          "doi": "10.1038/nature13148",
-          "title": "Quantitative proteomics identifies NCOA4 as the cargo receptor mediating ferritinophagy",
-          "citation": "Mancias et al., Nature 2014",
-          "checkedAt": "2026-12-22"
-        },
         {
           "doi": "10.1080/15548627.2016.1187366",
           "title": "Autophagy promotes ferroptosis by degradation of ferritin",
