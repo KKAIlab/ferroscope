@@ -1043,6 +1043,30 @@
       "confidence": "disputed",
       "confidenceBasis": "This is the explicit content of the 2023 Matters Arising; the record shows both positions rather than adjudicating between them.",
       "sourceUrl": "https://doi.org/10.1038/s41586-023-06269-0"
+    },
+    {
+      "id": "claim-ncoa4-ferritin-delivery",
+      "paperId": "doi:10.1038/nature13148",
+      "relation": "SUPPORTS_IN_CONTEXT",
+      "object": {
+        "type": "mechanism",
+        "id": "iron-homeostasis"
+      },
+      "figure": "Fig. 3",
+      "claimScope": "Delivery of ferritin to lysosomes during iron chelation depends on NCOA4: depleting it with two shRNAs preserves ferritin, disperses it away from lysosomes and raises IRP2, a sign of lower available iron.",
+      "conditionVector": {
+        "model": "8988T and U2OS human cancer cell lines",
+        "perturbation": "NCOA4 shRNA; ferric ammonium citrate for 24 h, then iron chelation; untreated cells for the transferrin receptor comparison",
+        "readout": "FTH1 immunoblots, ferritin-LAMP2 imaging, IRP2 and transferrin receptor levels",
+        "compartment": "autophagosome and lysosome",
+        "timeWindow": "6 to 9 h of chelation where stated; the length of the U2OS time course is not given in the text"
+      },
+      "confidence": "supported-with-orthogonal-confirmation",
+      "confidenceBasis": "Two shRNAs and two siRNAs, several chelators, more than one cell line and a mouse NCOA4 rescue agree. Iron release is inferred from iron-sensing proteins, and ferroptosis was not tested.",
+      "sourceUrl": "https://doi.org/10.1038/nature13148",
+      "review": {
+        "scopeRef": "Fig. 3"
+      }
     }
   ]
 }

@@ -11,7 +11,7 @@ FerroScope tracks the ferroptosis field in one place: new papers, preprints and 
 | Section | What it holds |
 |---|---|
 | **Research signals** | New PubMed papers, preprints and ClinicalTrials.gov records, refreshed every 6 hours, scored for research fit and merged with the curated layer on canonical identity (DOI → PMID → NCT → URL) so that one study renders once. |
-| **Paper reading layer** | 28 papers with a 60-second question card, a figure-level causal audit and a statement of what the evidence cannot show. |
+| **Paper reading layer** | 29 papers with a 60-second question card, a figure-level causal audit and a statement of what the evidence cannot show. |
 | **Laboratories** | 37 laboratories across 11 countries and regions, each with its persistent research question, capability profile and an automated PubMed author watch. |
 | **Methods atlas** | 16 detection methods (BODIPY-C11, oxidised-PL LC-MS, MDA/4-HNE, genetic epistasis …) against 13 decision axes, with the controls each needs and what it cannot prove alone. |
 | **Mechanism network** | 18 mechanism nodes drawn as a directional reasoning chain (drivers → membrane composition → peroxidation → execution → disease), with every edge anchored to papers in the reading layer. |
@@ -57,8 +57,8 @@ flowchart LR
 
 ## Current status
 
-- **Provenance graph.** The graph holds 264 nodes and 300 edges. By review state: recorded-unverified 77, archive-derived 157, source-checked 66 and independently-rechecked 0.
-- **Source registry.** `data/source-reviews.json` holds 79 canonical source records and 47 review events, of which 0 independent. Graph coverage is reported by surface type (metadata record, abstract text, figure caption, methods text …) and access extent, not by a single depth number.
+- **Provenance graph.** The graph holds 272 nodes and 308 edges. By review state: recorded-unverified 77, archive-derived 157, source-checked 74 and independently-rechecked 0.
+- **Source registry.** `data/source-reviews.json` holds 83 canonical source records and 49 review events, of which 0 independent. Graph coverage is reported by surface type (metadata record, abstract text, figure caption, methods text …) and access extent, not by a single depth number.
 - **Method layer.** 33 of 208 method decision fields are source-checked, and 175 remain pending, each naming what has to be read to resolve it.
 - **Review and sealing.** 0 datasets are sealed, and no scope has yet been independently rechecked. That second reading has to come from a reviewer other than the implementer.
 - **Reading boundaries.** Two papers were read as accepted author manuscripts rather than versions of record: Kagan et al. 2017 as PMC5506843 and Zou et al. 2020 as PMC7353921. Their figure captions were read; the rendered figure panels and supplements were not opened.
