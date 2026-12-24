@@ -1067,6 +1067,78 @@
       "review": {
         "scopeRef": "Fig. 3"
       }
+    },
+    {
+      "id": "claim-ncoa4-level-erastin-sensitivity",
+      "paperId": "doi:10.1080/15548627.2016.1187366",
+      "relation": "SUPPORTS_IN_CONTEXT",
+      "object": {
+        "type": "mechanism",
+        "id": "iron-homeostasis"
+      },
+      "figure": "Fig. 1 panels H-I",
+      "claimScope": "The amount of NCOA4 changes how cells respond to erastin: knockdown keeps more ferritin and limits the rise in ferrous iron, malondialdehyde and death, and overexpression does the opposite.",
+      "conditionVector": {
+        "model": "PANC1 (knockdown and overexpression) and HT-1080 (knockdown) human cancer cell lines",
+        "perturbation": "NCOA4 shRNA or NCOA4 cDNA, then 20 µM erastin",
+        "readout": "FTH1 immunoblots, ferrous iron, malondialdehyde and glutathione kits, viability assay",
+        "compartment": "whole cell",
+        "timeWindow": "24 h"
+      },
+      "confidence": "supported-in-model",
+      "confidenceBasis": "Two shRNAs in one line and one in another agree, and overexpression moves every readout the other way. There is no rescue, no ferroptosis inhibitor and only one inducer.",
+      "sourceUrl": "https://doi.org/10.1080/15548627.2016.1187366",
+      "review": {
+        "scopeRef": "Fig. 1 panels H-I"
+      }
+    },
+    {
+      "id": "claim-autophagy-labile-iron-rise",
+      "paperId": "doi:10.1038/cr.2016.95",
+      "relation": "SUPPORTS_IN_CONTEXT",
+      "object": {
+        "type": "mechanism",
+        "id": "iron-homeostasis"
+      },
+      "figure": "Fig. 5",
+      "claimScope": "The rise in labile iron during erastin treatment depends on working autophagy: bafilomycin A1 blocks it and ATG13 knockout reduces it.",
+      "conditionVector": {
+        "model": "Mouse embryonic fibroblasts, including ATG13-knockout cells with or without ATG13 restored",
+        "perturbation": "1 µM erastin with bafilomycin A1 or ATG13 knockout",
+        "readout": "Calcein fluorescence with and without deferiprone, by flow cytometry",
+        "compartment": "whole-cell labile iron pool",
+        "timeWindow": "6 h for the inhibitor and knockout tests; up to 9 h for erastin alone"
+      },
+      "confidence": "supported-in-model",
+      "confidenceBasis": "A drug and a knockout agree in one cell type with one iron assay. Neither isolates ferritin as the source, and NCOA4 knockdown was not tested in this assay.",
+      "sourceUrl": "https://doi.org/10.1038/cr.2016.95",
+      "review": {
+        "scopeRef": "Fig. 5"
+      }
+    },
+    {
+      "id": "claim-ncoa4-lipid-oxidation-ferroptosis",
+      "paperId": "doi:10.1038/cr.2016.95",
+      "relation": "SUPPORTS_IN_CONTEXT",
+      "object": {
+        "type": "mechanism",
+        "id": "lipid-peroxidation"
+      },
+      "figure": "Fig. 6",
+      "claimScope": "Lowering NCOA4 reduces lipid probe oxidation and death in mouse fibroblasts given erastin.",
+      "conditionVector": {
+        "model": "Mouse embryonic fibroblasts",
+        "perturbation": "NCOA4 shRNA, then 0.5 µM erastin for death or 1 µM for lipid oxidation",
+        "readout": "Propidium iodide uptake and C11-BODIPY oxidation by flow cytometry",
+        "compartment": "whole cell",
+        "timeWindow": "12 h for death and 10 h for lipid oxidation"
+      },
+      "confidence": "supported-in-model",
+      "confidenceBasis": "Two shRNAs agree on death, and one knockdown is shown for lipid oxidation, in one cell type and without restoring NCOA4.",
+      "sourceUrl": "https://doi.org/10.1038/cr.2016.95",
+      "review": {
+        "scopeRef": "Fig. 6"
+      }
     }
   ]
 }

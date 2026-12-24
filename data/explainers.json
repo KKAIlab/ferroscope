@@ -352,34 +352,22 @@
         },
         {
           "start": 42,
-          "en": "In cultured cells given a ferroptosis inducer, lowering NCOA4 genetically kept iron locked away and reduced ferroptosis.",
-          "zh": "在加入铁死亡诱导剂的培养细胞中，用遗传学手段降低 NCOA4 后，铁仍被锁在铁蛋白里，铁死亡随之减少。",
-          "ja": "フェロトーシス誘導剤を加えた培養細胞で NCOA4 を遺伝学的に減らすと、鉄は閉じ込められたままとなり、フェロトーシスが減少しました。"
+          "en": "In cultured cells given a ferroptosis inducer, lowering NCOA4 genetically left more ferritin and less free iron, and fewer cells died.",
+          "zh": "在加入铁死亡诱导剂的培养细胞中，用遗传学手段降低 NCOA4 后，铁蛋白更多、游离铁更少，死亡的细胞也更少。",
+          "ja": "フェロトーシス誘導剤を加えた培養細胞で NCOA4 を遺伝学的に減らすと、フェリチンは多く、遊離の鉄は少なくなり、死ぬ細胞も減りました。"
         }
       ],
       "boundary": {
         "en": "Schematic, not to scale. Ferritinophagy is part of normal iron balance and does not cause ferroptosis by itself; in these experiments an inducer was added. Ferritin is only one source of labile iron, and the amount of NCOA4 alone does not show that iron was released. Where the iron does its damage is still being worked out: iron that stays in the lysosome can also drive lipid oxidation there.",
         "zh": "示意动画，不按比例。铁蛋白自噬是正常铁平衡的一部分，本身并不等于引发铁死亡；这些实验中额外加入了诱导剂。铁蛋白只是不稳定铁的来源之一，仅凭 NCOA4 的多少也不能说明铁已被释放。铁在哪里造成损伤仍在研究中：留在溶酶体内的铁也能在那里推动脂质氧化。",
-        "ja": "模式図であり、縮尺は正確ではありません。フェリチノファジーは正常な鉄の恒常性維持の一部で、それだけでフェロトーシスを起こすものではなく、これらの実験では誘導剤が添加されています。フェリチンは不安定鉄の供給源の一つにすぎず、NCOA4 の量だけでは鉄が放出されたことを示せません。鉄がどこで損傷を起こすかは研究途上で、リソソームに留まる鉄もそこで脂質の酸化を進めうることが示されています。"
+        "ja": "模式図であり、縮尺は正確ではありません。フェリチノファジーは正常な鉄の恒常性維持の一部で、それだけでフェロトーシスを起こすものではなく、これらの実験では誘導剤が添加されています。フェリチンは不安定鉄の供給源の一つにすぎず、NCOA4 の量だけでは鉄が放出されたことを示せません。鉄がどこで損傷を起こすかは研究途上で、リソソームに留まる鉄もそこで脂質の酸化を進めることがあります。"
       },
       "sources": [
         "10.1038/nature13148",
+        "10.1080/15548627.2016.1187366",
+        "10.1038/cr.2016.95",
         "10.1038/s41586-025-08974-4",
         "10.1038/s41467-025-58909-w"
-      ],
-      "abstractSources": [
-        {
-          "doi": "10.1080/15548627.2016.1187366",
-          "title": "Autophagy promotes ferroptosis by degradation of ferritin",
-          "citation": "Hou et al., Autophagy 2016",
-          "checkedAt": "2026-12-22"
-        },
-        {
-          "doi": "10.1038/cr.2016.95",
-          "title": "Ferroptosis is an autophagic cell death process",
-          "citation": "Gao et al., Cell Res 2016",
-          "checkedAt": "2026-12-22"
-        }
       ]
     },
     {
