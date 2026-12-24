@@ -243,5 +243,26 @@
   "role": "contributing-author",
   "roleBasis": "Marcus Conrad appears as author forty-six of forty-seven (second to last) on the Crossref author record; recorded conservatively as a contributing author absent confirmation of co-corresponding status.",
   "continuity": "Links to the Conrad laboratory's long study of the ferroptosis-suppressing defence network."
+ },
+ {
+  "labId": "tang-kang-utsw",
+  "paperId": "doi:10.1080/15548627.2016.1187366",
+  "role": "lead",
+  "roleBasis": "Daolin Tang is the last author and the only contact author, and Rui Kang is second to last, in the eight-author list read in the publisher PDF and in PubMed on 2026-12-24. The work was led from the University of Pittsburgh, with a second affiliation for Tang at Guangzhou Medical University, before the laboratory moved to UT Southwestern.",
+  "continuity": "An early genetic link between autophagy and ferroptosis in the laboratory's work on how regulated forms of cell death overlap."
+ },
+ {
+  "labId": "jiang-msk",
+  "paperId": "doi:10.1038/cr.2016.95",
+  "role": "lead",
+  "roleBasis": "Xuejun Jiang is the last author and one of two corresponding authors in the six-author list read in the publisher PDF and in PubMed on 2026-12-24. The contribution statement says that M Gao and X Jiang conceived and supervised the study.",
+  "continuity": "Connects the laboratory's long-running autophagy work to its ferroptosis programme through control of cellular iron."
+ },
+ {
+  "labId": "gao-hit",
+  "paperId": "doi:10.1038/cr.2016.95",
+  "role": "pre-independence",
+  "roleBasis": "Minghui Gao is first author and one of two corresponding authors, with affiliations at Tongji University and Memorial Sloan Kettering, read in the publisher PDF on 2026-12-24. The work predates the Harbin Institute of Technology laboratory and must not be presented as led by it.",
+  "continuity": "Precedes the Harbin laboratory's own work on how metabolism and organelles control ferroptosis."
  }
 ]
