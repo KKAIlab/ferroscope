@@ -58,7 +58,7 @@ flowchart LR
 ## Current status
 
 - **Provenance graph.** The graph holds 285 nodes and 325 edges. By review state: recorded-unverified 77, archive-derived 157, source-checked 91 and independently-rechecked 0.
-- **Source registry.** `data/source-reviews.json` holds 89 canonical source records and 53 review events, of which 0 independent. Graph coverage is reported by surface type (metadata record, abstract text, figure caption, methods text …) and access extent, not by a single depth number.
+- **Source registry.** `data/source-reviews.json` holds 89 canonical source records and 56 review events, of which 0 independent. Graph coverage is reported by surface type (metadata record, abstract text, figure caption, methods text …) and access extent, not by a single depth number.
 - **Method layer.** 33 of 208 method decision fields are source-checked, and 175 remain pending, each naming what has to be read to resolve it.
 - **Review and sealing.** 0 datasets are sealed, and no scope has yet been independently rechecked. That second reading has to come from a reviewer other than the implementer.
 - **Reading boundaries.** Two papers were read as accepted author manuscripts rather than versions of record: Kagan et al. 2017 as PMC5506843 and Zou et al. 2020 as PMC7353921. Their figure captions were read; the rendered figure panels and supplements were not opened.

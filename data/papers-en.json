@@ -4243,22 +4243,29 @@
    }
   ],
   "verification": {
-   "checkedAt": "2026-12-23",
+   "checkedAt": "2026-12-24",
    "sources": [
     {
      "kind": "crossref",
      "url": "https://api.crossref.org/works/10.1038/nature13148",
-     "scope": [],
-     "status": "not-checked",
-     "checkedAt": null,
-     "checkedBy": null,
-     "finding": "Crossref could not be reached in this pass. Title, journal, pages, dates and authors were taken from the PubMed record instead.",
-     "reviewState": "recorded-unverified",
-     "verificationDepth": "not-read",
-     "sourceVersion": "https://api.crossref.org/works/10.1038/nature13148 (declared source)",
-     "boundary": "Declared but not opened, so any correction registered only at Crossref would be missed.",
+     "scope": [
+      "title",
+      "journal",
+      "volume-pages",
+      "issued-date",
+      "authors",
+      "version-relations"
+     ],
+     "status": "source-checked",
+     "checkedAt": "2026-12-24",
+     "checkedBy": "Claude Code December 2026 primary-source reading (implementer, not an independent reviewer)",
+     "finding": "Nature, volume 509, issue 7498, pages 105-109, issued 2014-03-30, 5 authors, first author Joseph D. Mancias, last author Alec C. Kimmelman. No correction, retraction or other update is registered against this DOI, in its own record or as a separate notice. Its only registered relations are 3 linked peer-review records, which are not corrections.",
+     "reviewState": "source-checked",
+     "verificationDepth": "metadata-checked",
+     "sourceVersion": "crossref response as retrieved on 2026-12-24; the hash covers the returned JSON bytes",
+     "boundary": "A registration record settles title, journal, pagination, dates, author list and version relations. It establishes nothing about what any figure, method or supplement of the paper contains.",
      "sourceId": "crossref-10-1038-nature13148",
-     "reviewEventId": null
+     "reviewEventId": "claude-2026-12-crossref-10-1038-nature13148"
     },
     {
      "kind": "pubmed",
@@ -4421,9 +4428,7 @@
     }
    ],
    "derivation": null,
-   "unresolved": [
-    "Crossref was not reachable in this pass, so correction and version relations registered there were not checked."
-   ],
+   "unresolved": [],
    "baselineReviewState": "recorded-unverified",
    "baselineBoundary": "Anything on this record that is not tied to a reading event below was summarised by the implementer and has not been checked by a second reader.",
    "baselineVerificationDepth": "metadata-checked"
@@ -4499,17 +4504,24 @@
     {
      "kind": "crossref",
      "url": "https://api.crossref.org/works/10.1080/15548627.2016.1187366",
-     "scope": [],
-     "status": "not-checked",
-     "checkedAt": null,
-     "checkedBy": null,
-     "finding": "Crossref could not be reached in this pass. Title, journal, pages, dates and authors were taken from the publisher PDF and the PubMed record instead.",
-     "reviewState": "recorded-unverified",
-     "verificationDepth": "not-read",
-     "sourceVersion": "https://api.crossref.org/works/10.1080/15548627.2016.1187366 (declared source)",
-     "boundary": "Declared but not opened, so any correction registered only at Crossref would be missed.",
+     "scope": [
+      "title",
+      "journal",
+      "volume-pages",
+      "issued-date",
+      "authors",
+      "version-relations"
+     ],
+     "status": "source-checked",
+     "checkedAt": "2026-12-24",
+     "checkedBy": "Claude Code December 2026 primary-source reading (implementer, not an independent reviewer)",
+     "finding": "Autophagy, volume 12, issue 8, pages 1425-1428, issued 2016-06-24, 8 authors, first author Wen Hou, last author Daolin Tang. No correction, retraction or other update is registered against this DOI, in its own record or as a separate notice.",
+     "reviewState": "source-checked",
+     "verificationDepth": "metadata-checked",
+     "sourceVersion": "crossref response as retrieved on 2026-12-24; the hash covers the returned JSON bytes",
+     "boundary": "A registration record settles title, journal, pagination, dates, author list and version relations. It establishes nothing about what any figure, method or supplement of the paper contains.",
      "sourceId": "crossref-10-1080-15548627-2016-1187366",
-     "reviewEventId": null
+     "reviewEventId": "claude-2026-12-crossref-10-1080-15548627-2016-1187366"
     },
     {
      "kind": "pubmed",
@@ -4581,9 +4593,7 @@
     }
    ],
    "derivation": null,
-   "unresolved": [
-    "Crossref was not reachable in this pass, so correction and version relations registered there were not checked."
-   ],
+   "unresolved": [],
    "baselineReviewState": "recorded-unverified",
    "baselineBoundary": "Anything on this record that is not tied to a reading event below was summarised by the implementer and has not been checked by a second reader.",
    "baselineVerificationDepth": "metadata-checked"
@@ -4689,17 +4699,24 @@
     {
      "kind": "crossref",
      "url": "https://api.crossref.org/works/10.1038/cr.2016.95",
-     "scope": [],
-     "status": "not-checked",
-     "checkedAt": null,
-     "checkedBy": null,
-     "finding": "Crossref could not be reached in this pass. Title, journal, pages, dates and authors were taken from the publisher PDF and the PubMed record instead.",
-     "reviewState": "recorded-unverified",
-     "verificationDepth": "not-read",
-     "sourceVersion": "https://api.crossref.org/works/10.1038/cr.2016.95 (declared source)",
-     "boundary": "Declared but not opened, so any correction registered only at Crossref would be missed.",
+     "scope": [
+      "title",
+      "journal",
+      "volume-pages",
+      "issued-date",
+      "authors",
+      "version-relations"
+     ],
+     "status": "source-checked",
+     "checkedAt": "2026-12-24",
+     "checkedBy": "Claude Code December 2026 primary-source reading (implementer, not an independent reviewer)",
+     "finding": "Cell Research, volume 26, issue 9, pages 1021-1032, issued 2016-08-12, 6 authors, first author Minghui Gao, last author Xuejun Jiang. No correction, retraction or other update is registered against this DOI, in its own record or as a separate notice.",
+     "reviewState": "source-checked",
+     "verificationDepth": "metadata-checked",
+     "sourceVersion": "crossref response as retrieved on 2026-12-24; the hash covers the returned JSON bytes",
+     "boundary": "A registration record settles title, journal, pagination, dates, author list and version relations. It establishes nothing about what any figure, method or supplement of the paper contains.",
      "sourceId": "crossref-10-1038-cr-2016-95",
-     "reviewEventId": null
+     "reviewEventId": "claude-2026-12-crossref-10-1038-cr-2016-95"
     },
     {
      "kind": "pubmed",
@@ -4803,9 +4820,7 @@
     }
    ],
    "derivation": null,
-   "unresolved": [
-    "Crossref was not reachable in this pass, so correction and version relations registered there were not checked."
-   ],
+   "unresolved": [],
    "baselineReviewState": "recorded-unverified",
    "baselineBoundary": "Anything on this record that is not tied to a reading event below was summarised by the implementer and has not been checked by a second reader.",
    "baselineVerificationDepth": "metadata-checked"
