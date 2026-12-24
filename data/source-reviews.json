@@ -3481,12 +3481,55 @@
     "doi": "10.1038/nature13148"
    },
    "version": {
-    "label": "https://api.crossref.org/works/10.1038/nature13148 (declared source)",
-    "retrievedAt": "2026-12-23",
-    "byteLength": null,
-    "sha256": null
+    "label": "crossref response as retrieved on 2026-12-24; the hash covers the returned JSON bytes",
+    "retrievedAt": "2026-12-24",
+    "byteLength": 14060,
+    "sha256": "238d6511d243206c702c57cd8ece25fda37599bda041511273575f4f1c362d69"
    },
-   "scopes": []
+   "scopes": [
+    {
+     "id": "title",
+     "label": "title",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "journal",
+     "label": "journal",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "volume-pages",
+     "label": "volume-pages",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "issued-date",
+     "label": "issued-date",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "authors",
+     "label": "authors",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "version-relations",
+     "label": "version-relations",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    }
+   ]
   },
   {
    "id": "pubmed-27245739",
@@ -3599,12 +3642,55 @@
     "doi": "10.1080/15548627.2016.1187366"
    },
    "version": {
-    "label": "https://api.crossref.org/works/10.1080/15548627.2016.1187366 (declared source)",
+    "label": "crossref response as retrieved on 2026-12-24; the hash covers the returned JSON bytes",
     "retrievedAt": "2026-12-24",
-    "byteLength": null,
-    "sha256": null
+    "byteLength": 6989,
+    "sha256": "d4084a9faf8913ccb3b83e21e250fd1f423f804cdfde5e5e21e5da4ee705774c"
    },
-   "scopes": []
+   "scopes": [
+    {
+     "id": "title",
+     "label": "title",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "journal",
+     "label": "journal",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "volume-pages",
+     "label": "volume-pages",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "issued-date",
+     "label": "issued-date",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "authors",
+     "label": "authors",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "version-relations",
+     "label": "version-relations",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    }
+   ]
   },
   {
    "id": "pubmed-27514700",
@@ -3815,12 +3901,55 @@
     "doi": "10.1038/cr.2016.95"
    },
    "version": {
-    "label": "https://api.crossref.org/works/10.1038/cr.2016.95 (declared source)",
+    "label": "crossref response as retrieved on 2026-12-24; the hash covers the returned JSON bytes",
     "retrievedAt": "2026-12-24",
-    "byteLength": null,
-    "sha256": null
+    "byteLength": 15979,
+    "sha256": "3b1bcb598149f79761e0426f7a8d7ae4f267bf37d035212d61bd7ba0446887cb"
    },
-   "scopes": []
+   "scopes": [
+    {
+     "id": "title",
+     "label": "title",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "journal",
+     "label": "journal",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "volume-pages",
+     "label": "volume-pages",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "issued-date",
+     "label": "issued-date",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "authors",
+     "label": "authors",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "version-relations",
+     "label": "version-relations",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    }
+   ]
   }
  ],
  "reviewEvents": [
@@ -4853,6 +4982,63 @@
     "full-document"
    ],
    "boundary": "The whole twelve-page article was read, including every panel of its seven figures. The supplementary figures (S1 to S5 are cited in the text) were not opened, so anything resting on them is known only from the authors' description. One study's implementation, not a universal protocol.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-crossref-10-1038-nature13148",
+   "sourceId": "crossref-10-1038-nature13148",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-24",
+   "scopeIds": [
+    "title",
+    "journal",
+    "volume-pages",
+    "issued-date",
+    "authors",
+    "version-relations"
+   ],
+   "boundary": "A registration record settles title, journal, pagination, dates, author list and version relations. It establishes nothing about what any figure, method or supplement of the paper contains.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-crossref-10-1038-cr-2016-95",
+   "sourceId": "crossref-10-1038-cr-2016-95",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-24",
+   "scopeIds": [
+    "title",
+    "journal",
+    "volume-pages",
+    "issued-date",
+    "authors",
+    "version-relations"
+   ],
+   "boundary": "A registration record settles title, journal, pagination, dates, author list and version relations. It establishes nothing about what any figure, method or supplement of the paper contains.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-crossref-10-1080-15548627-2016-1187366",
+   "sourceId": "crossref-10-1080-15548627-2016-1187366",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-24",
+   "scopeIds": [
+    "title",
+    "journal",
+    "volume-pages",
+    "issued-date",
+    "authors",
+    "version-relations"
+   ],
+   "boundary": "A registration record settles title, journal, pagination, dates, author list and version relations. It establishes nothing about what any figure, method or supplement of the paper contains.",
    "priorReviewEventId": null,
    "agreement": null,
    "discrepancyNote": null
