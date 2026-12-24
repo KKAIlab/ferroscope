@@ -359,7 +359,7 @@
       "note": "Watch added in the round-3 expansion using PubMed full-name indexing. Full names only: Wang F at Zhejiang collides too broadly even with the affiliation, so records indexed with initials alone are accepted as misses. A full-name query still cannot prove identity; ORCID remains the exactness bar.",
       "activatedAt": "2026-09-28",
       "lastRunAt": "2026-12-24",
-      "matchesPastYear": 5
+      "matchesPastYear": 6
     },
     {
       "labId": "jiang-msk",
