@@ -23,6 +23,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sandbox = fs.mkdtempSync(path.join(os.tmpdir(), "ferroscope-coherence-"));
 fs.mkdirSync(path.join(sandbox, "scripts"));
 fs.cpSync(path.join(root, "data"), path.join(sandbox, "data"), { recursive: true });
+fs.cpSync(path.join(root, "lib"), path.join(sandbox, "lib"), { recursive: true });
 fs.copyFileSync(path.join(root, "scripts", "validate-coherence.mjs"), path.join(sandbox, "scripts", "validate-coherence.mjs"));
 // app.js is part of the sandbox because the coherence check reads the mechanism-graph layout
 // table out of it. The table is source, not data, but a mechanism missing from it renders in the
@@ -115,6 +116,15 @@ const cases = [
   ["a paper with no laboratory attribution is rejected", () => {
     const papers = load("papers-en.json");
     save("lab-paper-links.json", load("lab-paper-links.json").filter((link) => link.paperId !== papers[0].id));
+  }, false],
+  ["a paper that declares no tracked laboratory but carries an attribution is rejected", () => {
+    const links = load("lab-paper-links.json"), paper = load("papers-en.json").find((entry) => entry.noTrackedLaboratory);
+    save("lab-paper-links.json", [...links, { ...links[0], paperId: paper.id }]);
+  }, false],
+  ["a declared absence of a tracked laboratory without author evidence is rejected", () => {
+    const papers = load("papers-en.json");
+    papers.find((entry) => entry.noTrackedLaboratory).noTrackedLaboratory.reason = "None of the laboratories we follow took part in it.";
+    save("papers-en.json", papers);
   }, false],
   ["a second lead laboratory on one paper is rejected", () => {
     const links = load("lab-paper-links.json");

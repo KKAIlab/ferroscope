@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0.0",
- "updatedAt": "2026-07-24",
+ "updatedAt": "2026-12-24",
  "owner": "ferroscope-maintainer",
  "note": "Canonical source / scope / review-event registry. One source has one record; one reading has one review event; every method, paper, notice, graph edge and UI statement resolves these objects instead of embedding a private copy. Surfaces are described by surfaceType and accessExtent, not ranked on an ordinal depth ladder. The two PMC author manuscripts carry objective byte pins independently fetched by Codex; recording bytes is not a scientific review. No independent (second-reader) event exists yet.",
  "reviewers": [
@@ -37,6 +37,11 @@
   {
    "id": "claude-code-round11-migration",
    "name": "Claude Code round-11 bibliographic-migration pass (implementer, not an independent reviewer)",
+   "role": "implementer"
+  },
+  {
+   "id": "claude-code-2026-12-reading",
+   "name": "Claude Code December 2026 primary-source reading (implementer, not an independent reviewer)",
    "role": "implementer"
   }
  ],
@@ -3195,6 +3200,756 @@
     "sha256": null
    },
    "scopes": []
+  },
+  {
+   "id": "pubmed-24695223",
+   "documentClass": "pubmed-record",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24695223/",
+   "identifiers": {
+    "doi": "10.1038/nature13148"
+   },
+   "version": {
+    "label": "pubmed response as retrieved on 2026-12-22; no content hash was captured at the time of that query",
+    "retrievedAt": "2026-12-22",
+    "byteLength": null,
+    "sha256": null
+   },
+   "scopes": [
+    {
+     "id": "abstract",
+     "label": "abstract",
+     "surfaceType": "abstract-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the abstract was read at this scope; the full text was not."
+    },
+    {
+     "id": "citation",
+     "label": "citation",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "authors",
+     "label": "authors",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    }
+   ]
+  },
+  {
+   "id": "doi-10-1038-nature13148",
+   "documentClass": "version-of-record",
+   "url": "https://doi.org/10.1038/nature13148",
+   "identifiers": {
+    "doi": "10.1038/nature13148"
+   },
+   "version": {
+    "label": "https://doi.org/10.1038/nature13148 (declared source)",
+    "retrievedAt": "2026-12-22",
+    "byteLength": null,
+    "sha256": null
+   },
+   "scopes": []
+  },
+  {
+   "id": "pmc4180099",
+   "documentClass": "accepted-author-manuscript",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180099/",
+   "identifiers": {
+    "corpusPaperId": "doi:10.1038/nature13148",
+    "doi": "10.1038/nature13148"
+   },
+   "version": {
+    "label": "PMC4180099 full text as returned by the PubMed Central connector on 2026-12-22; the hash covers the returned text string, not the PMC file",
+    "retrievedAt": "2026-12-22",
+    "byteLength": 64492,
+    "sha256": "2e07e3603e601072aa1f92053ffb8d384e5effbc8d5045a5746a4dcf7e823389"
+   },
+   "scopes": [
+    {
+     "id": "abstract",
+     "label": "abstract",
+     "surfaceType": "abstract-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the abstract was read at this scope."
+    },
+    {
+     "id": "main-text",
+     "label": "Main text",
+     "surfaceType": "results-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-cell-culture-and-reagents",
+     "label": "Methods: Cell culture and reagents",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-antibodies",
+     "label": "Methods: Antibodies",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-rnai",
+     "label": "Methods: RNAi",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-chemicals",
+     "label": "Methods: Chemicals",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-silac-based-density-gradient-autophagosome-enrichment",
+     "label": "Methods: SILAC-based density gradient autophagosome enrichment",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-autophagosome-immunoisolation",
+     "label": "Methods: Autophagosome immunoisolation",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-mass-spectrometry-analysis-of-autophagosomes",
+     "label": "Methods: Mass spectrometry analysis of autophagosomes",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-bioinformatic-analysis",
+     "label": "Methods: Bioinformatic analysis",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-electron-microscopy",
+     "label": "Methods: Electron microscopy",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-interaction-proteomics",
+     "label": "Methods: Interaction proteomics",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-immunological-methods-and-microscopy",
+     "label": "Methods: Immunological methods and microscopy",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-gst-pull-down",
+     "label": "Methods: GST pull-down",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-chelation-assays",
+     "label": "Methods: Chelation assays",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "methods-h2o2-assay",
+     "label": "Methods: H2O2 assay",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read; underlying data and figure panels were not opened."
+    },
+    {
+     "id": "fig-1",
+     "label": "Fig. 1",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "fig-2",
+     "label": "Fig. 2",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "fig-3",
+     "label": "Fig. 3",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-1",
+     "label": "Extended Data Fig. 1",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-2",
+     "label": "Extended Data Fig. 2",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-3",
+     "label": "Extended Data Fig. 3",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-4",
+     "label": "Extended Data Fig. 4",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-5",
+     "label": "Extended Data Fig. 5",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-6",
+     "label": "Extended Data Fig. 6",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-7",
+     "label": "Extended Data Fig. 7",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-8",
+     "label": "Extended Data Fig. 8",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-9",
+     "label": "Extended Data Fig. 9",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    },
+    {
+     "id": "extended-data-fig-10",
+     "label": "Extended Data Fig. 10",
+     "surfaceType": "figure-caption",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the caption text was read; rendered figure panels, uncropped blots and the supplementary tables were not opened."
+    }
+   ]
+  },
+  {
+   "id": "crossref-10-1038-nature13148",
+   "documentClass": "crossref-metadata-record",
+   "url": "https://api.crossref.org/works/10.1038/nature13148",
+   "identifiers": {
+    "doi": "10.1038/nature13148"
+   },
+   "version": {
+    "label": "crossref response as retrieved on 2026-12-24; the hash covers the returned JSON bytes",
+    "retrievedAt": "2026-12-24",
+    "byteLength": 14060,
+    "sha256": "238d6511d243206c702c57cd8ece25fda37599bda041511273575f4f1c362d69"
+   },
+   "scopes": [
+    {
+     "id": "title",
+     "label": "title",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "journal",
+     "label": "journal",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "volume-pages",
+     "label": "volume-pages",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "issued-date",
+     "label": "issued-date",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "authors",
+     "label": "authors",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "version-relations",
+     "label": "version-relations",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    }
+   ]
+  },
+  {
+   "id": "pubmed-27245739",
+   "documentClass": "pubmed-record",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27245739/",
+   "identifiers": {
+    "doi": "10.1080/15548627.2016.1187366"
+   },
+   "version": {
+    "label": "pubmed response as retrieved on 2026-12-24; no content hash was captured at the time of that query",
+    "retrievedAt": "2026-12-24",
+    "byteLength": null,
+    "sha256": null
+   },
+   "scopes": [
+    {
+     "id": "abstract",
+     "label": "abstract",
+     "surfaceType": "abstract-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the abstract is covered by this scope."
+    },
+    {
+     "id": "citation",
+     "label": "citation",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "authors",
+     "label": "authors",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    }
+   ]
+  },
+  {
+   "id": "doi-10-1080-15548627-2016-1187366",
+   "documentClass": "version-of-record",
+   "url": "https://doi.org/10.1080/15548627.2016.1187366",
+   "identifiers": {
+    "corpusPaperId": "doi:10.1080/15548627.2016.1187366",
+    "doi": "10.1080/15548627.2016.1187366"
+   },
+   "version": {
+    "label": "publisher PDF (version of record) supplied by the site owner on 2026-12-24; the hash covers that PDF file",
+    "retrievedAt": "2026-12-24",
+    "byteLength": 563669,
+    "sha256": "cb0dc10072d2d45d0ef6a0ea9f5e69058f39227c0df321b55df981f6fc1a00ad"
+   },
+   "scopes": [
+    {
+     "id": "abstract",
+     "label": "abstract",
+     "surfaceType": "abstract-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the abstract is covered by this scope."
+    },
+    {
+     "id": "main-text",
+     "label": "Main text",
+     "surfaceType": "results-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available. The paper is a letter with no separate Methods section; methods are given in the figure legend."
+    },
+    {
+     "id": "fig-1-panels-a-c",
+     "label": "Fig. 1 panels A-C",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "fig-1-panels-d-e",
+     "label": "Fig. 1 panels D-E",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "fig-1-panels-f-g",
+     "label": "Fig. 1 panels F-G",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "fig-1-panels-h-i",
+     "label": "Fig. 1 panels H-I",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "full-document",
+     "label": "Publisher PDF, all pages",
+     "surfaceType": "full-document",
+     "accessExtent": "complete-scope",
+     "boundary": "The whole four-page letter was read, including every panel of its single figure. No supplement is mentioned in it, and no source data or uncropped blots were available. One study's implementation, not a universal protocol."
+    }
+   ]
+  },
+  {
+   "id": "crossref-10-1080-15548627-2016-1187366",
+   "documentClass": "crossref-metadata-record",
+   "url": "https://api.crossref.org/works/10.1080/15548627.2016.1187366",
+   "identifiers": {
+    "doi": "10.1080/15548627.2016.1187366"
+   },
+   "version": {
+    "label": "crossref response as retrieved on 2026-12-24; the hash covers the returned JSON bytes",
+    "retrievedAt": "2026-12-24",
+    "byteLength": 6989,
+    "sha256": "d4084a9faf8913ccb3b83e21e250fd1f423f804cdfde5e5e21e5da4ee705774c"
+   },
+   "scopes": [
+    {
+     "id": "title",
+     "label": "title",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "journal",
+     "label": "journal",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "volume-pages",
+     "label": "volume-pages",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "issued-date",
+     "label": "issued-date",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "authors",
+     "label": "authors",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "version-relations",
+     "label": "version-relations",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    }
+   ]
+  },
+  {
+   "id": "pubmed-27514700",
+   "documentClass": "pubmed-record",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27514700/",
+   "identifiers": {
+    "doi": "10.1038/cr.2016.95"
+   },
+   "version": {
+    "label": "pubmed response as retrieved on 2026-12-24; no content hash was captured at the time of that query",
+    "retrievedAt": "2026-12-24",
+    "byteLength": null,
+    "sha256": null
+   },
+   "scopes": [
+    {
+     "id": "abstract",
+     "label": "abstract",
+     "surfaceType": "abstract-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the abstract is covered by this scope."
+    },
+    {
+     "id": "citation",
+     "label": "citation",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "authors",
+     "label": "authors",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    }
+   ]
+  },
+  {
+   "id": "doi-10-1038-cr-2016-95",
+   "documentClass": "version-of-record",
+   "url": "https://doi.org/10.1038/cr.2016.95",
+   "identifiers": {
+    "corpusPaperId": "doi:10.1038/cr.2016.95",
+    "doi": "10.1038/cr.2016.95"
+   },
+   "version": {
+    "label": "publisher PDF (version of record) supplied by the site owner on 2026-12-24; the hash covers that PDF file",
+    "retrievedAt": "2026-12-24",
+    "byteLength": 2854030,
+    "sha256": "f60d3375130d1257b82942f243f8d37afa63a30926f5131c3994945cbe45aa95"
+   },
+   "scopes": [
+    {
+     "id": "abstract",
+     "label": "abstract",
+     "surfaceType": "abstract-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Only the abstract is covered by this scope."
+    },
+    {
+     "id": "main-text",
+     "label": "Main text",
+     "surfaceType": "results-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-reagents-and-antibodies",
+     "label": "Methods: Reagents and antibodies",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-cell-culture",
+     "label": "Methods: Cell culture",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-measurement-of-cell-death-and-cell-viability",
+     "label": "Methods: Measurement of cell death and cell viability",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-high-throughput-rnai-genetic-screens",
+     "label": "Methods: High-throughput RNAi genetic screens",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-measurement-of-ros",
+     "label": "Methods: Measurement of ROS",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-lentiviral-mediated-shrna-interference",
+     "label": "Methods: Lentiviral-mediated shRNA interference",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-measurement-of-gsh",
+     "label": "Methods: Measurement of GSH",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-fluorescence-microscopy",
+     "label": "Methods: Fluorescence microscopy",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-measurement-of-lip",
+     "label": "Methods: Measurement of LIP",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-measurement-of-transferrin-internalization",
+     "label": "Methods: Measurement of transferrin internalization",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "methods-statistical-analyses",
+     "label": "Methods: Statistical analyses",
+     "surfaceType": "methods-text",
+     "accessExtent": "complete-scope",
+     "boundary": "Section text read in the publisher PDF; the underlying data were not available."
+    },
+    {
+     "id": "fig-1",
+     "label": "Fig. 1",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "fig-2",
+     "label": "Fig. 2",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "fig-3",
+     "label": "Fig. 3",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "fig-4",
+     "label": "Fig. 4",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "fig-5",
+     "label": "Fig. 5",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "fig-6",
+     "label": "Fig. 6",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "fig-7",
+     "label": "Fig. 7",
+     "surfaceType": "figure-panel",
+     "accessExtent": "complete-scope",
+     "boundary": "The rendered panels were viewed in the publisher PDF. Bar heights quoted from them are read by eye, and no uncropped blots or source data were available."
+    },
+    {
+     "id": "full-document",
+     "label": "Publisher PDF, all pages",
+     "surfaceType": "full-document",
+     "accessExtent": "complete-scope",
+     "boundary": "The whole twelve-page article was read, including every panel of its seven figures. The supplementary figures (S1 to S5 are cited in the text) were not opened, so anything resting on them is known only from the authors' description. One study's implementation, not a universal protocol."
+    }
+   ]
+  },
+  {
+   "id": "crossref-10-1038-cr-2016-95",
+   "documentClass": "crossref-metadata-record",
+   "url": "https://api.crossref.org/works/10.1038/cr.2016.95",
+   "identifiers": {
+    "doi": "10.1038/cr.2016.95"
+   },
+   "version": {
+    "label": "crossref response as retrieved on 2026-12-24; the hash covers the returned JSON bytes",
+    "retrievedAt": "2026-12-24",
+    "byteLength": 15979,
+    "sha256": "3b1bcb598149f79761e0426f7a8d7ae4f267bf37d035212d61bd7ba0446887cb"
+   },
+   "scopes": [
+    {
+     "id": "title",
+     "label": "title",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "journal",
+     "label": "journal",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "volume-pages",
+     "label": "volume-pages",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "issued-date",
+     "label": "issued-date",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "authors",
+     "label": "authors",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    },
+    {
+     "id": "version-relations",
+     "label": "version-relations",
+     "surfaceType": "metadata-record",
+     "accessExtent": "complete-scope",
+     "boundary": "Bibliographic metadata field only; no full text was read at this scope."
+    }
+   ]
   }
  ],
  "reviewEvents": [
@@ -4083,6 +4838,207 @@
     "volume-pages"
    ],
    "boundary": "Crossref confirms the exact title, Nature volume 626 issue 7998 pages 401-410 (2024), the forty-seven-author list opening with Florencio Porto Freitas and closing with Jose Pedro Friedmann Angeli, and the DOI. It settles the bibliographic record only and establishes nothing about the paper's figures, in vivo models or specific quantitative claims.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-pubmed-24695223",
+   "sourceId": "pubmed-24695223",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-23",
+   "scopeIds": [
+    "abstract",
+    "citation",
+    "authors"
+   ],
+   "boundary": "The indexed citation, author list and abstract were read. An abstract is the authors' summary; it does not establish any figure-level or methods-level detail.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-mancias2014",
+   "sourceId": "pmc4180099",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-23",
+   "scopeIds": [
+    "abstract",
+    "main-text",
+    "methods-cell-culture-and-reagents",
+    "methods-antibodies",
+    "methods-rnai",
+    "methods-chemicals",
+    "methods-silac-based-density-gradient-autophagosome-enrichment",
+    "methods-autophagosome-immunoisolation",
+    "methods-mass-spectrometry-analysis-of-autophagosomes",
+    "methods-bioinformatic-analysis",
+    "methods-electron-microscopy",
+    "methods-interaction-proteomics",
+    "methods-immunological-methods-and-microscopy",
+    "methods-gst-pull-down",
+    "methods-chelation-assays",
+    "methods-h2o2-assay",
+    "fig-1",
+    "fig-2",
+    "fig-3",
+    "extended-data-fig-1",
+    "extended-data-fig-2",
+    "extended-data-fig-3",
+    "extended-data-fig-4",
+    "extended-data-fig-5",
+    "extended-data-fig-6",
+    "extended-data-fig-7",
+    "extended-data-fig-8",
+    "extended-data-fig-9",
+    "extended-data-fig-10"
+   ],
+   "boundary": "Read as the PMC full text, not the publisher version of record; figure panels were read as captions only, and the supplementary tables were not opened. One study's implementation, not a universal protocol.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-pubmed-27245739",
+   "sourceId": "pubmed-27245739",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-24",
+   "scopeIds": [
+    "abstract",
+    "citation",
+    "authors"
+   ],
+   "boundary": "The indexed citation, author list and abstract were read. An abstract is the authors' summary; it does not establish any figure-level or methods-level detail.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-hou2016",
+   "sourceId": "doi-10-1080-15548627-2016-1187366",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-24",
+   "scopeIds": [
+    "abstract",
+    "main-text",
+    "fig-1-panels-a-c",
+    "fig-1-panels-d-e",
+    "fig-1-panels-f-g",
+    "fig-1-panels-h-i",
+    "full-document"
+   ],
+   "boundary": "The whole four-page letter was read, including every panel of its single figure. No supplement is mentioned in it, and no source data or uncropped blots were available. One study's implementation, not a universal protocol.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-pubmed-27514700",
+   "sourceId": "pubmed-27514700",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-24",
+   "scopeIds": [
+    "abstract",
+    "citation",
+    "authors"
+   ],
+   "boundary": "The indexed citation, author list and abstract were read. An abstract is the authors' summary; it does not establish any figure-level or methods-level detail.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-gao2016",
+   "sourceId": "doi-10-1038-cr-2016-95",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-24",
+   "scopeIds": [
+    "abstract",
+    "main-text",
+    "methods-reagents-and-antibodies",
+    "methods-cell-culture",
+    "methods-measurement-of-cell-death-and-cell-viability",
+    "methods-high-throughput-rnai-genetic-screens",
+    "methods-measurement-of-ros",
+    "methods-lentiviral-mediated-shrna-interference",
+    "methods-measurement-of-gsh",
+    "methods-fluorescence-microscopy",
+    "methods-measurement-of-lip",
+    "methods-measurement-of-transferrin-internalization",
+    "methods-statistical-analyses",
+    "fig-1",
+    "fig-2",
+    "fig-3",
+    "fig-4",
+    "fig-5",
+    "fig-6",
+    "fig-7",
+    "full-document"
+   ],
+   "boundary": "The whole twelve-page article was read, including every panel of its seven figures. The supplementary figures (S1 to S5 are cited in the text) were not opened, so anything resting on them is known only from the authors' description. One study's implementation, not a universal protocol.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-crossref-10-1038-nature13148",
+   "sourceId": "crossref-10-1038-nature13148",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-24",
+   "scopeIds": [
+    "title",
+    "journal",
+    "volume-pages",
+    "issued-date",
+    "authors",
+    "version-relations"
+   ],
+   "boundary": "A registration record settles title, journal, pagination, dates, author list and version relations. It establishes nothing about what any figure, method or supplement of the paper contains.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-crossref-10-1038-cr-2016-95",
+   "sourceId": "crossref-10-1038-cr-2016-95",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-24",
+   "scopeIds": [
+    "title",
+    "journal",
+    "volume-pages",
+    "issued-date",
+    "authors",
+    "version-relations"
+   ],
+   "boundary": "A registration record settles title, journal, pagination, dates, author list and version relations. It establishes nothing about what any figure, method or supplement of the paper contains.",
+   "priorReviewEventId": null,
+   "agreement": null,
+   "discrepancyNote": null
+  },
+  {
+   "id": "claude-2026-12-crossref-10-1080-15548627-2016-1187366",
+   "sourceId": "crossref-10-1080-15548627-2016-1187366",
+   "reviewState": "source-checked",
+   "reviewerId": "claude-code-2026-12-reading",
+   "checkedAt": "2026-12-24",
+   "scopeIds": [
+    "title",
+    "journal",
+    "volume-pages",
+    "issued-date",
+    "authors",
+    "version-relations"
+   ],
+   "boundary": "A registration record settles title, journal, pagination, dates, author list and version relations. It establishes nothing about what any figure, method or supplement of the paper contains.",
    "priorReviewEventId": null,
    "agreement": null,
    "discrepancyNote": null

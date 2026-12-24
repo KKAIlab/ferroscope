@@ -362,7 +362,7 @@ export function renderPaperDetail(paperId) {
 <section class="research-block"><h4>Condition vector</h4><p class="condition-vector">${escapeHtml(paper.conditionVector)}</p></section>
 ${events ? `<section class="research-block"><h4>Version and correction history</h4><ul class="version-events">${events}</ul></section>` : ""}
 <section class="research-block"><p class="reading-layer-kicker">Scale 2 · Figure-level causal audit</p><div class="figure-chain">${figures}</div></section>
-<section class="research-block"><h4>Laboratory attribution</h4><ul class="attribution-list">${attribution || "<li>No attribution record.</li>"}</ul></section>
+<section class="research-block"><h4>Laboratory attribution</h4><ul class="attribution-list">${attribution || `<li>${escapeHtml(paper.noTrackedLaboratory?.reason || "No attribution record.")}</li>`}</ul></section>
 <section class="research-block audit-block"><h4>What was verified, and when</h4><p class="audit-good">✓ ${escapeHtml(verificationSummary)}</p><ul class="verification-sources">${sourceRows || "<li>No structured source record.</li>"}</ul>${derivation}${(verification.unresolved || []).map((item) => `<p class="audit-fix">↺ ${escapeHtml(item)}</p>`).join("")}</section>
 <div class="research-actions"><a href="${safeUrl(paper.url)}" target="_blank" rel="noreferrer">Open the primary source ↗</a></div>`;
   $("#paperDialog").showModal();
@@ -771,7 +771,7 @@ export function renderNetworkDetail() {
 }
 
 // How often a term is actually used by the papers this project has read, derived at
-// render time from the paper layer rather than stored. It is a usage count over 28
+// render time from the paper layer rather than stored. It is a usage count over the
 // audited records — a reading-order hint, not a claim about the field's literature, and
 // the interface says so in those words. Matching is whole-word over the English surface
 // forms (term, abbreviation, English aliases) so "CoQ" cannot match "CoQH₂'s" neighbour
