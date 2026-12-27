@@ -41,5 +41,20 @@
     "checkedBy": "Claude (AI), from the PubMed abstract; folding decided by the site owner",
     "checkDepth": "abstract",
     "checkLimit": "Classified from the PubMed abstract; the publisher page was not opened."
+  },
+  {
+    "canonicalId": "doi:10.1016/j.trecan.2026.12.002",
+    "pmid": "43199296",
+    "documentType": "commentary",
+    "documentSubtype": "Trends in Cancer commentary",
+    "documentTypeBasis": "curated-audit",
+    "evidenceGrade": null,
+    "evidenceGradeBasis": "unassessed",
+    "foldedInto": "doi:10.1038/s41586-026-11333-6",
+    "reason": "The abstract presents the piece as a discussion of Ramsauer and colleagues in Nature and reports no experiment of its own. PubMed lists Ramsauer as first author of the Nature study named here. Both records describe one finding, so the study keeps the card and the commentary is linked from it.",
+    "checkedAt": "2026-12-27",
+    "checkedBy": "Claude (AI), from the PubMed abstract; folding decided by the site owner",
+    "checkDepth": "abstract",
+    "checkLimit": "Classified from the PubMed abstract; the publisher page was not opened."
   }
 ]
