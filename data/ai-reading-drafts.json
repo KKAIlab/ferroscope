@@ -317,5 +317,27 @@
     "status": "ai-draft",
     "draftedBy": "Claude (weekly reading round, abstract only)",
     "draftedAt": "2026-12-20"
+  },
+  {
+    "canonicalId": "doi:10.1021/jacs.6c14133",
+    "recordId": "pubmed-43211189",
+    "title": "Basic Amines Confer Exceptional Potency to Ferroptosis Inhibitors.",
+    "takeaway": "Shows that adding appropriately positioned basic amines to a lipophilic phenoxazine radical-trapping antioxidant markedly enhanced its antiferroptotic activity, and that the same strategy raised potency in phenols, organoboranes and metal thiosemicarbazones. In an inducible GPX4-deficient model of acute kidney injury, a phenoxazine with a pendant piperazine protected against renal failure and mortality; replacing the basic nitrogen with oxygen abolished the potency gain.",
+    "caveat": "The abstract does not name the species of the kidney-injury model or the cells behind the potency comparisons; lysosomal membranes as the privileged site is what the findings \"suggest\" and \"implicate\", and the compounds' position near the membrane-water interface comes from molecular dynamics simulations.",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-12-27"
+  },
+  {
+    "canonicalId": "doi:10.1002/chem.71991",
+    "recordId": "pubmed-43193178",
+    "title": "Structure-Reactivity-Potency Studies Reveal Key Determinant of the Remarkable Anti-Ferroptotic Activity of Metal Thiosemicarbazones.",
+    "takeaway": "Examines how changes to the ligand affect metal bis(thiosemicarbazone) ferroptosis inhibitors such as CuATSM. Bulky phenyl or tert-butyl groups on the diacetyl linker favour an unsymmetric 4-6-5 linkage isomer that fails to inhibit lipid peroxidation or to suppress RSL3-induced ferroptosis in mouse embryonic fibroblasts, whereas symmetric 5-5-5 isomers suppressed it with EC50s as low as 33 nM, against 160 nM for CuATSM.",
+    "caveat": "The ferroptosis results the abstract gives are in RSL3-treated mouse embryonic fibroblasts; its explanation for why the 4-6-5 isomers fail is what computations \"suggest\", and blood-brain-barrier penetration is stated for CuATSM, not for the new complexes.",
+    "basis": "abstract",
+    "status": "ai-draft",
+    "draftedBy": "Claude (weekly reading round, abstract only)",
+    "draftedAt": "2026-12-27"
   }
 ]

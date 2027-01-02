@@ -53,14 +53,20 @@ That has already happened once — the stored prompt gained the "fetch before br
 ```text
 Repository: KKAIlab/ferroscope. Run the weekly FerroScope reading round.
 
-1. `git fetch origin main`, then start a branch from the latest origin/main named
-   reading-round/<today's date, YYYY-MM-DD>. Do not branch from a local main without
-   fetching — a checkout that has sat for a week is many commits behind.
+1. `git fetch origin main` — a checkout that has sat for a week is many commits behind.
+   If an earlier reading-round pull request is still open, add this round to its branch
+   and update its title and body. Otherwise start a branch from the latest origin/main
+   named reading-round/<today's date, YYYY-MM-DD>. Never have two open at once.
 2. Read docs/enrichment-queue.json. From `candidates`, take up to 8 entries with a
    non-empty `abstract`, in queue order, preferring entries whose canonicalId is also in
    data/live.json — a draft for a record that has left the live window will not show on
    the site. Skip any canonicalId that already has a draft in
-   data/ai-reading-drafts.json, including drafts sitting on an unmerged branch.
+   data/ai-reading-drafts.json, including drafts sitting on an unmerged branch, or an
+   entry in data/record-overlays.json: the queue is rebuilt on Mondays, so by Sunday it
+   can still list records settled since.
+   A commentary or preview on a study that already has a card or a draft is not drafted.
+   List it for the site owner with the study it discusses; folding it into that study
+   (`foldedInto` in data/record-overlays.json) is the owner's decision.
 3. Read each abstract and append one object per entry to data/ai-reading-drafts.json:
      canonicalId, recordId, title        — copied from the queue entry
      takeaway   — 1–2 sentences: what the work adds, in plain English
@@ -69,23 +75,30 @@ Repository: KKAIlab/ferroscope. Run the weekly FerroScope reading round.
      draftedBy: "Claude (weekly reading round, abstract only)", draftedAt: <today>
    Never add evidenceGrade, evidence or documentType — the validator rejects them, and
    grading or classifying a document needs the figures and a curated audit.
-   The caveat is the field that gets overreached: three of the first eight drafts had to
-   be corrected for it. Say what the abstract DOES say and where its scope stops, and
-   keep its hedges ("may", "suggests", a proviso the authors state themselves). Do not
-   assert an absence you cannot see from the abstract ("no data of its own", "names no
-   model"), and do not invent a weaker study design to hedge against — for example
-   recasting an authors' "X acts as a pathogenic factor" into "the link rests on X's
-   presence". Understating a source fabricates as much as overstating it. A methods
-   chapter, protocol or review rather than new findings → say so in the caveat. An
-   abstract too thin to locate where the evidence stops → skip it; skipping is always
-   acceptable.
-4. Run `npm run check`. Fix only your own entries; never edit validators, tests or other
+   An audit on 2026-12-22 corrected 11 of 30 drafts. Most named an experimental system
+   the abstract never names; one invented a direction of effect ("lowers" where the
+   abstract says "affecting"); one hardened a hedge ("insensitive" for "minimally
+   sensitive"). So:
+   - Name a species, cell type or model only if the abstract names it, and only for the
+     result it is attached to. If the abstract does not say, write that it does not say.
+   - Keep the abstract's own verbs, directions and hedges ("contribute to", "may",
+     "suggests", a proviso the authors state themselves).
+   - Do not join two separate results into a causal claim the authors do not make.
+   - Do not assert an absence you cannot see, and do not invent a weaker study design to
+     hedge against. Understating a source fabricates as much as overstating it.
+   - A methods chapter, protocol, review or commentary rather than new findings → say so.
+     An abstract too thin to locate where the evidence stops → skip it.
+4. Reread every new draft against its abstract one claim at a time, looking for a system,
+   direction, strength or link that is not in the text, and correct what you find.
+5. Run `npm run check`. Fix only your own entries; never edit validators, tests or other
    data files to make it pass.
-5. Commit, push the branch, and open a pull request against main titled
+6. If there is nothing to draft, open no pull request; just report. Otherwise commit, push
+   the branch, and open (or update) the pull request against main titled
    "Reading round <date>: <n> AI drafts", listing each record with its takeaway and
    caveat so a reviewer can check them against the source. Do not merge it.
-6. Report whether any earlier reading-round pull request is still open and unmerged, and
-   whether docs/enrichment-queue.json is more than about two weeks old.
+7. Report what step 4 corrected, commentaries awaiting a folding decision, whether any
+   earlier reading-round pull request is still open and unmerged, and whether
+   docs/enrichment-queue.json is more than about two weeks old.
 ```
 
 A person merges the pull request after reading it. The drafts go live marked
